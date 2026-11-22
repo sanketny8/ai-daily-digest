@@ -1,34 +1,4 @@
 {
-  "2026-10-22": {
-    "papers": [
-      "https://arxiv.org/abs/2610.30023",
-      "https://arxiv.org/abs/2610.20538",
-      "https://arxiv.org/abs/2610.30128",
-      "https://arxiv.org/abs/2610.28763",
-      "https://arxiv.org/abs/2610.30108",
-      "https://arxiv.org/abs/2610.29997",
-      "https://arxiv.org/abs/2610.28474",
-      "https://arxiv.org/abs/2610.21204",
-      "https://arxiv.org/abs/2610.28698",
-      "https://arxiv.org/abs/2610.29317"
-    ],
-    "blogs": [
-      "https://openai.com/index/openai-models-google-cloud/",
-      "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
-      "https://www.anthropic.com/research/attack-surface-reduction",
-      "https://simedw.com/2026/10/21/world-model-terminal/",
-      "https://github.com/omnara-ai/omnara",
-      "https://uniker.nl/"
-    ],
-    "repos": [
-      "https://github.com/supabase/supabase",
-      "https://github.com/Panniantong/Agent-Reach",
-      "https://github.com/twentyhq/twenty",
-      "https://github.com/luongnv89/claude-howto",
-      "https://github.com/anthropics/knowledge-work-plugins",
-      "https://github.com/Emily2040/seedance-2.0"
-    ]
-  },
   "2026-10-23": {
     "papers": [
       "https://arxiv.org/abs/2610.27712",
@@ -917,5 +887,29 @@
       "https://dev.to/codenewbie/tell-us-your-story-and-we-might-read-it-on-the-codenewbie-podcast-2840"
     ],
     "repos": []
+  },
+  "2026-11-22": {
+    "papers": [
+      "http://arxiv.org/abs/2611.26627v1",
+      "http://arxiv.org/abs/2611.26624v1",
+      "http://arxiv.org/abs/2611.26619v1",
+      "http://arxiv.org/abs/2611.26617v1",
+      "http://arxiv.org/abs/2611.26613v1",
+      "http://arxiv.org/abs/2611.26607v1",
+      "http://arxiv.org/abs/2611.26603v1",
+      "http://arxiv.org/abs/2611.26601v1",
+      "http://arxiv.org/abs/2611.26598v1",
+      "http://arxiv.org/abs/2611.26596v1"
+    ],
+    "blogs": [
+      "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "https://dev.to/thethirdcup/the-chairs-are-back-the-coffee-is-on-243p",
+      "https://www.pandex.io",
+      "https://dev.to/effessdev/a-vs-code-extension-to-turn-any-free-chatbot-website-into-an-ai-agent-kind-of-1n21",
+      "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
+    ],
+    "repos": [
+      "https://github.com/wshobson/agents"
+    ]
   }
 }

@@ -10,6 +10,53 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-22</strong></summary>
+
+#### Papers
+
+1. **[RL Post-Training in Diffusion Transformers Is Activation Steering](http://arxiv.org/abs/2611.26627v1)**
+
+2. **[PlayCraft: Designing Engaging Games from Agent Play Experience](http://arxiv.org/abs/2611.26624v1)**
+
+3. **[TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming](http://arxiv.org/abs/2611.26619v1)**
+
+4. **[One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning](http://arxiv.org/abs/2611.26617v1)**
+
+5. **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](http://arxiv.org/abs/2611.26613v1)**
+
+6. **[Bio-PM-Guided Synthetic IMU Generation](http://arxiv.org/abs/2611.26607v1)**
+
+7. **[Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](http://arxiv.org/abs/2611.26603v1)**
+
+8. **[SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research](http://arxiv.org/abs/2611.26601v1)**
+
+9. **[Active Feature Acquisition by Distilling an Oracle Teacher](http://arxiv.org/abs/2611.26598v1)**
+
+10. **[PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation](http://arxiv.org/abs/2611.26596v1)**
+
+
+#### Blog Posts
+
+1. **[Data Processing Incidents on Inference Providers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)** by openrouter.ai
+
+2. **[The Chairs Are Back. The Coffee Is On. ☕](https://dev.to/thethirdcup/the-chairs-are-back-the-coffee-is-on-243p)** by xulingfeng
+
+3. **[Pandex – Official European Law for AI Agents, over MCP](https://www.pandex.io)** by pandex.io
+
+4. **[A VS Code extension to turn ANY free chatbot website into an AI agent (kind of)](https://dev.to/effessdev/a-vs-code-extension-to-turn-any-free-chatbot-website-into-an-ai-agent-kind-of-1n21)** by EffessDev
+
+5. **[Together.ai: Prompt Leakage for Requests](https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026)** by together.ai
+
+
+#### Trending Repos
+
+1. **[wshobson/agents](https://github.com/wshobson/agents)** — Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida ⭐ 42781
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-21</strong></summary>
 
 #### Papers

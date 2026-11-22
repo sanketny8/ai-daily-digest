@@ -1,94 +1,92 @@
 {
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "papers": [
     {
-      "title": "Time Series Structure Learning with Local Causal Parent Discovery",
-      "url": "https://arxiv.org/abs/2611.26232",
-      "summary": "Learning and inference on time series can pose significant statistical challenges, including autocorrelated observations, distribution shift over time, and the curse of dimensionality. These challenge"
-    },
-    {
-      "title": "Teaching Vision-Language-Action Models to Stop Safely",
-      "url": "https://arxiv.org/abs/2611.26239",
-      "summary": "Vision-language-action (VLA) models enable robots to perform diverse tasks from visual observations and language instructions. While prior work has explored task suppression and refusal, stopping proh"
-    },
-    {
-      "title": "PAD: Policy-Aware Data Valuation for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2611.25604",
-      "summary": "End-to-end autonomous driving increasingly depends on scaling training demonstrations, yet data growth does not guarantee proportional gains. However, additional data do not guarantee better policies:"
-    },
-    {
-      "title": "Lang-SVG: Hierarchical Image Vectorization with Language Priors",
-      "url": "https://arxiv.org/abs/2611.15941",
-      "summary": "Image vectorization reconstructs raster images as compact scalable vector graph- ics (SVG), providing a structured and editable code representation of images. However, most existing vectorization meth"
-    },
-    {
-      "title": "Squoosh Bench: Evaluating UX-1 on 318 Historical Website A/B Tests",
-      "url": "https://arxiv.org/abs/2611.25200",
-      "summary": "Experimentation teams must decide which proposed website changes to test with live traffic. We evaluated whether forecasts from simulated shoppers could inform that choice. We screened 412 historical "
-    },
-    {
       "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
-      "url": "https://arxiv.org/abs/2611.26627",
+      "url": "http://arxiv.org/abs/2611.26627v1",
       "summary": "Reinforcement learning (RL) post-training substantially improves the visual quality, text rendering, and compositional accuracy of diffusion transformers. Because capabilities such as rendering reques"
     },
     {
-      "title": "In Situ Training of Optical Neural Networks by Coding Agents",
-      "url": "https://arxiv.org/abs/2611.23875",
-      "summary": "Optical neural networks promise fast, energy-efficient computing, but every device departs from its design and must be trained with the hardware. In situ training relies on an expert-built calibrated "
+      "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
+      "url": "http://arxiv.org/abs/2611.26624v1",
+      "summary": "Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We pro"
     },
     {
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "url": "https://arxiv.org/abs/2611.21885",
-      "summary": "Language models are trained once, frozen and deployed: improving one again takes another training run, and a prompt, a scaffold or extra computation at inference is gone once the task ends. A frontier"
+      "title": "TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management and Layer-Wise Streaming",
+      "url": "http://arxiv.org/abs/2611.26619v1",
+      "summary": "Hybrid architectures have become mainstream among open-weight language models. Their global-attention and bounded-state layers maintain heterogeneous caches whose demands vary with context length and "
     },
     {
-      "title": "System 1 agents: a method for local, reliable and fast agentic AI",
-      "url": "https://arxiv.org/abs/2611.21053",
-      "summary": "Agentic artificial intelligence could automate analyses of sensitive clinical data, but current agents depend on large language models (LLMs). Cloud LLMs expose patient data. Local LLMs hallucinate, a"
+      "title": "One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning",
+      "url": "http://arxiv.org/abs/2611.26617v1",
+      "summary": "Videos reveal how the world changes, but rarely the actions that cause those changes. Latent action learning recovers such supervision from visual transitions, yet often learns the underlying dynamics"
     },
     {
-      "title": "Online Mistake Detection in Instruction-Conditioned Procedural Video",
-      "url": "https://arxiv.org/abs/2611.25567",
-      "summary": "An assistant monitoring a person performing a procedure is most useful when it can detect mistakes while there is still time to recover. This requires judging actions against task instructions as the "
+      "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
+      "url": "http://arxiv.org/abs/2611.26613v1",
+      "summary": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, exi"
+    },
+    {
+      "title": "Bio-PM-Guided Synthetic IMU Generation",
+      "url": "http://arxiv.org/abs/2611.26607v1",
+      "summary": "Collecting and labeling inertial measurement unit (IMU) data for human activity recognition (HAR) is expensive, and models trained on one group of subjects often fail to generalize to unseen individua"
+    },
+    {
+      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "url": "http://arxiv.org/abs/2611.26603v1",
+      "summary": "We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trad"
+    },
+    {
+      "title": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
+      "url": "http://arxiv.org/abs/2611.26601v1",
+      "summary": "LLM-based agents are becoming increasingly capable at discovering, validating and patching vulnerabilities in real software, and vendors and researchers report that this is already changing how vulner"
+    },
+    {
+      "title": "Active Feature Acquisition by Distilling an Oracle Teacher",
+      "url": "http://arxiv.org/abs/2611.26598v1",
+      "summary": "Acquiring every feature of an instance is often costly: a measurement can carry a monetary price, a time delay, or a privacy cost. Active Feature Acquisition (AFA) addresses this by learning a policy "
+    },
+    {
+      "title": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
+      "url": "http://arxiv.org/abs/2611.26596v1",
+      "summary": "Robotic vision-language-action (VLA) models can execute diverse individual manipulation skills, yet they still struggle with long-horizon loco-manipulation tasks, where temporal structure, skills, and"
     }
   ],
   "blog_posts": [
     {
-      "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-      "url": "https://signal.org/blog/protecting-your-privacy/",
-      "author": "signal.org"
+      "title": "Data Processing Incidents on Inference Providers",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "author": "openrouter.ai"
     },
     {
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "url": "https://arxiv.org/abs/2611.21885",
-      "author": "arxiv.org"
+      "title": "The Chairs Are Back. The Coffee Is On. ☕",
+      "url": "https://dev.to/thethirdcup/the-chairs-are-back-the-coffee-is-on-243p",
+      "author": "xulingfeng"
     },
     {
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "author": "theguardian.com"
+      "title": "Pandex – Official European Law for AI Agents, over MCP",
+      "url": "https://www.pandex.io",
+      "author": "pandex.io"
     },
     {
-      "title": "Markets plunge: Nasdaq erases 2026 gains, S&P, Dow in corrections",
-      "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-      "author": "nbcnews.com"
+      "title": "A VS Code extension to turn ANY free chatbot website into an AI agent (kind of)",
+      "url": "https://dev.to/effessdev/a-vs-code-extension-to-turn-any-free-chatbot-website-into-an-ai-agent-kind-of-1n21",
+      "author": "EffessDev"
     },
     {
-      "title": "ClawDOS – An AI coding agent for DOS",
-      "url": "http://ricapar.net/ClawDOS/",
-      "author": "ricapar.net"
-    },
-    {
-      "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-      "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-      "author": "researchgate.net"
-    },
-    {
-      "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
-      "url": "https://dev.to/codenewbie/tell-us-your-story-and-we-might-read-it-on-the-codenewbie-podcast-2840",
-      "author": "Lauren Lee👩🏼‍💻"
+      "title": "Together.ai: Prompt Leakage for Requests",
+      "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "author": "together.ai"
     }
   ],
-  "repos": [],
+  "repos": [
+    {
+      "name": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida",
+      "stars": 42781,
+      "language": "Python"
+    }
+  ],
   "tweets": []
 }
