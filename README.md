@@ -10,6 +10,54 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-23</strong></summary>
+
+#### Papers
+
+1. **[GameWM: Toward Next-Generation Video Games with Interaction-Centric World Models](https://arxiv.org/abs/2611.19247)**
+
+2. **[Motion-Aware Reward Modeling for Instruction-Guided Video Editing](https://arxiv.org/abs/2611.22495)**
+
+3. **[Intent Contracts: Taking Tools Away from Agents](https://arxiv.org/abs/2611.24025)**
+
+4. **[StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](https://arxiv.org/abs/2611.27915)**
+
+5. **[MemOnce: A Scalable Memory Architecture for Large Language Models](https://arxiv.org/abs/2611.27973)**
+
+6. **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)**
+
+7. **[Non-penetrating World Models](https://arxiv.org/abs/2611.27963)**
+
+8. **[cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction](https://arxiv.org/abs/2611.27193)**
+
+9. **[Explicit Style Extraction for Personalized Long-Form Text Generation](https://arxiv.org/abs/2611.27211)**
+
+10. **[Reading the Unreadable: Text-Aware Image Super-Resolution Needs Reasoning](https://arxiv.org/abs/2611.15449)**
+
+
+#### Blog Posts
+
+1. **[87% of the Anthropic power will come from gas and 11% from coal in 2028](https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/)** by betterdatacenterproject.com
+
+2. **[Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/)** by openai.com
+
+3. **[A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth](https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth)** by gpupartner.com
+
+4. **[Show HN: I built a game where you are an LLM's subagent](https://github.com/gulivan/worker755)** by github.com
+
+5. **[Progress map for the Lean formalization of Alessandro Masullo's manuscript](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3)** by claude.ai
+
+6. **[Localcode, open source agentic coding on your Mac with one command](https://github.com/mjwsolo/localcode)** by github.com
+
+7. **[0rwx – A simple model of AI usage, inspired by Unix permissions](https://0rwx.com/)** by 0rwx.com
+
+8. **[Agentics: Mushy Software](https://12gramsofcarbon.com/p/agentics-mushy-software)** by 12gramsofcarbon.com
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-22</strong></summary>
 
 #### Papers

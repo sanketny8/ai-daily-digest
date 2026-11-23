@@ -1,31 +1,4 @@
 {
-  "2026-10-23": {
-    "papers": [
-      "https://arxiv.org/abs/2610.27712",
-      "https://arxiv.org/abs/2610.25376",
-      "https://arxiv.org/abs/2610.19705",
-      "https://arxiv.org/abs/2610.26233",
-      "https://arxiv.org/abs/2610.24738",
-      "https://arxiv.org/abs/2610.31623",
-      "https://arxiv.org/abs/2610.30320",
-      "https://arxiv.org/abs/2610.31466",
-      "https://arxiv.org/abs/2610.29677",
-      "https://arxiv.org/abs/2610.20459"
-    ],
-    "blogs": [
-      "https://www.modelcompare.ai/blog/ai-models-controversial-take-on-humans",
-      "https://www.anthropic.com/research/formal-verification",
-      "https://www.typeui.sh/micro-interactions",
-      "https://dev.to/hanzla/the-hidden-bugs-behind-duplicate-api-requests-1npb"
-    ],
-    "repos": [
-      "https://github.com/HKUDS/Vibe-Trading",
-      "https://github.com/onyx-dot-app/onyx",
-      "https://github.com/Meloong-Git/PCL",
-      "https://github.com/alchaincyf/huashu-motion",
-      "https://github.com/dominikmartn/harp"
-    ]
-  },
   "2026-10-24": {
     "papers": [
       "https://arxiv.org/abs/2610.30043",
@@ -911,5 +884,30 @@
     "repos": [
       "https://github.com/wshobson/agents"
     ]
+  },
+  "2026-11-23": {
+    "papers": [
+      "https://arxiv.org/abs/2611.19247",
+      "https://arxiv.org/abs/2611.22495",
+      "https://arxiv.org/abs/2611.24025",
+      "https://arxiv.org/abs/2611.27915",
+      "https://arxiv.org/abs/2611.27973",
+      "https://arxiv.org/abs/2611.26613",
+      "https://arxiv.org/abs/2611.27963",
+      "https://arxiv.org/abs/2611.27193",
+      "https://arxiv.org/abs/2611.27211",
+      "https://arxiv.org/abs/2611.15449"
+    ],
+    "blogs": [
+      "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+      "https://openai.com/index/perplexity-and-intelligence/",
+      "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+      "https://github.com/gulivan/worker755",
+      "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
+      "https://github.com/mjwsolo/localcode",
+      "https://0rwx.com/",
+      "https://12gramsofcarbon.com/p/agentics-mushy-software"
+    ],
+    "repos": []
   }
 }
