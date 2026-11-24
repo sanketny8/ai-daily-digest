@@ -1,33 +1,4 @@
 {
-  "2026-10-24": {
-    "papers": [
-      "https://arxiv.org/abs/2610.30043",
-      "https://arxiv.org/abs/2610.22722",
-      "https://arxiv.org/abs/2610.04184",
-      "https://arxiv.org/abs/2610.25835",
-      "https://arxiv.org/abs/2610.31198",
-      "https://arxiv.org/abs/2610.24385",
-      "https://arxiv.org/abs/2610.24383",
-      "https://arxiv.org/abs/2610.30418",
-      "https://arxiv.org/abs/2610.28950",
-      "https://arxiv.org/abs/2610.31651"
-    ],
-    "blogs": [
-      "https://block.xyz/dessa",
-      "https://openai.com/index/securing-our-frontier-model-training-environment/",
-      "https://dev.to/kumuda/i-built-a-pixel-hero-that-nags-me-to-drink-water-and-runs-100-on-my-laptop-2ilb",
-      "https://danielball.com/notes/ai_image_generation.html",
-      "https://dev.to/sarvar_04/i-let-an-open-model-delete-1242-of-my-saved-articles-on-purpose-i-feel-lighter-l7f",
-      "https://dev.to/sanidhya_at_mlh/5-steps-on-how-to-not-loose-at-a-hackathon-3hd1"
-    ],
-    "repos": [
-      "https://github.com/virgiliojr94/book-to-skill",
-      "https://github.com/SnailSploit/Claude-Red",
-      "https://github.com/Mailu/Mailu",
-      "https://github.com/Renhuai123/ziwei-doushu",
-      "https://github.com/Anil-matcha/open-duet"
-    ]
-  },
   "2026-10-25": {
     "papers": [
       "http://arxiv.org/abs/2610.31670v1",
@@ -907,6 +878,29 @@
       "https://github.com/mjwsolo/localcode",
       "https://0rwx.com/",
       "https://12gramsofcarbon.com/p/agentics-mushy-software"
+    ],
+    "repos": []
+  },
+  "2026-11-24": {
+    "papers": [
+      "https://arxiv.org/abs/2611.12164",
+      "https://arxiv.org/abs/2611.28489",
+      "https://arxiv.org/abs/2611.18639",
+      "https://arxiv.org/abs/2611.29619",
+      "https://arxiv.org/abs/2611.26745",
+      "https://arxiv.org/abs/2611.31053",
+      "https://arxiv.org/abs/2611.30898",
+      "https://arxiv.org/abs/2611.31126",
+      "https://arxiv.org/abs/2611.25419",
+      "https://arxiv.org/abs/2611.30011"
+    ],
+    "blogs": [
+      "https://z.ai/blog/glm-5.4",
+      "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+      "https://openai.com/index/introducing-shirudo/",
+      "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9",
+      "https://www.alicecaml.org/blog/alice-v0-6-0/",
+      "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/"
     ],
     "repos": []
   }

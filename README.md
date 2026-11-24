@@ -10,6 +10,50 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-24</strong></summary>
+
+#### Papers
+
+1. **[Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood](https://arxiv.org/abs/2611.12164)**
+
+2. **[Open Vision Banana: An Open Framework for Unified Visual Perception through Generation in RGB Space](https://arxiv.org/abs/2611.28489)**
+
+3. **[SynthDCB: World Distillation for Scalable Device Control Benchmarking](https://arxiv.org/abs/2611.18639)**
+
+4. **[Wactorz: Self-Writing LLM Agents That Discover, Repair, and Migrate at the Edge](https://arxiv.org/abs/2611.29619)**
+
+5. **[MomentMem: Memorizing Key Moments for Robot Manipulation](https://arxiv.org/abs/2611.26745)**
+
+6. **[ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation](https://arxiv.org/abs/2611.31053)**
+
+7. **[World Models as Native Latent Action Models](https://arxiv.org/abs/2611.30898)**
+
+8. **[WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models](https://arxiv.org/abs/2611.31126)**
+
+9. **[DiLE: Discrimination-Aware Latent-Space Learning for Universal Multimodal Embeddings](https://arxiv.org/abs/2611.25419)**
+
+10. **[MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research](https://arxiv.org/abs/2611.30011)**
+
+
+#### Blog Posts
+
+1. **[GLM-5.4: Toward generalized coding with our first loop transformer](https://z.ai/blog/glm-5.4)** by z.ai
+
+2. **[VP ≠ VNP over Every Field](https://github.com/anthropics/formal-math/tree/main/vp-vnp)** by github.com
+
+3. **[Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux](https://openai.com/index/introducing-shirudo/)** by openai.com
+
+4. **[Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo](https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9)** by Raju Dandigam
+
+5. **[Alice v0.6.0](https://www.alicecaml.org/blog/alice-v0-6-0/)** by olex
+
+6. **[Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex](https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/)** by philippdubach.com
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-23</strong></summary>
 
 #### Papers
