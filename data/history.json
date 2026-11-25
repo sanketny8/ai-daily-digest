@@ -1,32 +1,4 @@
 {
-  "2026-10-25": {
-    "papers": [
-      "http://arxiv.org/abs/2610.31670v1",
-      "http://arxiv.org/abs/2610.31667v1",
-      "http://arxiv.org/abs/2610.31663v1",
-      "http://arxiv.org/abs/2610.31662v1",
-      "http://arxiv.org/abs/2610.31659v1",
-      "http://arxiv.org/abs/2610.31657v1",
-      "http://arxiv.org/abs/2610.31656v1",
-      "http://arxiv.org/abs/2610.31650v1",
-      "http://arxiv.org/abs/2610.31646v1",
-      "http://arxiv.org/abs/2610.31642v1"
-    ],
-    "blogs": [
-      "https://actu.epfl.ch/news/neural-chip-decodes-interactions-between-brain-r-2/",
-      "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
-      "https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups/",
-      "https://xingjianbai.com/reactive-optimizers/",
-      "https://dev.to/sbis04/sloth-reads-an-open-model-reads-my-read-later-pile-overnight-then-reads-me-the-good-ones-3o14"
-    ],
-    "repos": [
-      "https://github.com/google-gemini/gemini-cli",
-      "https://github.com/crewAIInc/crewAI",
-      "https://github.com/Nutlope/hallmark",
-      "https://github.com/agentskills/agentskills",
-      "https://github.com/makecindy/cindy"
-    ]
-  },
   "2026-10-26": {
     "papers": [
       "https://arxiv.org/abs/2610.23234",
@@ -901,6 +873,32 @@
       "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9",
       "https://www.alicecaml.org/blog/alice-v0-6-0/",
       "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/"
+    ],
+    "repos": []
+  },
+  "2026-11-25": {
+    "papers": [
+      "https://arxiv.org/abs/2611.30963",
+      "https://arxiv.org/abs/2611.33148",
+      "https://arxiv.org/abs/2611.31442",
+      "https://arxiv.org/abs/2611.33020",
+      "https://arxiv.org/abs/2611.32973",
+      "https://arxiv.org/abs/2611.32639",
+      "https://arxiv.org/abs/2611.32884",
+      "https://arxiv.org/abs/2611.25509",
+      "https://arxiv.org/abs/2611.33010",
+      "https://arxiv.org/abs/2611.32423"
+    ],
+    "blogs": [
+      "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "https://greydanus.github.io/2026/11/12/pengpt/",
+      "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+      "https://github.com/sous-labs/songe",
+      "https://gpu-demo-gallery.pages.dev/",
+      "https://masondata.ai/",
+      "https://www.anthropic.com/research/working-with-ai"
     ],
     "repos": []
   }

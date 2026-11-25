@@ -10,6 +10,56 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-25</strong></summary>
+
+#### Papers
+
+1. **[Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation](https://arxiv.org/abs/2611.30963)**
+
+2. **[CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies](https://arxiv.org/abs/2611.33148)**
+
+3. **[Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study](https://arxiv.org/abs/2611.31442)**
+
+4. **[GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?](https://arxiv.org/abs/2611.33020)**
+
+5. **[SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers](https://arxiv.org/abs/2611.32973)**
+
+6. **[ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning](https://arxiv.org/abs/2611.32639)**
+
+7. **[Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe](https://arxiv.org/abs/2611.32884)**
+
+8. **[LingSante MedGuard Technical Report](https://arxiv.org/abs/2611.25509)**
+
+9. **[Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies](https://arxiv.org/abs/2611.33010)**
+
+10. **[Factorized Context Attention: From Emulated to Native Grid Probing](https://arxiv.org/abs/2611.32423)**
+
+
+#### Blog Posts
+
+1. **[LLM agents work for their parent companies, not for you](https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/)** by michaelharley.net
+
+2. **[Matrix Multiplication is Θ(n^2.25) [pdf]](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf)** by github.com
+
+3. **[GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/)** by openai.com
+
+4. **[PenGPT: A Generative Transformer for Handwriting and Sketches](https://greydanus.github.io/2026/11/12/pengpt/)** by greydanus.github.io
+
+5. **[Models Can Communicate via Inference Servers Despite Being Sandboxed](https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being)** by lesswrong.com
+
+6. **[A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe)** by github.com
+
+7. **[Show HN: Old Nvidia and ATI tech demos, running again in the browser](https://gpu-demo-gallery.pages.dev/)** by gpu-demo-gallery.pages.dev
+
+8. **[Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage](https://masondata.ai/)** by masondata.ai
+
+9. **[Working with AI](https://www.anthropic.com/research/working-with-ai)** by anthropic.com
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-24</strong></summary>
 
 #### Papers
