@@ -10,6 +10,50 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-26</strong></summary>
+
+#### Papers
+
+1. **[Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147)**
+
+2. **[Simulator-as-Proxy World Model for Robot Manipulation](https://arxiv.org/abs/2611.32786)**
+
+3. **[Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models](https://arxiv.org/abs/2611.33307)**
+
+4. **[When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL](https://arxiv.org/abs/2611.34777)**
+
+5. **[Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents](https://arxiv.org/abs/2611.34756)**
+
+6. **[A Mesh for Every Moment](https://arxiv.org/abs/2611.34939)**
+
+7. **[DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data](https://arxiv.org/abs/2611.33579)**
+
+8. **[Let Vision-Language Models Generate Images through Their Representations](https://arxiv.org/abs/2611.31237)**
+
+9. **[DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671)**
+
+10. **[Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock](https://arxiv.org/abs/2611.30895)**
+
+
+#### Blog Posts
+
+1. **[Rumors swirling that labs might have cracked Factoring in P](https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/)** by reddit.com
+
+2. **[GPT-6.2 Astra is the first model to beat Googlers' code golf records](https://bjin.github.io/go-codegolf-benchmark/#leaderboard)** by bjin.github.io
+
+3. **[OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster](https://twitter.com/thsottiaux/status/2125784147889393806)** by twitter.com
+
+4. **[The polynomial Hirsch conjecture is false [pdf]](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf)** by github.com
+
+5. **[Show HN: An agent skill that optimizes code with falsifiable hypotheses](https://chszlab.github.io/AgenticAlgorithmEngineering/)** by chszlab.github.io
+
+6. **[I Built AI Test Automation. Today, I Went Back to Manual Testing.](https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh)** by xulingfeng
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-25</strong></summary>
 
 #### Papers
