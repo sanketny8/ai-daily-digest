@@ -10,6 +10,48 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-27</strong></summary>
+
+#### Papers
+
+1. **[So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes](https://arxiv.org/abs/2611.31155)**
+
+2. **[Pretrained Tabular Features and the Measurement of Financial Proximity](https://arxiv.org/abs/2611.31491)**
+
+3. **[Guarding with Judgment: Learning to Intervene for Multimodal Safety](https://arxiv.org/abs/2611.28849)**
+
+4. **[What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models](https://arxiv.org/abs/2611.31619)**
+
+5. **[Generation as Reverse Encoding](https://arxiv.org/abs/2611.34782)**
+
+6. **[When an AI agent makes a mistake in a database, what decides the damage?](https://arxiv.org/abs/2611.30483)**
+
+7. **[Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238)**
+
+8. **[Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection](https://arxiv.org/abs/2611.34719)**
+
+9. **[OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://arxiv.org/abs/2611.34232)**
+
+10. **[DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](https://arxiv.org/abs/2611.34852)**
+
+
+#### Blog Posts
+
+1. **[OpenAI may be in cost control mode](https://micjm.com/blog/openai-is-in-cost-control-mode/)** by micjm.com
+
+2. **[Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email](https://techstackups.com/articles/google-workspace-ai-agents-mcp/)** by techstackups.com
+
+3. **[An introduction to uncertainty in machine learning](https://chrhenning.com/blog/2026/introduction-to-uncertainty/)** by chrhenning.com
+
+4. **[AI agents now control part of DeepMind's compute for Gemini experiments](https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/)** by the-decoder.com
+
+5. **[I Got Two AI Agents Talking. Then I Found Out They Weren't Hearing Each Other.](https://dev.to/kenielzep97/i-got-two-ai-agents-talking-then-i-found-out-they-werent-hearing-each-other-1fn6)** by Self-Correcting Systems
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-26</strong></summary>
 
 #### Papers

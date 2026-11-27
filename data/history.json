@@ -1,34 +1,4 @@
 {
-  "2026-10-27": {
-    "papers": [
-      "https://arxiv.org/abs/2610.35518",
-      "https://arxiv.org/abs/2610.31635",
-      "https://arxiv.org/abs/2610.35434",
-      "https://arxiv.org/abs/2610.34415",
-      "https://arxiv.org/abs/2610.33512",
-      "https://arxiv.org/abs/2610.33845",
-      "https://arxiv.org/abs/2610.34356",
-      "https://arxiv.org/abs/2610.35193",
-      "https://arxiv.org/abs/2610.23928",
-      "https://arxiv.org/abs/2610.34467"
-    ],
-    "blogs": [
-      "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
-      "https://magazine.sebastianraschka.com/p/building-reasoning-models",
-      "https://openai.com/index/introducing-gpt-6-1-terra/",
-      "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
-      "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model",
-      "https://shraiwi.com/blog/simd-fast-esp32s3/",
-      "https://github.com/FrigadeHQ/hob",
-      "https://blog.cloudflare.com/kv-cache-exposure-remediation/"
-    ],
-    "repos": [
-      "https://github.com/Significant-Gravitas/AutoGPT",
-      "https://github.com/gitroomhq/postiz-app",
-      "https://github.com/alchaincyf/huashu-design",
-      "https://github.com/NVIDIA/SkillSpector"
-    ]
-  },
   "2026-10-28": {
     "papers": [
       "https://arxiv.org/abs/2610.26030",
@@ -892,6 +862,28 @@
       "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
       "https://chszlab.github.io/AgenticAlgorithmEngineering/",
       "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh"
+    ],
+    "repos": []
+  },
+  "2026-11-27": {
+    "papers": [
+      "https://arxiv.org/abs/2611.31155",
+      "https://arxiv.org/abs/2611.31491",
+      "https://arxiv.org/abs/2611.28849",
+      "https://arxiv.org/abs/2611.31619",
+      "https://arxiv.org/abs/2611.34782",
+      "https://arxiv.org/abs/2611.30483",
+      "https://arxiv.org/abs/2611.32238",
+      "https://arxiv.org/abs/2611.34719",
+      "https://arxiv.org/abs/2611.34232",
+      "https://arxiv.org/abs/2611.34852"
+    ],
+    "blogs": [
+      "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+      "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
+      "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
+      "https://dev.to/kenielzep97/i-got-two-ai-agents-talking-then-i-found-out-they-werent-hearing-each-other-1fn6"
     ],
     "repos": []
   }
