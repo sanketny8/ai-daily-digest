@@ -1,31 +1,4 @@
 {
-  "2026-10-28": {
-    "papers": [
-      "https://arxiv.org/abs/2610.26030",
-      "https://arxiv.org/abs/2610.37624",
-      "https://arxiv.org/abs/2610.35864",
-      "https://arxiv.org/abs/2610.36791",
-      "https://arxiv.org/abs/2610.37381",
-      "https://arxiv.org/abs/2610.37255",
-      "https://arxiv.org/abs/2610.34674",
-      "https://arxiv.org/abs/2610.36077",
-      "https://arxiv.org/abs/2610.34921",
-      "https://arxiv.org/abs/2610.26185"
-    ],
-    "blogs": [
-      "https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude/",
-      "https://www.brangus.io/survival-llm",
-      "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
-      "https://www.anthropic.com/research/early-progress-drug-development",
-      "https://dev.to/xulingfeng/stratagems-32-the-ai-logged-a-withdrawal-p-took-it-as-proof-2jo2"
-    ],
-    "repos": [
-      "https://github.com/obra/superpowers",
-      "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "https://github.com/elayadesign/ai-design-skills"
-    ]
-  },
   "2026-10-29": {
     "papers": [
       "https://arxiv.org/abs/2601.15351",
@@ -884,6 +857,31 @@
       "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
       "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
       "https://dev.to/kenielzep97/i-got-two-ai-agents-talking-then-i-found-out-they-werent-hearing-each-other-1fn6"
+    ],
+    "repos": []
+  },
+  "2026-11-28": {
+    "papers": [
+      "https://arxiv.org/abs/2611.33885",
+      "https://arxiv.org/abs/2611.30025",
+      "https://arxiv.org/abs/2611.30723",
+      "https://arxiv.org/abs/2611.27112",
+      "https://arxiv.org/abs/2611.30494",
+      "https://arxiv.org/abs/2611.31516",
+      "http://arxiv.org/abs/2611.34942v1",
+      "http://arxiv.org/abs/2611.34938v1",
+      "http://arxiv.org/abs/2611.34935v1",
+      "http://arxiv.org/abs/2611.34934v1"
+    ],
+    "blogs": [
+      "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
+      "https://sessiongraph.ai/",
+      "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+      "https://blainehansen.me/post/mainstream-verifiable-language/",
+      "https://progrium.github.io/9ux/",
+      "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7"
     ],
     "repos": []
   }

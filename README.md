@@ -10,6 +10,54 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-28</strong></summary>
+
+#### Papers
+
+1. **[LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing](https://arxiv.org/abs/2611.33885)**
+
+2. **[Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning](https://arxiv.org/abs/2611.30025)**
+
+3. **[BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models](https://arxiv.org/abs/2611.30723)**
+
+4. **[Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](https://arxiv.org/abs/2611.27112)**
+
+5. **[Revisiting LLMs as Context Engineers](https://arxiv.org/abs/2611.30494)**
+
+6. **[InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion](https://arxiv.org/abs/2611.31516)**
+
+7. **[Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1)**
+
+8. **[Tokenisation is not in APX](http://arxiv.org/abs/2611.34938v1)**
+
+9. **[Can image generation help visual reasoning? An empirical study](http://arxiv.org/abs/2611.34935v1)**
+
+10. **[Attack Policy Selection can Mislead Monitor Evaluators](http://arxiv.org/abs/2611.34934v1)**
+
+
+#### Blog Posts
+
+1. **[GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)** by generativehistory.substack.com
+
+2. **[Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)** by research.google
+
+3. **[Build your own amp modeler: $78 DIY pedal kit from TONE3000](https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit)** by guitarworld.com
+
+4. **[SessionGraph: Visualize all your coding agent sessions in one interactive graph](https://sessiongraph.ai/)** by sessiongraph.ai
+
+5. **[Euclidean geometry in the asymptotic spectrum of tensors [pdf]](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)** by github.com
+
+6. **[The need for a formally verifiable mainstream programming language](https://blainehansen.me/post/mainstream-verifiable-language/)** by florianhartung
+
+7. **[9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)** by lproven
+
+8. **[Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo](https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7)** by Earl Grey
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-27</strong></summary>
 
 #### Papers
