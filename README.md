@@ -10,6 +10,45 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-29</strong></summary>
+
+#### Papers
+
+1. **[A gene informed benchmark for BioScoring of pathology foundation models](http://arxiv.org/abs/2611.34930v1)**
+
+2. **[Diverse Alternative Reasoning Traces for Hard Math Problems](http://arxiv.org/abs/2611.34928v1)**
+
+3. **[Mixture-of-Loops Transformer](http://arxiv.org/abs/2611.34923v1)**
+
+4. **[$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents](http://arxiv.org/abs/2611.34920v1)**
+
+5. **[Enhancing Maritime Domain Awareness using Latent Space Representations](http://arxiv.org/abs/2611.34899v1)**
+
+6. **[What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video](http://arxiv.org/abs/2611.34894v1)**
+
+
+#### Blog Posts
+
+1. **[GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)** by malspark.com
+
+2. **[Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)** by proceedings.iclr.cc
+
+3. **[The Comprehensive Guide to Encrypted Inference with Tees](https://trynito.ai/blog/encrypted-inference-tees)** by trynito.ai
+
+4. **[Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.](https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5)** by Earl Grey
+
+5. **[What If Every AI Model Was a Pokémon? I Built It.](https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl)** by Mohamed Ismail
+
+
+#### Trending Repos
+
+1. **[obra/superpowers](https://github.com/obra/superpowers)** — An agentic skills framework &amp; software development methodology that works. ⭐ 329365
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-28</strong></summary>
 
 #### Papers

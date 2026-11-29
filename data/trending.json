@@ -1,99 +1,72 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "papers": [
     {
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "url": "https://arxiv.org/abs/2611.33885",
-      "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when "
+      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+      "url": "http://arxiv.org/abs/2611.34930v1",
+      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no ins"
     },
     {
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "url": "https://arxiv.org/abs/2611.30025",
-      "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integrat"
+      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+      "url": "http://arxiv.org/abs/2611.34928v1",
+      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare unde"
     },
     {
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "url": "https://arxiv.org/abs/2611.30723",
-      "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced to"
+      "title": "Mixture-of-Loops Transformer",
+      "url": "http://arxiv.org/abs/2611.34923v1",
+      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism conne"
     },
     {
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "url": "https://arxiv.org/abs/2611.27112",
-      "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question:"
+      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "url": "http://arxiv.org/abs/2611.34920v1",
+      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic"
     },
     {
-      "title": "Revisiting LLMs as Context Engineers",
-      "url": "https://arxiv.org/abs/2611.30494",
-      "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without "
+      "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+      "url": "http://arxiv.org/abs/2611.34899v1",
+      "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly"
     },
     {
-      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-      "url": "https://arxiv.org/abs/2611.31516",
-      "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially "
-    },
-    {
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "url": "http://arxiv.org/abs/2611.34942v1",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an"
-    },
-    {
-      "title": "Tokenisation is not in APX",
-      "url": "http://arxiv.org/abs/2611.34938v1",
-      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX c"
-    },
-    {
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "url": "http://arxiv.org/abs/2611.34935v1",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and the"
-    },
-    {
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "url": "http://arxiv.org/abs/2611.34934v1",
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev"
+      "title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
+      "url": "http://arxiv.org/abs/2611.34894v1",
+      "summary": "How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress"
     }
   ],
   "blog_posts": [
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "author": "generativehistory.substack.com"
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "author": "malspark.com"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "author": "research.google"
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "author": "proceedings.iclr.cc"
     },
     {
-      "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "author": "guitarworld.com"
+      "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+      "url": "https://trynito.ai/blog/encrypted-inference-tees",
+      "author": "trynito.ai"
     },
     {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "author": "sessiongraph.ai"
-    },
-    {
-      "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
-      "author": "github.com"
-    },
-    {
-      "title": "The need for a formally verifiable mainstream programming language",
-      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-      "author": "florianhartung"
-    },
-    {
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "url": "https://progrium.github.io/9ux/",
-      "author": "lproven"
-    },
-    {
-      "title": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
-      "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
       "author": "Earl Grey"
+    },
+    {
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "author": "Mohamed Ismail"
     }
   ],
-  "repos": [],
+  "repos": [
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "stars": 329365,
+      "language": "Shell"
+    }
+  ],
   "tweets": []
 }
