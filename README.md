@@ -10,6 +10,50 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-11-30</strong></summary>
+
+#### Papers
+
+1. **[One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples](https://arxiv.org/abs/2611.34430)**
+
+2. **[Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes](https://arxiv.org/abs/2611.37946)**
+
+3. **[Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560)**
+
+4. **[DMTP: A Better First Token for Block Drafting via MTP](https://arxiv.org/abs/2611.37561)**
+
+5. **[REE: A Scientific Research Entrance Exam for AI Agents](https://arxiv.org/abs/2611.34646)**
+
+6. **[ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](https://arxiv.org/abs/2611.36565)**
+
+7. **[A Mesh to Remember: Persistent Appearance for Interactive Video Worlds](https://arxiv.org/abs/2611.32445)**
+
+8. **[Ternix: Learning and Deploying Ternary Language Models with Shared Scaling](https://arxiv.org/abs/2611.36480)**
+
+9. **[Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/abs/2611.36099)**
+
+10. **[RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation](https://arxiv.org/abs/2611.03850)**
+
+
+#### Blog Posts
+
+1. **[Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)** by github.com
+
+2. **[New York Ban AI Chatbot Toys for 5 Years](https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot)** by governor.ny.gov
+
+3. **[Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896)** by arxiv.org
+
+4. **[Google CEO promises to review Gemini-related Google account bans](https://twitter.com/sundarpichai/status/2127253022636130380)** by twitter.com
+
+5. **[Program-as-Weights: A Programming Paradigm for Fuzzy Functions](https://arxiv.org/abs/2607.02512)** by lr0
+
+6. **[Thinking in the Overlap](https://medium.com/@blue___gene/thinking-in-the-overlap-7ddc5745c299)** by Piyush Yadav
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-29</strong></summary>
 
 #### Papers
