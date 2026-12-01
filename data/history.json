@@ -1,33 +1,4 @@
 {
-  "2026-10-31": {
-    "papers": [
-      "https://arxiv.org/abs/2610.38293",
-      "https://arxiv.org/abs/2610.38681",
-      "https://arxiv.org/abs/2610.39293",
-      "https://arxiv.org/abs/2610.34298",
-      "https://arxiv.org/abs/2609.05881",
-      "https://arxiv.org/abs/2610.40564",
-      "https://arxiv.org/abs/2610.23656",
-      "https://arxiv.org/abs/2610.39302",
-      "https://arxiv.org/abs/2610.38174",
-      "https://arxiv.org/abs/2610.39423"
-    ],
-    "blogs": [
-      "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-      "https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/",
-      "https://www.wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5",
-      "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
-      "https://dev.to/nathan_tarbert/my-open-source-project-is-brand-new-and-already-has-contributors-heres-what-i-did-3fb4",
-      "https://dev.to/kumuda/marigold-router-a-private-ofrenda-for-the-memories-we-refuse-to-lose-2e68"
-    ],
-    "repos": [
-      "https://github.com/anthropics/skills",
-      "https://github.com/MemPalace/mempalace",
-      "https://github.com/lightpanda-io/browser",
-      "https://github.com/langchain-ai/deepagents",
-      "https://github.com/NVIDIA-NeMo/Speech"
-    ]
-  },
   "2026-11-01": {
     "papers": [
       "http://arxiv.org/abs/2610.40655v1",
@@ -866,6 +837,33 @@
       "https://twitter.com/sundarpichai/status/2127253022636130380",
       "https://arxiv.org/abs/2607.02512",
       "https://medium.com/@blue___gene/thinking-in-the-overlap-7ddc5745c299"
+    ],
+    "repos": []
+  },
+  "2026-12-01": {
+    "papers": [
+      "https://arxiv.org/abs/2611.41862",
+      "https://arxiv.org/abs/2611.03617",
+      "https://arxiv.org/abs/2611.41771",
+      "https://arxiv.org/abs/2611.38050",
+      "https://arxiv.org/abs/2611.40949",
+      "https://arxiv.org/abs/2611.35534",
+      "https://arxiv.org/abs/2609.25498",
+      "https://arxiv.org/abs/2609.30115",
+      "https://arxiv.org/abs/2611.39477",
+      "https://arxiv.org/abs/2611.41292"
+    ],
+    "blogs": [
+      "https://github.com/QuixiAI/nvdriver",
+      "https://www.crowdgpt.net/",
+      "https://weights-as-code.pages.dev/",
+      "https://www.hetzner.com/ai/inference-api/",
+      "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "https://blog.cloudflare.com/open-clairic/",
+      "https://bel.belfortlabs.com/",
+      "https://draftmux.raine.dev/",
+      "https://flaviocopes.com/google-ai-account-bans/"
     ],
     "repos": []
   }

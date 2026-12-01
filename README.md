@@ -10,6 +10,58 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-01</strong></summary>
+
+#### Papers
+
+1. **[Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2611.41862)**
+
+2. **[Tracing the Scientific Discovery Capacity of LLMs to Their Training Data](https://arxiv.org/abs/2611.03617)**
+
+3. **[Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://arxiv.org/abs/2611.41771)**
+
+4. **[NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature](https://arxiv.org/abs/2611.38050)**
+
+5. **[Will It Render? Learned Attention Steering for Object Presence in Text-to-Video](https://arxiv.org/abs/2611.40949)**
+
+6. **[SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches](https://arxiv.org/abs/2611.35534)**
+
+7. **[Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains](https://arxiv.org/abs/2609.25498)**
+
+8. **[Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis](https://arxiv.org/abs/2609.30115)**
+
+9. **[MoTA: Moment-Tilted Attention for Looped Transformers](https://arxiv.org/abs/2611.39477)**
+
+10. **[Eureka: Lean Proofs as a Public Research Service](https://arxiv.org/abs/2611.41292)**
+
+
+#### Blog Posts
+
+1. **[Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)** by github.com
+
+2. **[CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)** by crowdgpt.net
+
+3. **[I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)** by weights-as-code.pages.dev
+
+4. **[Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)** by hetzner.com
+
+5. **[Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)** by github.com
+
+6. **[People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)** by openai.com
+
+7. **[Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)** by blog.cloudflare.com
+
+8. **[Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/)** by bel.belfortlabs.com
+
+9. **[Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)** by draftmux.raine.dev
+
+10. **[It seems a Gemini ban might not be limited to just Gemini](https://flaviocopes.com/google-ai-account-bans/)** by flaviocopes.com
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-11-30</strong></summary>
 
 #### Papers
