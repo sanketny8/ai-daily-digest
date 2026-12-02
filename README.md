@@ -10,6 +10,52 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-02</strong></summary>
+
+#### Papers
+
+1. **[Representation-Augmented Diffusions](https://arxiv.org/abs/2611.38485)**
+
+2. **[SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://arxiv.org/abs/2611.36290)**
+
+3. **[Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations](https://arxiv.org/abs/2611.31621)**
+
+4. **[Contact-WAM: Unifying Geometry and Touch in World Action Models](https://arxiv.org/abs/2612.01086)**
+
+5. **[cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX](https://arxiv.org/abs/2611.38546)**
+
+6. **[Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts](https://arxiv.org/abs/2612.00485)**
+
+7. **[DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes](https://arxiv.org/abs/2611.40556)**
+
+8. **[Policy-Constrained Causal Repair for Tool-Using Agents](https://arxiv.org/abs/2612.00565)**
+
+9. **[Mighty Models, Terrible Teammates](https://arxiv.org/abs/2612.01514)**
+
+10. **[RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?](https://arxiv.org/abs/2611.36109)**
+
+
+#### Blog Posts
+
+1. **[Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)** by simonwillison.net
+
+2. **[Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)** by dwarkesh.com
+
+3. **[Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)** by blog.google
+
+4. **[Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC](https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/)** by praveenperera.com
+
+5. **[SubQSavant: 4M Context Window LLM](https://subq.ai/)** by subq.ai
+
+6. **[A counterexample to the invariant subspace problem [pdf]](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf)** by github.com
+
+7. **[What Managing Humans Taught Me About Managing Agents](https://dev.to/debashish_ghosal/what-managing-humans-taught-me-about-managing-agents-33m3)** by Debashish Ghosal
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-01</strong></summary>
 
 #### Papers

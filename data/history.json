@@ -1,32 +1,4 @@
 {
-  "2026-11-01": {
-    "papers": [
-      "http://arxiv.org/abs/2610.40655v1",
-      "http://arxiv.org/abs/2610.40654v1",
-      "http://arxiv.org/abs/2610.40649v1",
-      "http://arxiv.org/abs/2610.40647v1",
-      "http://arxiv.org/abs/2610.40644v1",
-      "http://arxiv.org/abs/2610.40643v1",
-      "http://arxiv.org/abs/2610.40641v1",
-      "http://arxiv.org/abs/2610.40637v1",
-      "http://arxiv.org/abs/2610.40636v1",
-      "http://arxiv.org/abs/2610.40627v1"
-    ],
-    "blogs": [
-      "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-      "https://twitter.com/jiahaoshao1/status/2116475922190922088",
-      "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
-      "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
-      "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
-      "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
-      "https://github.com/kerlenton/bootgpt"
-    ],
-    "repos": [
-      "https://github.com/THU-MAIC/OpenMAIC",
-      "https://github.com/vorssaint/vorssaint-utils",
-      "https://github.com/The-PR-Agent/pr-agent"
-    ]
-  },
   "2026-11-02": {
     "papers": [
       "https://arxiv.org/abs/2610.42149",
@@ -864,6 +836,30 @@
       "https://bel.belfortlabs.com/",
       "https://draftmux.raine.dev/",
       "https://flaviocopes.com/google-ai-account-bans/"
+    ],
+    "repos": []
+  },
+  "2026-12-02": {
+    "papers": [
+      "https://arxiv.org/abs/2611.38485",
+      "https://arxiv.org/abs/2611.36290",
+      "https://arxiv.org/abs/2611.31621",
+      "https://arxiv.org/abs/2612.01086",
+      "https://arxiv.org/abs/2611.38546",
+      "https://arxiv.org/abs/2612.00485",
+      "https://arxiv.org/abs/2611.40556",
+      "https://arxiv.org/abs/2612.00565",
+      "https://arxiv.org/abs/2612.01514",
+      "https://arxiv.org/abs/2611.36109"
+    ],
+    "blogs": [
+      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "https://subq.ai/",
+      "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+      "https://dev.to/debashish_ghosal/what-managing-humans-taught-me-about-managing-agents-33m3"
     ],
     "repos": []
   }
