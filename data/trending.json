@@ -1,92 +1,97 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "papers": [
     {
-      "title": "Representation-Augmented Diffusions",
-      "url": "https://arxiv.org/abs/2611.38485",
-      "summary": "Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic representations of the data. We propose Representation-Augmented Diffusions (RAD), a "
+      "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+      "url": "https://arxiv.org/abs/2612.03034",
+      "summary": "Shown two videos with the same content but different temporal structure, Multimodal LLMs (MLLMs) struggle to tell them apart. Motivated by the Platonic Representation Hypothesis, we ask: is the tempor"
     },
     {
-      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
-      "url": "https://arxiv.org/abs/2611.36290",
-      "summary": "Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots inc"
+      "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+      "url": "https://arxiv.org/abs/2612.03183",
+      "summary": "LLM pre-training commonly treats every token in a training sequence as an independent sample of the gradient. Under this assumption, gradient noise scales as 1/(BS) for batch size B and sequence lengt"
     },
     {
-      "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations",
-      "url": "https://arxiv.org/abs/2611.31621",
-      "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into"
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://arxiv.org/abs/2612.03329",
+      "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet"
     },
     {
-      "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
-      "url": "https://arxiv.org/abs/2612.01086",
-      "summary": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-ri"
+      "title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+      "url": "https://arxiv.org/abs/2609.30719",
+      "summary": "Decentralized finance (DeFi) protocols face a severe storage and latency barrier when embedding adaptive risk scoring directly inside Ethereum Virtual Machine (EVM) smart contracts: storing 100,000 FP"
     },
     {
-      "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
-      "url": "https://arxiv.org/abs/2611.38546",
-      "summary": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and ha"
+      "title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "url": "https://arxiv.org/abs/2612.04174",
+      "summary": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to enco"
     },
     {
-      "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
-      "url": "https://arxiv.org/abs/2612.00485",
-      "summary": "Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation w"
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "url": "https://arxiv.org/abs/2611.41874",
+      "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 1"
     },
     {
-      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
-      "url": "https://arxiv.org/abs/2611.40556",
-      "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation "
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://arxiv.org/abs/2612.04274",
+      "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own"
     },
     {
-      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
-      "url": "https://arxiv.org/abs/2612.00565",
-      "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail "
+      "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+      "url": "https://arxiv.org/abs/2611.33257",
+      "summary": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (T"
     },
     {
-      "title": "Mighty Models, Terrible Teammates",
-      "url": "https://arxiv.org/abs/2612.01514",
-      "summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream m"
+      "title": "GovernRAG: Governance of Retrieval and Response Generation",
+      "url": "https://arxiv.org/abs/2612.02208",
+      "summary": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, standard operating procedures, inspection reports, and troubleshooting records. A"
     },
     {
-      "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
-      "url": "https://arxiv.org/abs/2611.36109",
-      "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation"
+      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+      "url": "https://arxiv.org/abs/2612.01612",
+      "summary": "When poor lighting or blur hides camera detail, LiDAR and radar can still give driving vision-language models (VLMs) distance and motion measurements. Their benefit depends on how accurately the model"
     }
   ],
   "blog_posts": [
     {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "author": "simonwillison.net"
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "author": "openeurollm.eu"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "author": "dwarkesh.com"
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "author": "openai.com"
     },
     {
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "author": "blog.google"
-    },
-    {
-      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-      "author": "praveenperera.com"
-    },
-    {
-      "title": "SubQSavant: 4M Context Window LLM",
-      "url": "https://subq.ai/",
-      "author": "subq.ai"
-    },
-    {
-      "title": "A counterexample to the invariant subspace problem [pdf]",
-      "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "author": "github.com"
     },
     {
-      "title": "What Managing Humans Taught Me About Managing Agents",
-      "url": "https://dev.to/debashish_ghosal/what-managing-humans-taught-me-about-managing-agents-33m3",
-      "author": "Debashish Ghosal"
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "author": "ut-infraai.github.io"
+    },
+    {
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "author": "mistral.ai"
+    },
+    {
+      "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "author": "circleback.ai"
+    },
+    {
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "author": "Patrick Kelly"
+    },
+    {
+      "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
+      "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
+      "author": "Earl Grey"
     }
   ],
   "repos": [],

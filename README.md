@@ -10,6 +10,54 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-04</strong></summary>
+
+#### Papers
+
+1. **[Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs](https://arxiv.org/abs/2612.03034)**
+
+2. **[Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction](https://arxiv.org/abs/2612.03183)**
+
+3. **[Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://arxiv.org/abs/2612.03329)**
+
+4. **[Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models](https://arxiv.org/abs/2609.30719)**
+
+5. **[Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174)**
+
+6. **[Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](https://arxiv.org/abs/2611.41874)**
+
+7. **[What Survives Preregistered Testing in Multi-Agent Handoffs?](https://arxiv.org/abs/2612.04274)**
+
+8. **[SWGDN: Improving Gated Delta Networks with Sliding-Window Attention](https://arxiv.org/abs/2611.33257)**
+
+9. **[GovernRAG: Governance of Retrieval and Response Generation](https://arxiv.org/abs/2612.02208)**
+
+10. **[Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs](https://arxiv.org/abs/2612.01612)**
+
+
+#### Blog Posts
+
+1. **[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)** by openeurollm.eu
+
+2. **[Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)** by openai.com
+
+3. **[MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4)** by github.com
+
+4. **[Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)** by ut-infraai.github.io
+
+5. **[Mistral Crash Dynamics, aka Crashtral](https://mistral.ai/news/mistral-crash-dynamics/)** by mistral.ai
+
+6. **[We moved 1.7 TB off pgvector to our own Rust search engine](https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector)** by circleback.ai
+
+7. **[How I Turned Gemini Neon Into a Full Video Production Pipeline](https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85)** by Patrick Kelly
+
+8. **[Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!](https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d)** by Earl Grey
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-02</strong></summary>
 
 #### Papers

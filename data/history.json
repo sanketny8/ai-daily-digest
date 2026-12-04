@@ -1,66 +1,4 @@
 {
-  "2026-11-02": {
-    "papers": [
-      "https://arxiv.org/abs/2610.42149",
-      "https://arxiv.org/abs/2610.29617",
-      "https://arxiv.org/abs/2610.41260",
-      "https://arxiv.org/abs/2610.42136",
-      "https://arxiv.org/abs/2610.39086",
-      "https://arxiv.org/abs/2610.40738",
-      "https://arxiv.org/abs/2610.40636",
-      "https://arxiv.org/abs/2610.40945",
-      "https://arxiv.org/abs/2610.40799",
-      "https://arxiv.org/abs/2610.42141"
-    ],
-    "blogs": [
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
-      "https://dev.to/chet103cc/i-grepped-for-ts-ignore-and-found-zero-then-i-grepped-for-the-cast-nobody-bans-723",
-      "https://dev.to/mashraf_aiman/how-to-make-link-to-saas-launch-video-system-5a8k",
-      "https://chaosmanage.github.io/i-killed-unlimited-chatgpt/"
-    ],
-    "repos": [
-      "https://github.com/patchy631/ai-engineering-hub",
-      "https://github.com/cjpais/Handy",
-      "https://github.com/eriklindernoren/ML-From-Scratch",
-      "https://github.com/oraios/serena",
-      "https://github.com/FlashML-org/FreeToken",
-      "https://github.com/kornia/kornia"
-    ]
-  },
-  "2026-11-03": {
-    "papers": [
-      "https://arxiv.org/abs/2611.02633",
-      "https://arxiv.org/abs/2611.03602",
-      "https://arxiv.org/abs/2611.03178",
-      "https://arxiv.org/abs/2610.41574",
-      "https://arxiv.org/abs/2611.03526",
-      "https://arxiv.org/abs/2611.01484",
-      "https://arxiv.org/abs/2611.03126",
-      "https://arxiv.org/abs/2611.03092",
-      "https://arxiv.org/abs/2611.01560",
-      "https://arxiv.org/abs/2611.02102"
-    ],
-    "blogs": [
-      "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
-      "https://openai.com/index/scaling-git-at-openai/",
-      "https://www.bloomberg.com/news/features/2026-09-17/san-francisco-s-ai-wealth-boom-skirts-engineers-as-openai-anthropic-ipos-near",
-      "https://momentic.ai/",
-      "https://twitter.com/OcanaSantero/status/2115442964574908902",
-      "https://arxiv.org/abs/2610.37741",
-      "https://stephenjgallagher.substack.com/p/ai-can-draw-blueprints-now",
-      "https://longcat.ai/blog/longcat-2.5/",
-      "https://deploymentsafety.openai.com/gpt-rosalind-6"
-    ],
-    "repos": [
-      "https://github.com/paperclipai/paperclip",
-      "https://github.com/karpathy/nanochat",
-      "https://github.com/p-e-w/heretic",
-      "https://github.com/deepseek-ai/dsh-superagent-prototype",
-      "https://github.com/vercel-labs/agent-desktop",
-      "https://github.com/max-sixty/worktrunk",
-      "https://github.com/beenuar/AiSOC"
-    ]
-  },
   "2026-11-04": {
     "papers": [
       "https://arxiv.org/abs/2611.03360",
@@ -860,6 +798,31 @@
       "https://subq.ai/",
       "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
       "https://dev.to/debashish_ghosal/what-managing-humans-taught-me-about-managing-agents-33m3"
+    ],
+    "repos": []
+  },
+  "2026-12-04": {
+    "papers": [
+      "https://arxiv.org/abs/2612.03034",
+      "https://arxiv.org/abs/2612.03183",
+      "https://arxiv.org/abs/2612.03329",
+      "https://arxiv.org/abs/2609.30719",
+      "https://arxiv.org/abs/2612.04174",
+      "https://arxiv.org/abs/2611.41874",
+      "https://arxiv.org/abs/2612.04274",
+      "https://arxiv.org/abs/2611.33257",
+      "https://arxiv.org/abs/2612.02208",
+      "https://arxiv.org/abs/2612.01612"
+    ],
+    "blogs": [
+      "https://openeurollm.eu/blog/prelude-announcement",
+      "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "https://github.com/MiniMax-AI/MiniMax-M4",
+      "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "https://mistral.ai/news/mistral-crash-dynamics/",
+      "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d"
     ],
     "repos": []
   }
