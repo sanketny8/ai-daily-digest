@@ -1,33 +1,4 @@
 {
-  "2026-11-04": {
-    "papers": [
-      "https://arxiv.org/abs/2611.03360",
-      "https://arxiv.org/abs/2611.05377",
-      "https://arxiv.org/abs/2611.04418",
-      "https://arxiv.org/abs/2611.05255",
-      "https://arxiv.org/abs/2611.05163",
-      "https://arxiv.org/abs/2611.02017",
-      "https://arxiv.org/abs/2610.39813",
-      "https://arxiv.org/abs/2611.04303",
-      "https://arxiv.org/abs/2611.05036",
-      "https://arxiv.org/abs/2610.36915"
-    ],
-    "blogs": [
-      "https://arxiv.org/abs/2605.29713",
-      "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
-      "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
-      "https://openathena.ai/blog/there-is-no-posttraining-data-commons/",
-      "https://dev.to/chet103cc/nano-banana-21-fourteen-references-four-that-matter-247b",
-      "https://rikiyat.github.io/blog/weight-space-programming/"
-    ],
-    "repos": [
-      "https://github.com/D4Vinci/Scrapling",
-      "https://github.com/blader/humanizer",
-      "https://github.com/JustVugg/colibri",
-      "https://github.com/agent0ai/agent-zero",
-      "https://github.com/Usagi-org/ai-goofish-monitor"
-    ]
-  },
   "2026-11-05": {
     "papers": [
       "https://arxiv.org/abs/2611.03404",
@@ -825,5 +796,42 @@
       "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d"
     ],
     "repos": []
+  },
+  "2026-12-05": {
+    "papers": [
+      "https://arxiv.org/abs/2612.04936",
+      "https://arxiv.org/abs/2610.10703",
+      "https://arxiv.org/abs/2612.02599",
+      "https://arxiv.org/abs/2612.06280",
+      "https://arxiv.org/abs/2612.06207",
+      "https://arxiv.org/abs/2612.04874",
+      "https://arxiv.org/abs/2612.02295",
+      "https://arxiv.org/abs/2611.33145",
+      "https://arxiv.org/abs/2603.26738",
+      "https://arxiv.org/abs/2611.36740"
+    ],
+    "blogs": [
+      "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "https://echo.ls/dots-cwc/",
+      "https://spectrum.ieee.org/anthropic-ipo-security",
+      "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "https://andonlabs.com/evals/mmm-bench",
+      "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
+    ],
+    "repos": [
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "https://github.com/TauricResearch/TradingAgents",
+      "https://github.com/vllm-project/vllm",
+      "https://github.com/PaddlePaddle/PaddleOCR",
+      "https://github.com/Infisical/infisical",
+      "https://github.com/thesysdev/openui",
+      "https://github.com/ethanplusai/sellbird",
+      "https://github.com/wrong-nebula/forma"
+    ]
   }
 }

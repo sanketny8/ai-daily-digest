@@ -10,6 +10,79 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-05</strong></summary>
+
+#### Papers
+
+1. **[Copanion: Towards a Trustworthy Autonomous Research Agent](https://arxiv.org/abs/2612.04936)**
+
+2. **[Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal](https://arxiv.org/abs/2610.10703)**
+
+3. **[ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments](https://arxiv.org/abs/2612.02599)**
+
+4. **[IPE: Inverse Physics Engine for Video](https://arxiv.org/abs/2612.06280)**
+
+5. **[Diffusion-Based View Synthesis Revisited](https://arxiv.org/abs/2612.06207)**
+
+6. **[TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](https://arxiv.org/abs/2612.04874)**
+
+7. **[SkillVec: Extracting Composable Skills via Weight-Space Editing](https://arxiv.org/abs/2612.02295)**
+
+8. **[Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild](https://arxiv.org/abs/2611.33145)**
+
+9. **[SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging](https://arxiv.org/abs/2603.26738)**
+
+10. **[Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex](https://arxiv.org/abs/2611.36740)**
+
+
+#### Blog Posts
+
+1. **[Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)** by noemamag.com
+
+2. **[My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)** by echo.ls
+
+3. **[Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)** by spectrum.ieee.org
+
+4. **[Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)** by theguardian.com
+
+5. **[OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)** by github.com
+
+6. **[OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)** by newscientist.com
+
+7. **[Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)** by anthropic.com
+
+8. **[Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)** by andonlabs.com
+
+9. **[I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈](https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d)** by EffessDev
+
+10. **[Her AI Studio's year-end fundraiser is live, and we'd love your help!](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha)** by Jess Lee
+
+
+#### Trending Repos
+
+1. **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. ⭐ 158943
+
+2. **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** — 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. ⭐ 146925
+
+3. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** — TradingAgents: Towards Agentic Finance Research ⭐ 125366
+
+4. **[vllm-project/vllm](https://github.com/vllm-project/vllm)** — A high-throughput and memory-efficient inference and serving engine for LLMs ⭐ 98241
+
+5. **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** — Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. ⭐ 93816
+
+6. **[Infisical/infisical](https://github.com/Infisical/infisical)** — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. ⭐ 31548
+
+7. **[thesysdev/openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI ⭐ 17568
+
+8. **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and h ⭐ 8409
+
+9. **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server ⭐ 8357
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-04</strong></summary>
 
 #### Papers
