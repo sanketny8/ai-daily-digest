@@ -10,6 +10,73 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-06</strong></summary>
+
+#### Papers
+
+1. **[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)**
+
+2. **[Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)**
+
+3. **[Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)**
+
+4. **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)**
+
+5. **[Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)**
+
+6. **[Sphere Encoders for One-Step Text-to-Image Generation](http://arxiv.org/abs/2612.06311v1)**
+
+7. **[Introspective Features for Failure Prediction in Vision-Language-Action Models](http://arxiv.org/abs/2612.06308v1)**
+
+8. **[Low-entanglement tensor-network reservoir computing with memory provided by width](http://arxiv.org/abs/2612.06309v1)**
+
+9. **[Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](http://arxiv.org/abs/2612.06305v1)**
+
+10. **[MINDI: The Missing Instance Dimension in Visual Foundation Models](http://arxiv.org/abs/2612.06304v1)**
+
+
+#### Blog Posts
+
+1. **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** by anthropic.com
+
+2. **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** by mistral.ai
+
+3. **[OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)** by github.com
+
+4. **[Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)** by ghollbeck.github.io
+
+5. **[I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn)** by Puneet Kumar Mishra
+
+6. **[Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp](https://github.com/haschka/qe)** by github.com
+
+7. **[Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com)** by d20bench.com
+
+
+#### Trending Repos
+
+1. **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. ⭐ 135258
+
+2. **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** — AI agents running research on single-GPU nanochat training automatically ⭐ 101468
+
+3. **[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)** — 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 ⭐ 88805
+
+4. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. ⭐ 81377
+
+5. **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser  ⭐ 77570
+
+6. **[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)** — A skill to stop your coding agent from burying the answer. ADHD-friendly output. ⭐ 64755
+
+7. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. ⭐ 52433
+
+8. **[jundot/omlx](https://github.com/jundot/omlx)** — LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar ⭐ 24576
+
+9. **[AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** — Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal ⭐ 16985
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-05</strong></summary>
 
 #### Papers
