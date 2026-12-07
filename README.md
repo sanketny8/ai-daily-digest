@@ -10,6 +10,61 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-07</strong></summary>
+
+#### Papers
+
+1. **[Motion-Language Alignment Without Paired Motion-Text Supervision](https://arxiv.org/abs/2612.06960)**
+
+2. **[EventWorld: Forecasting Future Geometry from Events Alone](https://arxiv.org/abs/2612.03691)**
+
+3. **[One2multi Learning](https://arxiv.org/abs/2611.35696)**
+
+4. **[Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes](https://arxiv.org/abs/2611.36923)**
+
+5. **[Synthetic Triangulation Matting for Translucent Color-Key Assets](https://arxiv.org/abs/2612.02063)**
+
+6. **[WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents](https://arxiv.org/abs/2612.02298)**
+
+7. **[GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](https://arxiv.org/abs/2611.40739)**
+
+8. **[BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](https://arxiv.org/abs/2612.07080)**
+
+9. **[Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation](https://arxiv.org/abs/2612.05610)**
+
+10. **[Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models](https://arxiv.org/abs/2611.38708)**
+
+
+#### Blog Posts
+
+1. **[Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)** by hy.tencent.ai
+
+2. **[Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)** by twitter.com
+
+3. **[Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536)** by twitter.com
+
+4. **[Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network)** by vectoral.com
+
+5. **[Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)** by blog.google
+
+6. **[Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.](https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj)** by Earl Grey
+
+7. **[From Self-Sustaining Agents to "Binge Building": Are We Entering Software’s Avatar Era?](https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci)** by amananandrai
+
+
+#### Trending Repos
+
+1. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team ⭐ 8158
+
+2. **[ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm)** — Run LLMs with MLX ⭐ 7871
+
+3. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one ⭐ 7818
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-06</strong></summary>
 
 #### Papers

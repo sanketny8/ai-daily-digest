@@ -1,156 +1,114 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "papers": [
     {
-      "title": "Agentic Geometric Perception",
-      "url": "http://arxiv.org/abs/2612.06322v1",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore"
+      "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+      "url": "https://arxiv.org/abs/2612.06960",
+      "summary": "Learning motion--language embeddings typically requires costly paired annotations that limit scalability and generalization. We propose a method that transfers knowledge from a frozen video--language "
     },
     {
-      "title": "Linear? Representation? Hypothesis?",
-      "url": "http://arxiv.org/abs/2612.06321v1",
-      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil"
+      "title": "EventWorld: Forecasting Future Geometry from Events Alone",
+      "url": "https://arxiv.org/abs/2612.03691",
+      "summary": "Recent geometry world models accurately forecast future geometry from RGB videos. However, forecasting depends on scene motion, which RGB frames capture poorly under fast motion and extreme illuminati"
     },
     {
-      "title": "Learning to Learn Experiential Knowledge",
-      "url": "http://arxiv.org/abs/2612.06319v1",
-      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl"
+      "title": "One2multi Learning",
+      "url": "https://arxiv.org/abs/2611.35696",
+      "summary": "Training models to perform visual tasks typically requires task-specific annotations, which become increasingly costly to collect as scene complexity grows. Inspired by humans' ability to acquire visu"
     },
     {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "url": "http://arxiv.org/abs/2612.06318v1",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro"
+      "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
+      "url": "https://arxiv.org/abs/2611.36923",
+      "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate"
     },
     {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "url": "http://arxiv.org/abs/2612.06312v1",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi"
+      "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
+      "url": "https://arxiv.org/abs/2612.02063",
+      "summary": "Translucent structures such as veils, glassware, and thin fabrics cannot be uniquely separated from a single uniform screen because three RGB channels must specify both foreground color and alpha. Cla"
     },
     {
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "url": "http://arxiv.org/abs/2612.06311v1",
-      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging "
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "url": "https://arxiv.org/abs/2612.02298",
+      "summary": "Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric k"
     },
     {
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "url": "http://arxiv.org/abs/2612.06308v1",
-      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of"
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "url": "https://arxiv.org/abs/2611.40739",
+      "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) "
     },
     {
-      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-      "url": "http://arxiv.org/abs/2612.06309v1",
-      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoi"
+      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+      "url": "https://arxiv.org/abs/2612.07080",
+      "summary": "The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot con"
     },
     {
-      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-      "url": "http://arxiv.org/abs/2612.06305v1",
-      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su"
+      "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+      "url": "https://arxiv.org/abs/2612.05610",
+      "summary": "Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal "
     },
     {
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "url": "http://arxiv.org/abs/2612.06304v1",
-      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual "
+      "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2611.38708",
+      "summary": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering"
     }
   ],
   "blog_posts": [
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "author": "anthropic.com"
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "author": "hy.tencent.ai"
     },
     {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "author": "mistral.ai"
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "author": "twitter.com"
     },
     {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "author": "github.com"
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "author": "twitter.com"
     },
     {
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "author": "ghollbeck.github.io"
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "author": "vectoral.com"
     },
     {
-      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "author": "Puneet Kumar Mishra"
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "author": "blog.google"
     },
     {
-      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
-      "url": "https://github.com/haschka/qe",
-      "author": "github.com"
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "author": "Earl Grey"
     },
     {
-      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "url": "https://d20bench.com",
-      "author": "d20bench.com"
+      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+      "author": "amananandrai"
     }
   ],
   "repos": [
     {
-      "name": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 135258,
-      "language": ""
-    },
-    {
-      "name": "karpathy/autoresearch",
-      "url": "https://github.com/karpathy/autoresearch",
-      "description": "AI agents running research on single-GPU nanochat training automatically",
-      "stars": 101468,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 8158,
       "language": "Python"
     },
     {
-      "name": "datawhalechina/hello-agents",
-      "url": "https://github.com/datawhalechina/hello-agents",
-      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "stars": 88805,
+      "name": "ml-explore/mlx-lm",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "description": "Run LLMs with MLX",
+      "stars": 7871,
       "language": "Python"
     },
     {
-      "name": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "stars": 81377,
-      "language": "Python"
-    },
-    {
-      "name": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser ",
-      "stars": 77570,
-      "language": "Python"
-    },
-    {
-      "name": "ayghri/i-have-adhd",
-      "url": "https://github.com/ayghri/i-have-adhd",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 64755,
-      "language": "Python"
-    },
-    {
-      "name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "stars": 52433,
-      "language": "C++"
-    },
-    {
-      "name": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "stars": 24576,
-      "language": "Python"
-    },
-    {
-      "name": "AgriciDaniel/claude-obsidian",
-      "url": "https://github.com/AgriciDaniel/claude-obsidian",
-      "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal",
-      "stars": 16985,
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 7818,
       "language": "Python"
     }
   ],

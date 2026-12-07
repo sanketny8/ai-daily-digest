@@ -1,34 +1,4 @@
 {
-  "2026-11-06": {
-    "papers": [
-      "https://arxiv.org/abs/2611.06741",
-      "https://arxiv.org/abs/2611.05376",
-      "https://arxiv.org/abs/2611.03743",
-      "https://arxiv.org/abs/2611.06982",
-      "https://arxiv.org/abs/2611.08373",
-      "https://arxiv.org/abs/2611.04527",
-      "https://arxiv.org/abs/2610.34074",
-      "https://arxiv.org/abs/2611.08449",
-      "https://arxiv.org/abs/2611.04277",
-      "https://arxiv.org/abs/2611.04894"
-    ],
-    "blogs": [
-      "https://github.com/anthropics/claude-code/issues/107757",
-      "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-      "https://mcp-explained.com/",
-      "https://www.linum.ai/field-notes/pjit-21k",
-      "https://claude.ai/artifact/L8qsMc3SorytGW3LA81nYf"
-    ],
-    "repos": [
-      "https://github.com/garrytan/gstack",
-      "https://github.com/microsoft/VibeVoice",
-      "https://github.com/vercel-labs/agent-browser",
-      "https://github.com/google-research/timesfm",
-      "https://github.com/harvard-edge/cs249r_book",
-      "https://github.com/google/skills",
-      "https://github.com/NVIDIA/auto-ontology"
-    ]
-  },
   "2026-11-07": {
     "papers": [
       "https://arxiv.org/abs/2611.06500",
@@ -833,6 +803,34 @@
       "https://github.com/Niko1221/Strata",
       "https://github.com/jundot/omlx",
       "https://github.com/AgriciDaniel/claude-obsidian"
+    ]
+  },
+  "2026-12-07": {
+    "papers": [
+      "https://arxiv.org/abs/2612.06960",
+      "https://arxiv.org/abs/2612.03691",
+      "https://arxiv.org/abs/2611.35696",
+      "https://arxiv.org/abs/2611.36923",
+      "https://arxiv.org/abs/2612.02063",
+      "https://arxiv.org/abs/2612.02298",
+      "https://arxiv.org/abs/2611.40739",
+      "https://arxiv.org/abs/2612.07080",
+      "https://arxiv.org/abs/2612.05610",
+      "https://arxiv.org/abs/2611.38708"
+    ],
+    "blogs": [
+      "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "https://twitter.com/game00dev/status/2129709935953076495",
+      "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "https://vectoral.com/blog/llm-honeypot-network",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci"
+    ],
+    "repos": [
+      "https://github.com/BitterSecurity/Decepticon",
+      "https://github.com/ml-explore/mlx-lm",
+      "https://github.com/RinDig/icm-architect"
     ]
   }
 }
