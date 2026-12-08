@@ -10,6 +10,75 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-08</strong></summary>
+
+#### Papers
+
+1. **[Scaling Enables Generalist Brain MRI Foundation Models](https://arxiv.org/abs/2612.07385)**
+
+2. **[DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/abs/2612.10884)**
+
+3. **[Three Types of Cost-Aware LLM Routing](https://arxiv.org/abs/2612.07500)**
+
+4. **[Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision](https://arxiv.org/abs/2612.08803)**
+
+5. **[PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037)**
+
+6. **[Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775)**
+
+7. **[VSurf: Feed-forward Visual Surface Learning with Structured Scene States](https://arxiv.org/abs/2612.10398)**
+
+8. **[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://arxiv.org/abs/2612.11071)**
+
+9. **[WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild](https://arxiv.org/abs/2612.11709)**
+
+10. **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**
+
+
+#### Blog Posts
+
+1. **[No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)** by jakobmaier.at
+
+2. **[Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)** by carol-lyh.github.io
+
+3. **[Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)](https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1)** by Maame Afua A. P. Fordjour 
+
+4. **[The Third Cup: 30 Seconds to Write, 3 Hours to Debug](https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om)** by CatNight A
+
+5. **[I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)](https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3)** by Puneet Kumar Mishra
+
+6. **[Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4)** by Alicia Marianne Gonçalves
+
+7. **[Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session](https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k)** by Raju Dandigam
+
+8. **[Intel Xe3 vs Apple M2 bfloat16 gap](https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/)** by LucidLynx
+
+
+#### Trending Repos
+
+1. **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** — Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. ⭐ 118563
+
+2. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa ⭐ 83185
+
+3. **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — Learn AI Engineering! Learn it. Build it. Ship it for others. ⭐ 82148
+
+4. **[apache/superset](https://github.com/apache/superset)** — Apache Superset is a Data Visualization and Data Exploration Platform ⭐ 75838
+
+5. **[virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)** — An AI Hedge Fund Team ⭐ 65045
+
+6. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. ⭐ 51087
+
+7. **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** — Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. ⭐ 32541
+
+8. **[goharbor/harbor](https://github.com/goharbor/harbor)** — Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. ⭐ 29894
+
+9. **[rancher/rancher](https://github.com/rancher/rancher)** — Complete container management platform ⭐ 26137
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-07</strong></summary>
 
 #### Papers

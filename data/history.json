@@ -1,36 +1,4 @@
 {
-  "2026-11-07": {
-    "papers": [
-      "https://arxiv.org/abs/2611.06500",
-      "https://arxiv.org/abs/2611.06498",
-      "https://arxiv.org/abs/2611.04386",
-      "https://arxiv.org/abs/2611.08483",
-      "https://arxiv.org/abs/2610.37739",
-      "https://arxiv.org/abs/2611.08237",
-      "https://arxiv.org/abs/2611.08376",
-      "https://arxiv.org/abs/2609.37820",
-      "https://arxiv.org/abs/2611.07298",
-      "https://arxiv.org/abs/2610.41789"
-    ],
-    "blogs": [
-      "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-      "https://www.anthropic.com/research/how-researchers-use-claude",
-      "https://community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
-      "https://dev.to/devteam/an-update-on-the-hacktoberfest-open-source-ai-challenge-ghost-in-the-machine-winners-44bp"
-    ],
-    "repos": [
-      "https://github.com/rails/rails",
-      "https://github.com/apache/airflow",
-      "https://github.com/mlflow/mlflow",
-      "https://github.com/airbytehq/airbyte",
-      "https://github.com/NVIDIA/TensorRT-LLM",
-      "https://github.com/antoniaci/blackbird",
-      "https://github.com/pipeshub-ai/pipeshub-ai",
-      "https://github.com/KKKKhazix/agent-autoloop",
-      "https://github.com/caru-ini/stack-diagram"
-    ]
-  },
   "2026-11-08": {
     "papers": [
       "http://arxiv.org/abs/2611.08487v1",
@@ -831,6 +799,41 @@
       "https://github.com/BitterSecurity/Decepticon",
       "https://github.com/ml-explore/mlx-lm",
       "https://github.com/RinDig/icm-architect"
+    ]
+  },
+  "2026-12-08": {
+    "papers": [
+      "https://arxiv.org/abs/2612.07385",
+      "https://arxiv.org/abs/2612.10884",
+      "https://arxiv.org/abs/2612.07500",
+      "https://arxiv.org/abs/2612.08803",
+      "https://arxiv.org/abs/2612.11037",
+      "https://arxiv.org/abs/2612.09775",
+      "https://arxiv.org/abs/2612.10398",
+      "https://arxiv.org/abs/2612.11071",
+      "https://arxiv.org/abs/2612.11709",
+      "https://arxiv.org/abs/2612.02290"
+    ],
+    "blogs": [
+      "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "https://carol-lyh.github.io/Jeveration/",
+      "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+      "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+      "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
+    ],
+    "repos": [
+      "https://github.com/Panniantong/Agent-Reach",
+      "https://github.com/ruvnet/ruflo",
+      "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "https://github.com/apache/superset",
+      "https://github.com/virattt/ai-hedge-fund",
+      "https://github.com/sickn33/agentic-awesome-skills",
+      "https://github.com/jackwener/OpenCLI",
+      "https://github.com/goharbor/harbor",
+      "https://github.com/rancher/rancher"
     ]
   }
 }
