@@ -1,32 +1,4 @@
 {
-  "2026-11-08": {
-    "papers": [
-      "http://arxiv.org/abs/2611.08487v1",
-      "http://arxiv.org/abs/2611.08483v1",
-      "http://arxiv.org/abs/2611.08478v1",
-      "http://arxiv.org/abs/2611.08472v1",
-      "http://arxiv.org/abs/2611.08469v1",
-      "http://arxiv.org/abs/2611.08465v1",
-      "http://arxiv.org/abs/2611.08457v1",
-      "http://arxiv.org/abs/2611.08453v1",
-      "http://arxiv.org/abs/2611.08452v1",
-      "http://arxiv.org/abs/2611.08445v1"
-    ],
-    "blogs": [
-      "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-      "https://www.anthropic.com/research/components-of-agent-memory",
-      "https://github.com/Video-Rebirth/hyperflow-h3-flash",
-      "https://dev.to/chet103cc/an-agent-told-me-it-deployed-i-asked-the-server-and-the-containers-were-a-day-old-2b6i",
-      "https://dev.to/lovestaco/you-tried-git-lrc-meet-livereview-7od"
-    ],
-    "repos": [
-      "https://github.com/EbookFoundation/free-programming-books",
-      "https://github.com/tailwindlabs/tailwindcss",
-      "https://github.com/jamiepine/voicebox",
-      "https://github.com/meta/astryx",
-      "https://github.com/elder-plinius/OBLITERATUS"
-    ]
-  },
   "2026-11-09": {
     "papers": [
       "https://arxiv.org/abs/2611.08290",
@@ -834,6 +806,38 @@
       "https://github.com/jackwener/OpenCLI",
       "https://github.com/goharbor/harbor",
       "https://github.com/rancher/rancher"
+    ]
+  },
+  "2026-12-09": {
+    "papers": [
+      "https://arxiv.org/abs/2612.11416",
+      "https://arxiv.org/abs/2612.13358",
+      "https://arxiv.org/abs/2612.13564",
+      "https://arxiv.org/abs/2612.11873",
+      "https://arxiv.org/abs/2610.37599",
+      "https://arxiv.org/abs/2612.13496",
+      "https://arxiv.org/abs/2612.13444",
+      "https://arxiv.org/abs/2612.10395",
+      "https://arxiv.org/abs/2612.07483",
+      "https://arxiv.org/abs/2612.06757"
+    ],
+    "blogs": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "https://github.com/riseandignite/minimail",
+      "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+      "https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge",
+      "https://www.forester-notes.org/K9UX/",
+      "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    ],
+    "repos": [
+      "https://github.com/hindsightai/hindsight",
+      "https://github.com/volcengine/OpenViking",
+      "https://github.com/mksglu/context-mode",
+      "https://github.com/Usagi-org/ai-goofish-monitor",
+      "https://github.com/langbot-app/LangBot",
+      "https://github.com/cactus-compute/cactus"
     ]
   }
 }

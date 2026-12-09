@@ -10,6 +10,69 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-09</strong></summary>
+
+#### Papers
+
+1. **[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416)**
+
+2. **[Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358)**
+
+3. **[Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation](https://arxiv.org/abs/2612.13564)**
+
+4. **[A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning](https://arxiv.org/abs/2612.11873)**
+
+5. **[MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices](https://arxiv.org/abs/2610.37599)**
+
+6. **[Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions](https://arxiv.org/abs/2612.13496)**
+
+7. **[DoZero: Tiny Portuguese Embedding Models Trained from Scratch](https://arxiv.org/abs/2612.13444)**
+
+8. **[AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents](https://arxiv.org/abs/2612.10395)**
+
+9. **[GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing](https://arxiv.org/abs/2612.07483)**
+
+10. **[Learning at and Beyond the Competence Boundary for On-Policy Post-Training](https://arxiv.org/abs/2612.06757)**
+
+
+#### Blog Posts
+
+1. **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** by blog.google
+
+2. **[Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)** by blog.github.com
+
+3. **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)** by github.com
+
+4. **[Who compiled the compiler? Verifying the OCaml bootstrap](https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/)** by tjammer
+
+5. **[What Actually Determines AI Agent Runtime](https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8)** by Daniel Nwaneri
+
+6. **[Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.](https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge)** by Debashish Ghosal
+
+7. **[How we sped up Forester by 10x](https://www.forester-notes.org/K9UX/)** by edwintorok
+
+8. **[What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)** by andyc
+
+
+#### Trending Repos
+
+1. **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: Agent Memory That Learns ⭐ 66973
+
+2. **[volcengine/OpenViking](https://github.com/volcengine/OpenViking)** — Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. ⭐ 43419
+
+3. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin ⭐ 35234
+
+4. **[Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor)** — 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。 ⭐ 21920
+
+5. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integr ⭐ 20320
+
+6. **[cactus-compute/cactus](https://github.com/cactus-compute/cactus)** — Sub-50mb agentic, voice and vision intelligence for consumer devices. ⭐ 15309
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-08</strong></summary>
 
 #### Papers
