@@ -10,6 +10,73 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-10</strong></summary>
+
+#### Papers
+
+1. **[Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711)**
+
+2. **[Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?](https://arxiv.org/abs/2612.11940)**
+
+3. **[AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation](https://arxiv.org/abs/2612.14961)**
+
+4. **[Scaling Looped Language Models: Regularization and Efficiency in Depth](https://arxiv.org/abs/2612.13385)**
+
+5. **[SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://arxiv.org/abs/2612.14607)**
+
+6. **[Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators](https://arxiv.org/abs/2611.37825)**
+
+7. **[Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830)**
+
+8. **[ReDefiNER: Rule-Defined Named Entity Recognition](https://arxiv.org/abs/2612.14592)**
+
+9. **[Scene-Graph Steering for Video Diffusion Models](https://arxiv.org/abs/2611.37241)**
+
+10. **[Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning](https://arxiv.org/abs/2612.09279)**
+
+
+#### Blog Posts
+
+1. **[Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)** by weightspacelabs.ai
+
+2. **[Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)** by aisi.gov.uk
+
+3. **[Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)** by github.com
+
+4. **[How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)** by openai.com
+
+5. **[Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts)** by claude.com
+
+6. **[The 36 Stratagems: Beyond the Final Page](https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0)** by xulingfeng
+
+7. **[Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)** by github.com
+
+8. **[More Tests, Less Confidence: Unit Testing in the AI Age](https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp)** by Daniel Balcarek
+
+
+#### Trending Repos
+
+1. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — The agent that grows with you ⭐ 270005
+
+2. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e ⭐ 159399
+
+3. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. ⭐ 92104
+
+4. **[jamiepine/voicebox](https://github.com/jamiepine/voicebox)** — The open-source AI voice studio. Clone, dictate, create. ⭐ 62505
+
+5. **[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)** — The batteries-included agent harness. ⭐ 31930
+
+6. **[google/artemis](https://github.com/google/artemis)** — ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, ⭐ 18877
+
+7. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. ⭐ 15926
+
+8. **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version  ⭐ 10713
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-09</strong></summary>
 
 #### Papers

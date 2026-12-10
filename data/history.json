@@ -1,35 +1,4 @@
 {
-  "2026-11-09": {
-    "papers": [
-      "https://arxiv.org/abs/2611.08290",
-      "https://arxiv.org/abs/2611.06856",
-      "https://arxiv.org/abs/2611.07723",
-      "https://arxiv.org/abs/2611.03953",
-      "https://arxiv.org/abs/2611.08264",
-      "https://arxiv.org/abs/2611.04720",
-      "https://arxiv.org/abs/2611.01362",
-      "https://arxiv.org/abs/2610.36896",
-      "https://arxiv.org/abs/2611.06808",
-      "https://arxiv.org/abs/2611.09017"
-    ],
-    "blogs": [
-      "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-      "https://github.com/synchopate/llama-modchip",
-      "https://dev.to/chet103cc/what-gets-refused-on-seedance-and-how-the-two-review-layers-differ-1fpa",
-      "https://www.youtube.com/watch?v=5D7QPOIZ7gY"
-    ],
-    "repos": [
-      "https://github.com/bradautomates/claude-video",
-      "https://github.com/anthropics/claude-quickstarts",
-      "https://github.com/neuml/txtai",
-      "https://github.com/BigBodyCobain/Shadowbroker",
-      "https://github.com/SWE-agent/mini-swe-agent",
-      "https://github.com/sarpstar/cinecode",
-      "https://github.com/Sandflow-ai/sand3d",
-      "https://github.com/shanselman/gputaskman",
-      "https://github.com/voyager-so/vork"
-    ]
-  },
   "2026-11-10": {
     "papers": [
       "https://arxiv.org/abs/2611.09987",
@@ -838,6 +807,40 @@
       "https://github.com/Usagi-org/ai-goofish-monitor",
       "https://github.com/langbot-app/LangBot",
       "https://github.com/cactus-compute/cactus"
+    ]
+  },
+  "2026-12-10": {
+    "papers": [
+      "https://arxiv.org/abs/2612.11711",
+      "https://arxiv.org/abs/2612.11940",
+      "https://arxiv.org/abs/2612.14961",
+      "https://arxiv.org/abs/2612.13385",
+      "https://arxiv.org/abs/2612.14607",
+      "https://arxiv.org/abs/2611.37825",
+      "https://arxiv.org/abs/2611.37830",
+      "https://arxiv.org/abs/2612.14592",
+      "https://arxiv.org/abs/2611.37241",
+      "https://arxiv.org/abs/2612.09279"
+    ],
+    "blogs": [
+      "https://weightspacelabs.ai/theta/",
+      "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "https://github.com/facebookresearch/universal-brain",
+      "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "https://claude.com/resources/articles/explore-artifacts",
+      "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "https://github.com/apple-aiml-research/ml-simplefold",
+      "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp"
+    ],
+    "repos": [
+      "https://github.com/NousResearch/hermes-agent",
+      "https://github.com/Graphify-Labs/graphify",
+      "https://github.com/koala73/worldmonitor",
+      "https://github.com/jamiepine/voicebox",
+      "https://github.com/langchain-ai/deepagents",
+      "https://github.com/google/artemis",
+      "https://github.com/magnitudedev/magnitude",
+      "https://github.com/XiaomingX/ai-money-maker-handbook"
     ]
   }
 }
