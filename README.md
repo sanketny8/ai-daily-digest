@@ -10,6 +10,71 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-11</strong></summary>
+
+#### Papers
+
+1. **[Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead](https://arxiv.org/abs/2612.17284)**
+
+2. **[Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://arxiv.org/abs/2611.38678)**
+
+3. **[How to Train a Frontier LLM-based ASR Model](https://arxiv.org/abs/2612.15931)**
+
+4. **[Flow Model Post-Training as Representation Distribution Matching](https://arxiv.org/abs/2612.16508)**
+
+5. **[TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation](https://arxiv.org/abs/2612.13194)**
+
+6. **[Edit What Matters: Context-Aware Sparse Inference for Visual Editing](https://arxiv.org/abs/2612.16694)**
+
+7. **[B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://arxiv.org/abs/2612.16400)**
+
+8. **[GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307)**
+
+9. **[Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions](https://arxiv.org/abs/2609.38492)**
+
+10. **[Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)**
+
+
+#### Blog Posts
+
+1. **[Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)** by impidev.substack.com
+
+2. **[US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241)** by twitter.com
+
+3. **[Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)** by blog.google
+
+4. **[OpenFace – a permanent archive for open-source AI models](https://openface.co/)** by openface.co
+
+5. **[Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)** by alignment.anthropic.com
+
+6. **[Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)** by anthropic.com
+
+7. **[Congrats to the Presage SmartSpectra SDK Challenge Winners!](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b)** by Jem
+
+8. **[How to Find Building Blocks in the Standard Playbook Collection with the AI Assistant in Exastro](https://dev.to/exastro_comm/how-to-find-building-blocks-in-the-standard-playbook-collection-with-the-ai-assistant-in-exastro-1dbj)** by Exastro Community
+
+9. **[Losing a Hackathon Is Cheap: Study the Winners](https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig)** by Daniel Nwaneri
+
+
+#### Trending Repos
+
+1. **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. ⭐ 209089
+
+2. **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** — 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks ⭐ 109032
+
+3. **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings ⭐ 84785
+
+4. **[browser-use/video-use](https://github.com/browser-use/video-use)** — Edit videos with coding agents ⭐ 32230
+
+5. **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents ⭐ 23390
+
+6. **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** — Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. ⭐ 9984
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-10</strong></summary>
 
 #### Papers

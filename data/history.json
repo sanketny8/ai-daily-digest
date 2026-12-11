@@ -1,36 +1,4 @@
 {
-  "2026-11-10": {
-    "papers": [
-      "https://arxiv.org/abs/2611.09987",
-      "https://arxiv.org/abs/2611.12806",
-      "https://arxiv.org/abs/2611.10123",
-      "https://arxiv.org/abs/2611.12324",
-      "https://arxiv.org/abs/2611.12762",
-      "https://arxiv.org/abs/2611.08240",
-      "https://arxiv.org/abs/2611.10329",
-      "https://arxiv.org/abs/2611.02810",
-      "https://arxiv.org/abs/2611.05791",
-      "https://arxiv.org/abs/2611.10987"
-    ],
-    "blogs": [
-      "https://github.com/thisisme6598/gemini_files/",
-      "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "https://artificialanalysis.ai/models/claude-fable-5-2",
-      "https://www.anthropocenemagazine.org/2026/10/magenta-solar-panels-may-be-agrivoltaics-cleverest-trick-yet/",
-      "https://research.meta.ai/blog/muse-ember",
-      "https://www.eetimes.com/deepx-tapes-out-second-gen-chip-projects-6-7x-performance-gain-with-lpddr5x-pim/",
-      "https://dev.to/dailycontext/our-looping-factory-cut-dev-page-load-time-by-75-and-counting-1hnf",
-      "https://dev.to/thebitforge/everyone-is-building-ai-to-replace-developers-nobody-is-building-the-plan-for-what-comes-after-4a5o"
-    ],
-    "repos": [
-      "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "https://github.com/soxoj/maigret",
-      "https://github.com/garrytan/gbrain",
-      "https://github.com/opensandbox-group/OpenSandbox",
-      "https://github.com/homeassistant-ai/ha-mcp",
-      "https://github.com/DIYgod/pinky"
-    ]
-  },
   "2026-11-11": {
     "papers": [
       "https://arxiv.org/abs/2611.07464",
@@ -841,6 +809,39 @@
       "https://github.com/google/artemis",
       "https://github.com/magnitudedev/magnitude",
       "https://github.com/XiaomingX/ai-money-maker-handbook"
+    ]
+  },
+  "2026-12-11": {
+    "papers": [
+      "https://arxiv.org/abs/2612.17284",
+      "https://arxiv.org/abs/2611.38678",
+      "https://arxiv.org/abs/2612.15931",
+      "https://arxiv.org/abs/2612.16508",
+      "https://arxiv.org/abs/2612.13194",
+      "https://arxiv.org/abs/2612.16694",
+      "https://arxiv.org/abs/2612.16400",
+      "https://arxiv.org/abs/2612.07307",
+      "https://arxiv.org/abs/2609.38492",
+      "https://arxiv.org/abs/2612.17132"
+    ],
+    "blogs": [
+      "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "https://openface.co/",
+      "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "https://www.anthropic.com/news/risk-report-updates",
+      "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "https://dev.to/exastro_comm/how-to-find-building-blocks-in-the-standard-playbook-collection-with-the-ai-assistant-in-exastro-1dbj",
+      "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig"
+    ],
+    "repos": [
+      "https://github.com/DietrichGebert/ponytail",
+      "https://github.com/D4Vinci/Scrapling",
+      "https://github.com/cloudflare/security-audit-skill",
+      "https://github.com/browser-use/video-use",
+      "https://github.com/KKKKhazix/khazix-skills",
+      "https://github.com/MervinPraison/PraisonAI"
     ]
   }
 }
