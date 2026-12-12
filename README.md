@@ -10,6 +10,65 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-12</strong></summary>
+
+#### Papers
+
+1. **[OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](https://arxiv.org/abs/2612.09231)**
+
+2. **[EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](https://arxiv.org/abs/2612.08451)**
+
+3. **[Preserving Task Principles in Recursive Self-Play](https://arxiv.org/abs/2612.14114)**
+
+4. **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)**
+
+5. **[SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)**
+
+6. **[Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)**
+
+7. **[Agentic Video Motion Editing with Point Tracks](http://arxiv.org/abs/2612.17336v1)**
+
+8. **[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](http://arxiv.org/abs/2612.17333v1)**
+
+9. **[Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](http://arxiv.org/abs/2612.17326v1)**
+
+10. **[PhysHow: Grounding Procedural Knowledge into Physical Experience](http://arxiv.org/abs/2612.17324v1)**
+
+
+#### Blog Posts
+
+1. **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** by openai.com
+
+2. **[GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)** by artificialanalysis.ai
+
+3. **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** by arxiv.org
+
+4. **[Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)** by eraofai.org
+
+5. **[The Research Colony: Pheromones, Genomes, and Negative Memory](https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j)** by Pavel Kazantsev 💎
+
+6. **[A Statement from Cryptography Researchers](https://cryptography-letter.ai/)** by connorboyle
+
+7. **[Your AI Gateway Has a Fallback. Does It Have Permission?](https://dev.to/le_beltagy/your-ai-gateway-has-a-fallback-does-it-have-permission-3n6d)** by Le Beltagy
+
+
+#### Trending Repos
+
+1. **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. ⭐ 38766
+
+2. **[google/skills](https://github.com/google/skills)** — Agent Skills for Google products and technologies ⭐ 25994
+
+3. **[anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts)** — A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API ⭐ 22432
+
+4. **[NVIDIA/Megatron-LM](https://github.com/NVIDIA/Megatron-LM)** — Framework for distributed pre-training and post-training of generative AI models. ⭐ 18699
+
+5. **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. ⭐ 15383
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-11</strong></summary>
 
 #### Papers

@@ -1,31 +1,4 @@
 {
-  "2026-11-11": {
-    "papers": [
-      "https://arxiv.org/abs/2611.07464",
-      "https://arxiv.org/abs/2611.12527",
-      "https://arxiv.org/abs/2611.12934",
-      "https://arxiv.org/abs/2611.12865",
-      "https://arxiv.org/abs/2611.13560",
-      "https://arxiv.org/abs/2611.13572",
-      "https://arxiv.org/abs/2611.14210",
-      "https://arxiv.org/abs/2611.14309",
-      "https://arxiv.org/abs/2611.13907",
-      "https://arxiv.org/abs/2611.12200"
-    ],
-    "blogs": [
-      "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
-      "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
-      "https://alexwang.ai/posts/reasoning-as-pathfinding/",
-      "https://docs.modelplane.ai/guides/inference-guide",
-      "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
-      "https://dev.to/m4rri4nne/detecting-flaky-tests-and-finding-their-root-causes-with-strands-agents-and-gemini-4kan"
-    ],
-    "repos": [
-      "https://github.com/addyosmani/agent-skills",
-      "https://github.com/ashishpatel26/500-AI-Agents-Projects",
-      "https://github.com/figma/mcp-server-guide"
-    ]
-  },
   "2026-11-12": {
     "papers": [
       "https://arxiv.org/abs/2611.13410",
@@ -842,6 +815,36 @@
       "https://github.com/browser-use/video-use",
       "https://github.com/KKKKhazix/khazix-skills",
       "https://github.com/MervinPraison/PraisonAI"
+    ]
+  },
+  "2026-12-12": {
+    "papers": [
+      "https://arxiv.org/abs/2612.09231",
+      "https://arxiv.org/abs/2612.08451",
+      "https://arxiv.org/abs/2612.14114",
+      "http://arxiv.org/abs/2612.17347v1",
+      "http://arxiv.org/abs/2612.17344v1",
+      "http://arxiv.org/abs/2612.17340v1",
+      "http://arxiv.org/abs/2612.17336v1",
+      "http://arxiv.org/abs/2612.17333v1",
+      "http://arxiv.org/abs/2612.17326v1",
+      "http://arxiv.org/abs/2612.17324v1"
+    ],
+    "blogs": [
+      "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "https://arxiv.org/abs/2509.24372",
+      "https://eraofai.org/",
+      "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+      "https://cryptography-letter.ai/",
+      "https://dev.to/le_beltagy/your-ai-gateway-has-a-fallback-does-it-have-permission-3n6d"
+    ],
+    "repos": [
+      "https://github.com/BaaRai/ARTEX",
+      "https://github.com/google/skills",
+      "https://github.com/anthropics/claude-quickstarts",
+      "https://github.com/NVIDIA/Megatron-LM",
+      "https://github.com/CopilotKit/OpenBot"
     ]
   }
 }
