@@ -1,129 +1,103 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "papers": [
     {
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "url": "https://arxiv.org/abs/2612.09231",
-      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable un"
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "url": "http://arxiv.org/abs/2612.17322v1",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous"
     },
     {
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "url": "https://arxiv.org/abs/2612.08451",
-      "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective mem"
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "url": "http://arxiv.org/abs/2612.17321v1",
+      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adve"
     },
     {
-      "title": "Preserving Task Principles in Recursive Self-Play",
-      "url": "https://arxiv.org/abs/2612.14114",
-      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving cu"
-    },
-    {
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "url": "http://arxiv.org/abs/2612.17347v1",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul"
-    },
-    {
-      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "url": "http://arxiv.org/abs/2612.17344v1",
-      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k"
-    },
-    {
-      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "url": "http://arxiv.org/abs/2612.17340v1",
-      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate"
-    },
-    {
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "url": "http://arxiv.org/abs/2612.17336v1",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events"
-    },
-    {
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "url": "http://arxiv.org/abs/2612.17333v1",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI "
-    },
-    {
-      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "url": "http://arxiv.org/abs/2612.17326v1",
-      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu"
-    },
-    {
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "url": "http://arxiv.org/abs/2612.17324v1",
-      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the "
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "url": "http://arxiv.org/abs/2612.17319v1",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta"
     }
   ],
   "blog_posts": [
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "author": "openai.com"
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "author": "github.com"
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "author": "artificialanalysis.ai"
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "author": "wsj.com"
     },
     {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "author": "arxiv.org"
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "author": "github.com"
     },
     {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "url": "https://eraofai.org/",
-      "author": "eraofai.org"
+      "title": "The Keynote Had Me at Hello",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "author": "Earl Grey"
     },
     {
-      "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
-      "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
-      "author": "Pavel Kazantsev 💎"
+      "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+      "url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+      "author": "amananandrai"
     },
     {
-      "title": "A Statement from Cryptography Researchers",
-      "url": "https://cryptography-letter.ai/",
-      "author": "connorboyle"
-    },
-    {
-      "title": "Your AI Gateway Has a Fallback. Does It Have Permission?",
-      "url": "https://dev.to/le_beltagy/your-ai-gateway-has-a-fallback-does-it-have-permission-3n6d",
-      "author": "Le Beltagy"
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "author": "Athreya aka Maneshwar"
     }
   ],
   "repos": [
     {
-      "name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stars": 38766,
-      "language": "Go"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25994,
-      "language": "Python"
-    },
-    {
-      "name": "anthropics/claude-quickstarts",
-      "url": "https://github.com/anthropics/claude-quickstarts",
-      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-      "stars": 22432,
-      "language": "Python"
-    },
-    {
-      "name": "NVIDIA/Megatron-LM",
-      "url": "https://github.com/NVIDIA/Megatron-LM",
-      "description": "Framework for distributed pre-training and post-training of generative AI models.",
-      "stars": 18699,
-      "language": "Python"
-    },
-    {
-      "name": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "stars": 15383,
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": 53174,
       "language": "TypeScript"
+    },
+    {
+      "name": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "stars": 41192,
+      "language": "Python"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "stars": 40042,
+      "language": "Rust"
+    },
+    {
+      "name": "google-research/timesfm",
+      "url": "https://github.com/google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": 36293,
+      "language": "Python"
+    },
+    {
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "stars": 29551,
+      "language": "Python"
+    },
+    {
+      "name": "Anjok07/ultimatevocalremovergui",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "stars": 27731,
+      "language": "Python"
+    },
+    {
+      "name": "huggingface/trl",
+      "url": "https://github.com/huggingface/trl",
+      "description": "Train transformer language models with reinforcement learning.",
+      "stars": 19987,
+      "language": "Python"
     }
   ],
   "tweets": []

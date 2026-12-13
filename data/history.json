@@ -1,35 +1,4 @@
 {
-  "2026-11-12": {
-    "papers": [
-      "https://arxiv.org/abs/2611.13410",
-      "https://arxiv.org/abs/2611.13758",
-      "https://arxiv.org/abs/2611.08379",
-      "https://arxiv.org/abs/2608.22237",
-      "https://arxiv.org/abs/2611.08286",
-      "https://arxiv.org/abs/2610.40394",
-      "https://arxiv.org/abs/2607.24999",
-      "https://arxiv.org/abs/2603.27343",
-      "https://arxiv.org/abs/2611.10193",
-      "https://arxiv.org/abs/2610.39671"
-    ],
-    "blogs": [
-      "https://pietromiotti.com/latest/maya-site",
-      "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
-      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "https://machinelearning.apple.com/research/faster-retrieval",
-      "https://dev.to/xulingfeng/we-keep-hearing-about-ai-productivity-the-qa-group-chat-told-a-different-story-2nma",
-      "https://github.com/klad-app/klad",
-      "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
-      "https://oshea00.github.io/posts/tinygpt-visualizer/"
-    ],
-    "repos": [
-      "https://github.com/browser-use/browser-use",
-      "https://github.com/experientiallabs/experiential",
-      "https://github.com/openai/codex-security",
-      "https://github.com/shy3130/tick-stock-panel",
-      "https://github.com/AminBlg/SimpleEnglish"
-    ]
-  },
   "2026-11-13": {
     "papers": [
       "https://arxiv.org/abs/2611.12872",
@@ -845,6 +814,30 @@
       "https://github.com/anthropics/claude-quickstarts",
       "https://github.com/NVIDIA/Megatron-LM",
       "https://github.com/CopilotKit/OpenBot"
+    ]
+  },
+  "2026-12-13": {
+    "papers": [
+      "http://arxiv.org/abs/2612.17322v1",
+      "http://arxiv.org/abs/2612.17321v1",
+      "http://arxiv.org/abs/2612.17319v1"
+    ],
+    "blogs": [
+      "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+      "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30"
+    ],
+    "repos": [
+      "https://github.com/KeygraphHQ/shannon",
+      "https://github.com/VectifyAI/PageIndex",
+      "https://github.com/AlexsJones/llmfit",
+      "https://github.com/google-research/timesfm",
+      "https://github.com/openai/skills",
+      "https://github.com/Anjok07/ultimatevocalremovergui",
+      "https://github.com/huggingface/trl"
     ]
   }
 }

@@ -10,6 +10,53 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-13</strong></summary>
+
+#### Papers
+
+1. **[Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](http://arxiv.org/abs/2612.17322v1)**
+
+2. **[A reliable AI-powered Kaplan-Meier estimator](http://arxiv.org/abs/2612.17321v1)**
+
+3. **[On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](http://arxiv.org/abs/2612.17319v1)**
+
+
+#### Blog Posts
+
+1. **[The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)** by github.com
+
+2. **[OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)** by wsj.com
+
+3. **[Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)** by github.com
+
+4. **[The Keynote Had Me at Hello](https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk)** by Earl Grey
+
+5. **[NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)](https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk)** by amananandrai
+
+6. **[Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30)** by Athreya aka Maneshwar
+
+
+#### Trending Repos
+
+1. **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. ⭐ 53174
+
+2. **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** — 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG ⭐ 41192
+
+3. **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** — Hundreds of models &amp; providers. One command to find what runs on your hardware. ⭐ 40042
+
+4. **[google-research/timesfm](https://github.com/google-research/timesfm)** — TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. ⭐ 36293
+
+5. **[openai/skills](https://github.com/openai/skills)** — Skills Catalog for Codex ⭐ 29551
+
+6. **[Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui)** — GUI for a Vocal Remover that uses Deep Neural Networks. ⭐ 27731
+
+7. **[huggingface/trl](https://github.com/huggingface/trl)** — Train transformer language models with reinforcement learning. ⭐ 19987
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-12</strong></summary>
 
 #### Papers
