@@ -10,6 +10,63 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-14</strong></summary>
+
+#### Papers
+
+1. **[DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](https://arxiv.org/abs/2612.15199)**
+
+2. **[Not Where You Think: Which Steps Matter to Robot Policies](https://arxiv.org/abs/2612.03212)**
+
+3. **[Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396)**
+
+4. **[PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?](https://arxiv.org/abs/2612.13924)**
+
+5. **[DecisionScore: Exploring Decision Models for Summarization Evaluation](https://arxiv.org/abs/2612.15773)**
+
+6. **[ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting](https://arxiv.org/abs/2612.12443)**
+
+7. **[Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views](https://arxiv.org/abs/2612.16782)**
+
+8. **[Async Attention](https://arxiv.org/abs/2612.13771)**
+
+9. **[MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342)**
+
+10. **[Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams](https://arxiv.org/abs/2612.12697)**
+
+
+#### Blog Posts
+
+1. **[AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)** by sid.ai
+
+2. **[I Just Wanted a Browser Translator That Felt Right ☕](https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki)** by xulingfeng
+
+3. **[DeepSeek-v4.1-Flash-1214 weights are out](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** by huggingface.co
+
+4. **[A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)** by arcatan
+
+5. **[AI log summarization isn't an observability feature. It's a new data pipeline.](https://dev.to/cyclopt_dimitrisk/ai-log-summarization-isnt-an-observability-feature-its-a-new-data-pipeline-4fim)** by Dimitris Kyrkos 
+
+
+#### Trending Repos
+
+1. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. ⭐ 103354
+
+2. **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** — Examples and guides for using the OpenAI API ⭐ 78002
+
+3. **[baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)** — Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. ⭐ 33597
+
+4. **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** — Design physical products with AI ⭐ 28748
+
+5. **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub ⭐ 14601
+
+6. **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** — An OSINT tool to search for accounts by username and email in social networks. ⭐ 11170
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-13</strong></summary>
 
 #### Papers

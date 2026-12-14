@@ -1,102 +1,125 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "papers": [
     {
-      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "url": "http://arxiv.org/abs/2612.17322v1",
-      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous"
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "url": "https://arxiv.org/abs/2612.15199",
+      "summary": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences acros"
     },
     {
-      "title": "A reliable AI-powered Kaplan-Meier estimator",
-      "url": "http://arxiv.org/abs/2612.17321v1",
-      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adve"
+      "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+      "url": "https://arxiv.org/abs/2612.03212",
+      "summary": "A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it. We test it for closed-loop vision-language-action models and wo"
     },
     {
-      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-      "url": "http://arxiv.org/abs/2612.17319v1",
-      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta"
+      "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+      "url": "https://arxiv.org/abs/2612.18396",
+      "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing in"
+    },
+    {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "summary": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This"
+    },
+    {
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "url": "https://arxiv.org/abs/2612.15773",
+      "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but ofte"
+    },
+    {
+      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+      "url": "https://arxiv.org/abs/2612.12443",
+      "summary": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluatin"
+    },
+    {
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "url": "https://arxiv.org/abs/2612.16782",
+      "summary": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D gen"
+    },
+    {
+      "title": "Async Attention",
+      "url": "https://arxiv.org/abs/2612.13771",
+      "summary": "Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), w"
+    },
+    {
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "url": "https://arxiv.org/abs/2612.17342",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately"
+    },
+    {
+      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+      "url": "https://arxiv.org/abs/2612.12697",
+      "summary": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A ke"
     }
   ],
   "blog_posts": [
     {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "author": "github.com"
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "author": "sid.ai"
     },
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "author": "wsj.com"
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "author": "xulingfeng"
     },
     {
-      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-      "author": "github.com"
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "huggingface.co"
     },
     {
-      "title": "The Keynote Had Me at Hello",
-      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
-      "author": "Earl Grey"
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "author": "arcatan"
     },
     {
-      "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
-      "url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
-      "author": "amananandrai"
-    },
-    {
-      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
-      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
-      "author": "Athreya aka Maneshwar"
+      "title": "AI log summarization isn't an observability feature. It's a new data pipeline.",
+      "url": "https://dev.to/cyclopt_dimitrisk/ai-log-summarization-isnt-an-observability-feature-its-a-new-data-pipeline-4fim",
+      "author": "Dimitris Kyrkos "
     }
   ],
   "repos": [
     {
-      "name": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "stars": 53174,
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 103354,
       "language": "TypeScript"
     },
     {
-      "name": "VectifyAI/PageIndex",
-      "url": "https://github.com/VectifyAI/PageIndex",
-      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-      "stars": 41192,
+      "name": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "stars": 78002,
+      "language": "Jupyter Notebook"
+    },
+    {
+      "name": "baidu/Unlimited-OCR",
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+      "stars": 33597,
       "language": "Python"
     },
     {
-      "name": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
-      "stars": 40042,
-      "language": "Rust"
-    },
-    {
-      "name": "google-research/timesfm",
-      "url": "https://github.com/google-research/timesfm",
-      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
-      "stars": 36293,
+      "name": "earthtojake/text-to-cad",
+      "url": "https://github.com/earthtojake/text-to-cad",
+      "description": "Design physical products with AI",
+      "stars": 28748,
       "language": "Python"
     },
     {
-      "name": "openai/skills",
-      "url": "https://github.com/openai/skills",
-      "description": "Skills Catalog for Codex",
-      "stars": 29551,
-      "language": "Python"
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "stars": 14601,
+      "language": "TypeScript"
     },
     {
-      "name": "Anjok07/ultimatevocalremovergui",
-      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
-      "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
-      "stars": 27731,
-      "language": "Python"
-    },
-    {
-      "name": "huggingface/trl",
-      "url": "https://github.com/huggingface/trl",
-      "description": "Train transformer language models with reinforcement learning.",
-      "stars": 19987,
+      "name": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "stars": 11170,
       "language": "Python"
     }
   ],

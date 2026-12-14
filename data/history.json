@@ -1,33 +1,4 @@
 {
-  "2026-11-13": {
-    "papers": [
-      "https://arxiv.org/abs/2611.12872",
-      "https://arxiv.org/abs/2611.17331",
-      "https://arxiv.org/abs/2611.08219",
-      "https://arxiv.org/abs/2611.17060",
-      "https://arxiv.org/abs/2610.41453",
-      "https://arxiv.org/abs/2611.00428",
-      "https://arxiv.org/abs/2611.17167",
-      "https://arxiv.org/abs/2611.00359",
-      "https://arxiv.org/abs/2611.16905",
-      "https://arxiv.org/abs/2611.15777"
-    ],
-    "blogs": [
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-      "https://github.com/hyperionaidev/smolmaxxing/",
-      "https://unemploymentlabs.com/checkpoint-forensics",
-      "https://dev.to/ben/long-live-rails-3p21",
-      "https://github.com/Parcha-ai/agentrun/blob/main/README.md",
-      "https://brave.com/blog/search-api-agentic-payments/",
-      "https://dev.to/startupcafe/when-a-company-becomes-too-dependent-on-one-person-5032"
-    ],
-    "repos": [
-      "https://github.com/huggingface/transformers",
-      "https://github.com/ggml-org/llama.cpp",
-      "https://github.com/openai/whisper",
-      "https://github.com/QwenLM/qwen-code"
-    ]
-  },
   "2026-11-14": {
     "papers": [
       "https://arxiv.org/abs/2611.10439",
@@ -838,6 +809,35 @@
       "https://github.com/openai/skills",
       "https://github.com/Anjok07/ultimatevocalremovergui",
       "https://github.com/huggingface/trl"
+    ]
+  },
+  "2026-12-14": {
+    "papers": [
+      "https://arxiv.org/abs/2612.15199",
+      "https://arxiv.org/abs/2612.03212",
+      "https://arxiv.org/abs/2612.18396",
+      "https://arxiv.org/abs/2612.13924",
+      "https://arxiv.org/abs/2612.15773",
+      "https://arxiv.org/abs/2612.12443",
+      "https://arxiv.org/abs/2612.16782",
+      "https://arxiv.org/abs/2612.13771",
+      "https://arxiv.org/abs/2612.17342",
+      "https://arxiv.org/abs/2612.12697"
+    ],
+    "blogs": [
+      "https://www.sid.ai/research/llm-output-vs-human-text",
+      "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "https://dev.to/cyclopt_dimitrisk/ai-log-summarization-isnt-an-observability-feature-its-a-new-data-pipeline-4fim"
+    ],
+    "repos": [
+      "https://github.com/heygen-com/hyperframes",
+      "https://github.com/openai/openai-cookbook",
+      "https://github.com/baidu/Unlimited-OCR",
+      "https://github.com/earthtojake/text-to-cad",
+      "https://github.com/twobirdsfly/Hentai-Park",
+      "https://github.com/antoniaci/blackbird"
     ]
   }
 }
