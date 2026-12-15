@@ -10,6 +10,65 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-15</strong></summary>
+
+#### Papers
+
+1. **[Coarse-to-Sparse Diffusion for Efficient Image and Video Generation](https://arxiv.org/abs/2612.10446)**
+
+2. **[MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](https://arxiv.org/abs/2612.17933)**
+
+3. **[Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806)**
+
+4. **[Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL](https://arxiv.org/abs/2612.18291)**
+
+5. **[How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation](https://arxiv.org/abs/2612.06975)**
+
+6. **[Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027)**
+
+7. **[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396)**
+
+8. **[OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport](https://arxiv.org/abs/2612.16641)**
+
+9. **[HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?](https://arxiv.org/abs/2612.20086)**
+
+10. **[Continual Facial Deepfake Detection Using Relative Representations](https://arxiv.org/abs/2612.18270)**
+
+
+#### Blog Posts
+
+1. **[Skydive](https://openai.com/index/meet-skydive/)** by openai.com
+
+2. **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** by simonwillison.net
+
+3. **[Gemini Agent](https://gemini.google/overview/agent/)** by gemini.google
+
+4. **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)** by github.com
+
+5. **[Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)** by nu-mcp.nubank.com.br
+
+6. **[The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)** by jo3-l.dev
+
+7. **[ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)** by help.openai.com
+
+8. **[Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)** by perplexity.ai
+
+9. **[Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)** by raw.githubusercontent.com
+
+
+#### Trending Repos
+
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** — Skills for Real Engineers. Straight from my .agents directory. ⭐ 348133
+
+2. **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** — Official, Anthropic-managed directory of high quality Claude Code Plugins. ⭐ 49946
+
+3. **[oraios/serena](https://github.com/oraios/serena)** — A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent ⭐ 32271
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-14</strong></summary>
 
 #### Papers

@@ -1,35 +1,4 @@
 {
-  "2026-11-14": {
-    "papers": [
-      "https://arxiv.org/abs/2611.10439",
-      "https://arxiv.org/abs/2611.16728",
-      "https://arxiv.org/abs/2611.17336",
-      "https://arxiv.org/abs/2611.17190",
-      "https://arxiv.org/abs/2611.09567",
-      "https://arxiv.org/abs/2611.16961",
-      "https://arxiv.org/abs/2611.12750",
-      "https://arxiv.org/abs/2611.15094",
-      "https://arxiv.org/abs/2611.17334",
-      "https://arxiv.org/abs/2611.16409"
-    ],
-    "blogs": [
-      "https://status.claude.com/incidents/nn11wk485zfn",
-      "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-      "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
-      "https://www.perplexity.ai/hub/blog/perplexity-decider",
-      "https://unsloth.ai/docs/models/qwen3.8",
-      "https://claude.com/resources/articles/projects-redesigned",
-      "https://dev.to/devteam/congrats-to-the-hacktoberfest-open-source-ai-challenge-week-4-ghost-in-the-machine-winners-nok"
-    ],
-    "repos": [
-      "https://github.com/headroomlabs-ai/headroom",
-      "https://github.com/asgeirtj/system_prompts_leaks",
-      "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "https://github.com/alibaba/open-code-review",
-      "https://github.com/langchain-ai/langgraph",
-      "https://github.com/backnotprop/plannotator"
-    ]
-  },
   "2026-11-15": {
     "papers": [
       "http://arxiv.org/abs/2611.17334v1",
@@ -838,6 +807,36 @@
       "https://github.com/earthtojake/text-to-cad",
       "https://github.com/twobirdsfly/Hentai-Park",
       "https://github.com/antoniaci/blackbird"
+    ]
+  },
+  "2026-12-15": {
+    "papers": [
+      "https://arxiv.org/abs/2612.10446",
+      "https://arxiv.org/abs/2612.17933",
+      "https://arxiv.org/abs/2612.22806",
+      "https://arxiv.org/abs/2612.18291",
+      "https://arxiv.org/abs/2612.06975",
+      "https://arxiv.org/abs/2612.04027",
+      "https://arxiv.org/abs/2612.22396",
+      "https://arxiv.org/abs/2612.16641",
+      "https://arxiv.org/abs/2612.20086",
+      "https://arxiv.org/abs/2612.18270"
+    ],
+    "blogs": [
+      "https://openai.com/index/meet-skydive/",
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "https://gemini.google/overview/agent/",
+      "https://github.com/gradiated/grad",
+      "https://nu-mcp.nubank.com.br/?lang=en",
+      "https://jo3-l.dev/posts/chonky-sdk/",
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    ],
+    "repos": [
+      "https://github.com/mattpocock/skills",
+      "https://github.com/anthropics/claude-plugins-official",
+      "https://github.com/oraios/serena"
     ]
   }
 }
