@@ -10,6 +10,69 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-16</strong></summary>
+
+#### Papers
+
+1. **[Fish Audio Automatic Turn Detection Technical Report](https://arxiv.org/abs/2612.21921)**
+
+2. **[Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap](https://arxiv.org/abs/2612.20089)**
+
+3. **[No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference](https://arxiv.org/abs/2612.18018)**
+
+4. **[EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models](https://arxiv.org/abs/2612.20218)**
+
+5. **[Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models](https://arxiv.org/abs/2612.24482)**
+
+6. **[AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots](https://arxiv.org/abs/2612.15111)**
+
+7. **[More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](https://arxiv.org/abs/2612.24280)**
+
+8. **[CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://arxiv.org/abs/2612.24625)**
+
+9. **[TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502)**
+
+10. **[From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271)**
+
+
+#### Blog Posts
+
+1. **[Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)** by blog.google
+
+2. **[10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)** by radaibench.org
+
+3. **[Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)** by github.com
+
+4. **[Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)** by blog.voyageai.com
+
+5. **[Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)** by blog.google
+
+
+#### Trending Repos
+
+1. **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** — from vibe coding to agentic engineering - practice makes claude perfect ⭐ 70730
+
+2. **[commaai/openpilot](https://github.com/commaai/openpilot)** — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. ⭐ 64731
+
+3. **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more ⭐ 40315
+
+4. **[anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)** — Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork ⭐ 38267
+
+5. **[wagtail/wagtail](https://github.com/wagtail/wagtail)** — A Django content management system focused on flexibility and user experience ⭐ 20754
+
+6. **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. ⭐ 13559
+
+7. **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** —  ⭐ 10704
+
+8. **[openai/plugins](https://github.com/openai/plugins)** — OpenAI Plugins ⭐ 9533
+
+9. **[beenuar/AiSOC](https://github.com/beenuar/AiSOC)** — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys,  ⭐ 9026
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-15</strong></summary>
 
 #### Papers

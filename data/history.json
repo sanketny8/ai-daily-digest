@@ -1,34 +1,4 @@
 {
-  "2026-11-15": {
-    "papers": [
-      "http://arxiv.org/abs/2611.17334v1",
-      "http://arxiv.org/abs/2611.17332v1",
-      "http://arxiv.org/abs/2611.17329v1",
-      "http://arxiv.org/abs/2611.17323v1",
-      "http://arxiv.org/abs/2611.17320v1",
-      "http://arxiv.org/abs/2611.17316v1",
-      "http://arxiv.org/abs/2611.17314v1",
-      "http://arxiv.org/abs/2611.17313v1",
-      "http://arxiv.org/abs/2611.17309v1",
-      "http://arxiv.org/abs/2611.17308v1"
-    ],
-    "blogs": [
-      "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
-      "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
-      "https://github.com/0xdeadf1sh/T1DMAI",
-      "https://thunderseethe.dev/posts/ml-modules-for-mere-mortals/intro/"
-    ],
-    "repos": [
-      "https://github.com/JuliusBrussee/caveman",
-      "https://github.com/bmad-code-org/BMAD-METHOD",
-      "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-      "https://github.com/dream-num/univer",
-      "https://github.com/ag-ui-protocol/ag-ui",
-      "https://github.com/SigmaHQ/sigma",
-      "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "https://github.com/martin-olivier/airgorah"
-    ]
-  },
   "2026-11-16": {
     "papers": [
       "https://arxiv.org/abs/2611.16378",
@@ -837,6 +807,38 @@
       "https://github.com/mattpocock/skills",
       "https://github.com/anthropics/claude-plugins-official",
       "https://github.com/oraios/serena"
+    ]
+  },
+  "2026-12-16": {
+    "papers": [
+      "https://arxiv.org/abs/2612.21921",
+      "https://arxiv.org/abs/2612.20089",
+      "https://arxiv.org/abs/2612.18018",
+      "https://arxiv.org/abs/2612.20218",
+      "https://arxiv.org/abs/2612.24482",
+      "https://arxiv.org/abs/2612.15111",
+      "https://arxiv.org/abs/2612.24280",
+      "https://arxiv.org/abs/2612.24625",
+      "https://arxiv.org/abs/2612.24502",
+      "https://arxiv.org/abs/2612.24271"
+    ],
+    "blogs": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    ],
+    "repos": [
+      "https://github.com/shanraisshan/claude-code-best-practice",
+      "https://github.com/commaai/openpilot",
+      "https://github.com/aquasecurity/trivy",
+      "https://github.com/anthropics/knowledge-work-plugins",
+      "https://github.com/wagtail/wagtail",
+      "https://github.com/walidboulanouar/freefall",
+      "https://github.com/jamwithai/production-agentic-rag-course",
+      "https://github.com/openai/plugins",
+      "https://github.com/beenuar/AiSOC"
     ]
   }
 }
