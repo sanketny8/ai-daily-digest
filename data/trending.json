@@ -1,148 +1,104 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "papers": [
     {
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "url": "https://arxiv.org/abs/2612.21921",
-      "summary": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio"
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "url": "https://arxiv.org/abs/2612.26249",
+      "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each"
     },
     {
-      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-      "url": "https://arxiv.org/abs/2612.20089",
-      "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it us"
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "url": "https://arxiv.org/abs/2612.27229",
+      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-"
     },
     {
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
-      "url": "https://arxiv.org/abs/2612.18018",
-      "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace wi"
+      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+      "url": "https://arxiv.org/abs/2612.07094",
+      "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, "
     },
     {
-      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.20218",
-      "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test t"
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "url": "https://arxiv.org/abs/2611.09218",
+      "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. Howeve"
     },
     {
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "url": "https://arxiv.org/abs/2612.24482",
-      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching la"
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "url": "https://arxiv.org/abs/2612.26213",
+      "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI "
     },
     {
-      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-      "url": "https://arxiv.org/abs/2612.15111",
-      "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, h"
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "url": "https://arxiv.org/abs/2612.25958",
+      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from t"
     },
     {
-      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-      "url": "https://arxiv.org/abs/2612.24280",
-      "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse."
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "https://arxiv.org/abs/2612.27231",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean "
     },
     {
-      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-      "url": "https://arxiv.org/abs/2612.24625",
-      "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption t"
+      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.10899",
+      "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observation"
     },
     {
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "url": "https://arxiv.org/abs/2612.24502",
-      "summary": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictabilit"
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "url": "https://arxiv.org/abs/2612.21769",
+      "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so "
     },
     {
-      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
-      "url": "https://arxiv.org/abs/2612.24271",
-      "summary": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the a"
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.23105",
+      "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: wha"
     }
   ],
   "blog_posts": [
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "author": "blog.google"
     },
     {
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "author": "radaibench.org"
-    },
-    {
-      "title": "Beal's Conjecture Solved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "author": "github.com"
     },
     {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "author": "blog.voyageai.com"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "author": "blog.google"
+    },
+    {
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "author": "proofsandprompts.com"
+    },
+    {
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "author": "requesty.ai"
+    },
+    {
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "author": "dev.meta.ai"
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "author": "openai.com"
+    },
+    {
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "author": "Sylwia Laskowska"
+    },
+    {
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "author": "github.com"
     }
   ],
-  "repos": [
-    {
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 70730,
-      "language": "HTML"
-    },
-    {
-      "name": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "stars": 64731,
-      "language": "Python"
-    },
-    {
-      "name": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": 40315,
-      "language": "Go"
-    },
-    {
-      "name": "anthropics/knowledge-work-plugins",
-      "url": "https://github.com/anthropics/knowledge-work-plugins",
-      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-      "stars": 38267,
-      "language": "Python"
-    },
-    {
-      "name": "wagtail/wagtail",
-      "url": "https://github.com/wagtail/wagtail",
-      "description": "A Django content management system focused on flexibility and user experience",
-      "stars": 20754,
-      "language": "Python"
-    },
-    {
-      "name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stars": 13559,
-      "language": "Python"
-    },
-    {
-      "name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "stars": 10704,
-      "language": "Python"
-    },
-    {
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "stars": 9533,
-      "language": "JavaScript"
-    },
-    {
-      "name": "beenuar/AiSOC",
-      "url": "https://github.com/beenuar/AiSOC",
-      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, ",
-      "stars": 9026,
-      "language": "Python"
-    }
-  ],
+  "repos": [],
   "tweets": []
 }

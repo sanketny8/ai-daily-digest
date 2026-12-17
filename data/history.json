@@ -1,34 +1,4 @@
 {
-  "2026-11-16": {
-    "papers": [
-      "https://arxiv.org/abs/2611.16378",
-      "https://arxiv.org/abs/2611.18482",
-      "https://arxiv.org/abs/2611.18130",
-      "https://arxiv.org/abs/2611.18529",
-      "https://arxiv.org/abs/2611.02822",
-      "https://arxiv.org/abs/2611.18549",
-      "https://arxiv.org/abs/2611.17820",
-      "https://arxiv.org/abs/2611.18397",
-      "https://arxiv.org/abs/2611.18442",
-      "https://arxiv.org/abs/2611.18338"
-    ],
-    "blogs": [
-      "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "https://www.space.com/space-exploration/launches-spacecraft/ula-vulcan-centaur-return-to-flight-amazon-leo-internet-satellite-launch",
-      "https://operator0x.com/field-notes/qwen-conversation-state-space/",
-      "https://github.com/db-branch/db-branch",
-      "https://dev.to/therealmrmumba/give-your-voice-agent-hands-let-it-act-across-sales-and-marketing-fn2",
-      "https://dev.to/necoz/how-i-made-a-markov-chain-model-from-scratch-in-c-during-a-global-online-teen-hackathon-3gd7"
-    ],
-    "repos": [
-      "https://github.com/ManimCommunity/manim",
-      "https://github.com/PrefectHQ/fastmcp",
-      "https://github.com/Canner/WrenAI",
-      "https://github.com/ggml-org/ggml",
-      "https://github.com/google-labs-code/stitch-skills",
-      "https://github.com/bojieli/ai-infra-book"
-    ]
-  },
   "2026-11-17": {
     "papers": [
       "https://arxiv.org/abs/2611.17110",
@@ -840,5 +810,31 @@
       "https://github.com/openai/plugins",
       "https://github.com/beenuar/AiSOC"
     ]
+  },
+  "2026-12-17": {
+    "papers": [
+      "https://arxiv.org/abs/2612.26249",
+      "https://arxiv.org/abs/2612.27229",
+      "https://arxiv.org/abs/2612.07094",
+      "https://arxiv.org/abs/2611.09218",
+      "https://arxiv.org/abs/2612.26213",
+      "https://arxiv.org/abs/2612.25958",
+      "https://arxiv.org/abs/2612.27231",
+      "https://arxiv.org/abs/2612.10899",
+      "https://arxiv.org/abs/2612.21769",
+      "https://arxiv.org/abs/2612.23105"
+    ],
+    "blogs": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "https://github.com/saadkamal/opensky",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "https://dev.meta.ai/models/muse-ember",
+      "https://openai.com/index/dynamic-weird-machine-programming/",
+      "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "https://github.com/kaicianflone/LoomNano"
+    ],
+    "repos": []
   }
 }

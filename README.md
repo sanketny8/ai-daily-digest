@@ -10,6 +10,56 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-17</strong></summary>
+
+#### Papers
+
+1. **[Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing](https://arxiv.org/abs/2612.26249)**
+
+2. **[Cardea: Learning How Much Robot Policies Should Rely on Imagination](https://arxiv.org/abs/2612.27229)**
+
+3. **[Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration](https://arxiv.org/abs/2612.07094)**
+
+4. **[BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](https://arxiv.org/abs/2611.09218)**
+
+5. **[Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](https://arxiv.org/abs/2612.26213)**
+
+6. **[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958)**
+
+7. **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](https://arxiv.org/abs/2612.27231)**
+
+8. **[Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://arxiv.org/abs/2612.10899)**
+
+9. **[Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](https://arxiv.org/abs/2612.21769)**
+
+10. **[What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](https://arxiv.org/abs/2612.23105)**
+
+
+#### Blog Posts
+
+1. **[Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** by blog.google
+
+2. **[Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)** by github.com
+
+3. **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** by blog.google
+
+4. **[Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)** by proofsandprompts.com
+
+5. **[New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark)** by requesty.ai
+
+6. **[Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)** by dev.meta.ai
+
+7. **[Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)** by openai.com
+
+8. **[Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2)** by Sylwia Laskowska
+
+9. **[LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)** by github.com
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-16</strong></summary>
 
 #### Papers
