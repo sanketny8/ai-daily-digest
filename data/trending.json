@@ -1,104 +1,123 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "papers": [
     {
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "url": "https://arxiv.org/abs/2612.26249",
-      "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each"
+      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+      "url": "https://arxiv.org/abs/2612.27258",
+      "summary": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP"
     },
     {
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "url": "https://arxiv.org/abs/2612.27229",
-      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-"
+      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+      "url": "https://arxiv.org/abs/2612.27478",
+      "summary": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generation, and this ineffici"
     },
     {
-      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-      "url": "https://arxiv.org/abs/2612.07094",
-      "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, "
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "url": "https://arxiv.org/abs/2612.25928",
+      "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single"
     },
     {
-      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-      "url": "https://arxiv.org/abs/2611.09218",
-      "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. Howeve"
+      "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+      "url": "https://arxiv.org/abs/2612.28238",
+      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predicti"
     },
     {
-      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-      "url": "https://arxiv.org/abs/2612.26213",
-      "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI "
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://arxiv.org/abs/2612.29132",
+      "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive"
     },
     {
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "url": "https://arxiv.org/abs/2612.25958",
-      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from t"
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://arxiv.org/abs/2612.29005",
+      "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behav"
     },
     {
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "url": "https://arxiv.org/abs/2612.27231",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean "
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "https://arxiv.org/abs/2612.29408",
+      "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study auton"
     },
     {
-      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
-      "url": "https://arxiv.org/abs/2612.10899",
-      "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observation"
+      "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
+      "url": "https://arxiv.org/abs/2612.09051",
+      "summary": "Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading. We study this proble"
     },
     {
-      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-      "url": "https://arxiv.org/abs/2612.21769",
-      "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so "
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "url": "https://arxiv.org/abs/2612.29037",
+      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computati"
     },
     {
-      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.23105",
-      "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: wha"
+      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "url": "https://arxiv.org/abs/2612.29253",
+      "summary": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learnin"
     }
   ],
   "blog_posts": [
     {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "author": "blog.google"
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "author": "mistral.ai"
     },
     {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "author": "anthropic.com"
+    },
+    {
+      "title": "horb of the mivvel",
+      "url": "https://dn42.burble.com/additional/horb/",
+      "author": "henkjan"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
       "author": "github.com"
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "author": "blog.google"
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai/",
+      "author": "impulselabs.ai"
     },
     {
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "author": "proofsandprompts.com"
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+      "author": "Raju Dandigam"
     },
     {
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "author": "requesty.ai"
-    },
-    {
-      "title": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "author": "dev.meta.ai"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "author": "openai.com"
-    },
-    {
-      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
-      "author": "Sylwia Laskowska"
-    },
-    {
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "author": "github.com"
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "author": "gr.inc"
     }
   ],
-  "repos": [],
+  "repos": [
+    {
+      "name": "MemPalace/mempalace",
+      "url": "https://github.com/MemPalace/mempalace",
+      "description": "The best-benchmarked open-source AI memory system. And it's free.",
+      "stars": 60991,
+      "language": "Python"
+    },
+    {
+      "name": "Wan-Video/Wan2.1",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "stars": 17732,
+      "language": "Python"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 6185,
+      "language": "Python"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars": 3457,
+      "language": "Python"
+    }
+  ],
   "tweets": []
 }

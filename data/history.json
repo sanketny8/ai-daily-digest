@@ -1,33 +1,4 @@
 {
-  "2026-11-17": {
-    "papers": [
-      "https://arxiv.org/abs/2611.17110",
-      "https://arxiv.org/abs/2611.17933",
-      "https://arxiv.org/abs/2611.19537",
-      "https://arxiv.org/abs/2611.21218",
-      "https://arxiv.org/abs/2611.20148",
-      "https://arxiv.org/abs/2611.20218",
-      "https://arxiv.org/abs/2611.20385",
-      "https://arxiv.org/abs/2605.09614",
-      "https://arxiv.org/abs/2611.20882",
-      "https://arxiv.org/abs/2611.18668"
-    ],
-    "blogs": [
-      "https://openai.com/index/strengthening-online-child-safety/",
-      "https://openai.com/index/our-first-phase-of-embedded-assessments/",
-      "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
-      "https://github.com/localixai/tokendoctor",
-      "https://dev.to/gde/high-or-low-thinking-gemini-4-and-gemma-4-on-hard-math-cost-first-3091",
-      "https://dev.to/gde/an-mcp-tool-call-can-resolve-and-still-fail-52kc"
-    ],
-    "repos": [
-      "https://github.com/mvanhorn/last30days-skill",
-      "https://github.com/ifixai-ai/iFixAi",
-      "https://github.com/superdesigndev/treg",
-      "https://github.com/elementalsouls/Claude-BugHunter",
-      "https://github.com/kajisho5/ffmpeg-skill"
-    ]
-  },
   "2026-11-18": {
     "papers": [
       "https://arxiv.org/abs/2611.21392",
@@ -836,5 +807,34 @@
       "https://github.com/kaicianflone/LoomNano"
     ],
     "repos": []
+  },
+  "2026-12-18": {
+    "papers": [
+      "https://arxiv.org/abs/2612.27258",
+      "https://arxiv.org/abs/2612.27478",
+      "https://arxiv.org/abs/2612.25928",
+      "https://arxiv.org/abs/2612.28238",
+      "https://arxiv.org/abs/2612.29132",
+      "https://arxiv.org/abs/2612.29005",
+      "https://arxiv.org/abs/2612.29408",
+      "https://arxiv.org/abs/2612.09051",
+      "https://arxiv.org/abs/2612.29037",
+      "https://arxiv.org/abs/2612.29253"
+    ],
+    "blogs": [
+      "https://mistral.ai/news/mistral-5/",
+      "https://www.anthropic.com/conjectures",
+      "https://dn42.burble.com/additional/horb/",
+      "https://github.com/web-casa/divemakeup",
+      "https://www.impulselabs.ai/",
+      "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+      "https://www.gr.inc/releases/relic"
+    ],
+    "repos": [
+      "https://github.com/MemPalace/mempalace",
+      "https://github.com/Wan-Video/Wan2.1",
+      "https://github.com/google-gemini/gemini-skills",
+      "https://github.com/vllm-project/vllm-ascend"
+    ]
   }
 }

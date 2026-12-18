@@ -10,6 +10,63 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-18</strong></summary>
+
+#### Papers
+
+1. **[Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair](https://arxiv.org/abs/2612.27258)**
+
+2. **[PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview](https://arxiv.org/abs/2612.27478)**
+
+3. **[Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](https://arxiv.org/abs/2612.25928)**
+
+4. **[A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth](https://arxiv.org/abs/2612.28238)**
+
+5. **[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132)**
+
+6. **[Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://arxiv.org/abs/2612.29005)**
+
+7. **[AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://arxiv.org/abs/2612.29408)**
+
+8. **[WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning](https://arxiv.org/abs/2612.09051)**
+
+9. **[DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)**
+
+10. **[Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://arxiv.org/abs/2612.29253)**
+
+
+#### Blog Posts
+
+1. **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)** by mistral.ai
+
+2. **[Claude Conjectures](https://www.anthropic.com/conjectures)** by anthropic.com
+
+3. **[horb of the mivvel](https://dn42.burble.com/additional/horb/)** by henkjan
+
+4. **[Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)** by github.com
+
+5. **[Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/)** by impulselabs.ai
+
+6. **[Does a Second Gemini Agent Improve Travel Disruption Triage?](https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e)** by Raju Dandigam
+
+7. **[Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)** by gr.inc
+
+
+#### Trending Repos
+
+1. **[MemPalace/mempalace](https://github.com/MemPalace/mempalace)** — The best-benchmarked open-source AI memory system. And it's free. ⭐ 60991
+
+2. **[Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1)** — Wan: Open and Advanced Large-Scale Video Generative Models ⭐ 17732
+
+3. **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** — Skills for the Gemini API, SDK and model/agent interactions ⭐ 6185
+
+4. **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** — Community maintained hardware plugin for vLLM on Huawei Ascend ⭐ 3457
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-17</strong></summary>
 
 #### Papers
