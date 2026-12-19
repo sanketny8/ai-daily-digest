@@ -1,122 +1,136 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "papers": [
     {
-      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
-      "url": "https://arxiv.org/abs/2612.27258",
-      "summary": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP"
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "url": "https://arxiv.org/abs/2612.23707",
+      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior repl"
     },
     {
-      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
-      "url": "https://arxiv.org/abs/2612.27478",
-      "summary": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generation, and this ineffici"
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "url": "https://arxiv.org/abs/2612.22924",
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction "
     },
     {
-      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-      "url": "https://arxiv.org/abs/2612.25928",
-      "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single"
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "url": "https://arxiv.org/abs/2612.27739",
+      "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge a"
     },
     {
-      "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-      "url": "https://arxiv.org/abs/2612.28238",
-      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predicti"
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "url": "https://arxiv.org/abs/2612.28290",
+      "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence su"
     },
     {
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "url": "https://arxiv.org/abs/2612.29132",
-      "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive"
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://arxiv.org/abs/2612.29393",
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional e"
     },
     {
-      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "url": "https://arxiv.org/abs/2612.29005",
-      "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behav"
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://arxiv.org/abs/2612.25628",
+      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to me"
     },
     {
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "url": "https://arxiv.org/abs/2612.29408",
-      "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study auton"
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "url": "https://arxiv.org/abs/2612.29367",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are the"
     },
     {
-      "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
-      "url": "https://arxiv.org/abs/2612.09051",
-      "summary": "Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading. We study this proble"
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.28528",
+      "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting thei"
     },
     {
-      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "url": "https://arxiv.org/abs/2612.29037",
-      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computati"
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "url": "https://arxiv.org/abs/2612.28106",
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-fac"
     },
     {
-      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
-      "url": "https://arxiv.org/abs/2612.29253",
-      "summary": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learnin"
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "url": "https://arxiv.org/abs/2612.29445",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events"
     }
   ],
   "blog_posts": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "author": "mistral.ai"
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "author": "blog.google"
     },
     {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "author": "hamel.dev"
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "author": "dev.meta.ai"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "author": "openai.com"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "author": "anthropic.com"
     },
     {
-      "title": "horb of the mivvel",
-      "url": "https://dn42.burble.com/additional/horb/",
-      "author": "henkjan"
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "author": "apnews.com"
     },
     {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "author": "github.com"
-    },
-    {
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "url": "https://www.impulselabs.ai/",
-      "author": "impulselabs.ai"
-    },
-    {
-      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
-      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
-      "author": "Raju Dandigam"
-    },
-    {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
-      "author": "gr.inc"
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "author": "dev.meta.ai"
     }
   ],
   "repos": [
     {
-      "name": "MemPalace/mempalace",
-      "url": "https://github.com/MemPalace/mempalace",
-      "description": "The best-benchmarked open-source AI memory system. And it's free.",
-      "stars": 60991,
+      "name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb",
+      "stars": 163318,
       "language": "Python"
     },
     {
-      "name": "Wan-Video/Wan2.1",
-      "url": "https://github.com/Wan-Video/Wan2.1",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "stars": 17732,
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi",
+      "stars": 65303,
       "language": "Python"
     },
     {
-      "name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 6185,
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 40271,
       "language": "Python"
     },
     {
-      "name": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "stars": 3457,
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug boun",
+      "stars": 15333,
       "language": "Python"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "stars": 10696,
+      "language": "Rust"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 4307,
+      "language": "TypeScript"
     }
   ],
   "tweets": []

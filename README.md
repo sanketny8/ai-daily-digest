@@ -10,6 +10,67 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-19</strong></summary>
+
+#### Papers
+
+1. **[Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety](https://arxiv.org/abs/2612.23707)**
+
+2. **[Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://arxiv.org/abs/2612.22924)**
+
+3. **[BSM Atlas: Forces and Matter Beyond the Standard Model](https://arxiv.org/abs/2612.27739)**
+
+4. **[Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://arxiv.org/abs/2612.28290)**
+
+5. **[Benchmarking Embodied Fluid Intelligence](https://arxiv.org/abs/2612.29393)**
+
+6. **[FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628)**
+
+7. **[DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](https://arxiv.org/abs/2612.29367)**
+
+8. **[A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](https://arxiv.org/abs/2612.28528)**
+
+9. **[DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106)**
+
+10. **[OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation](https://arxiv.org/abs/2612.29445)**
+
+
+#### Blog Posts
+
+1. **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** by blog.google
+
+2. **[Lies, damned lies, and AI benchmarks](https://hamel.dev/blog/posts/benchmarks/)** by hamel.dev
+
+3. **[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)** by dev.meta.ai
+
+4. **[GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)** by openai.com
+
+5. **[Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)** by anthropic.com
+
+6. **[Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)** by apnews.com
+
+7. **[Muse Video 2](https://dev.meta.ai/models/muse-video)** by dev.meta.ai
+
+
+#### Trending Repos
+
+1. **[langgenius/dify](https://github.com/langgenius/dify)** — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb ⭐ 163318
+
+2. **[BerriAI/litellm](https://github.com/BerriAI/litellm)** — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi ⭐ 65303
+
+3. **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "Vibe-Trading: Your Personal Trading Agent" ⭐ 40271
+
+4. **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug boun ⭐ 15333
+
+5. **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. ⭐ 10696
+
+6. **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** — Cinematic launch films and motion design from code, directed by your coding agent. ⭐ 4307
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-18</strong></summary>
 
 #### Papers

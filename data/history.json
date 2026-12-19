@@ -1,35 +1,4 @@
 {
-  "2026-11-18": {
-    "papers": [
-      "https://arxiv.org/abs/2611.21392",
-      "https://arxiv.org/abs/2611.23034",
-      "https://arxiv.org/abs/2611.23026",
-      "https://arxiv.org/abs/2611.21152",
-      "https://arxiv.org/abs/2611.23108",
-      "https://arxiv.org/abs/2611.08922",
-      "https://arxiv.org/abs/2611.17621",
-      "https://arxiv.org/abs/2611.22115",
-      "https://arxiv.org/abs/2611.23226",
-      "https://arxiv.org/abs/2611.23219"
-    ],
-    "blogs": [
-      "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "https://newsletter.posthog.com/p/decision-models",
-      "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
-      "https://shivamduggal4.github.io/latent-lattice-language-models/",
-      "https://github.com/RunanywhereAI/trnrt",
-      "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
-      "https://dev.to/dannwaneri/could-i-still-do-this-from-scratch-427h"
-    ],
-    "repos": [
-      "https://github.com/affaan-m/ECC",
-      "https://github.com/ComposioHQ/awesome-claude-skills",
-      "https://github.com/usestrix/strix",
-      "https://github.com/jingyaogong/minimind",
-      "https://github.com/HKUDS/RAG-Anything"
-    ]
-  },
   "2026-11-19": {
     "papers": [
       "https://arxiv.org/abs/2611.23751",
@@ -835,6 +804,37 @@
       "https://github.com/Wan-Video/Wan2.1",
       "https://github.com/google-gemini/gemini-skills",
       "https://github.com/vllm-project/vllm-ascend"
+    ]
+  },
+  "2026-12-19": {
+    "papers": [
+      "https://arxiv.org/abs/2612.23707",
+      "https://arxiv.org/abs/2612.22924",
+      "https://arxiv.org/abs/2612.27739",
+      "https://arxiv.org/abs/2612.28290",
+      "https://arxiv.org/abs/2612.29393",
+      "https://arxiv.org/abs/2612.25628",
+      "https://arxiv.org/abs/2612.29367",
+      "https://arxiv.org/abs/2612.28528",
+      "https://arxiv.org/abs/2612.28106",
+      "https://arxiv.org/abs/2612.29445"
+    ],
+    "blogs": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "https://hamel.dev/blog/posts/benchmarks/",
+      "https://dev.meta.ai/models/muse-glimmer",
+      "https://openai.com/index/introducing-gpt-live-1-2/",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "https://dev.meta.ai/models/muse-video"
+    ],
+    "repos": [
+      "https://github.com/langgenius/dify",
+      "https://github.com/BerriAI/litellm",
+      "https://github.com/HKUDS/Vibe-Trading",
+      "https://github.com/0x4m4/hexstrike-ai",
+      "https://github.com/fastrepl/anarlog",
+      "https://github.com/Leonxlnx/cinetic"
     ]
   }
 }
