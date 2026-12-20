@@ -10,6 +10,57 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-20</strong></summary>
+
+#### Papers
+
+1. **[On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1)**
+
+2. **[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)**
+
+3. **[Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](http://arxiv.org/abs/2612.29444v1)**
+
+4. **[Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)**
+
+5. **[Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1)**
+
+6. **[Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1)**
+
+7. **[FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](http://arxiv.org/abs/2612.29424v1)**
+
+8. **[Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](http://arxiv.org/abs/2612.29421v1)**
+
+9. **[Executable annotations of SAE features](http://arxiv.org/abs/2612.29416v1)**
+
+10. **[DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](http://arxiv.org/abs/2612.29415v1)**
+
+
+#### Blog Posts
+
+1. **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** by compute.cheap
+
+2. **[Can you prove why your AI declined a customer?](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00)** by Nnamdi Felix Ibe
+
+
+#### Trending Repos
+
+1. **[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB)** — Open Data Platform for analysts, quants and AI agents. ⭐ 76619
+
+2. **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more ⭐ 48112
+
+3. **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** — Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. ⭐ 40165
+
+4. **[antirez/ds4](https://github.com/antirez/ds4)** — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm ⭐ 24911
+
+5. **[FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken)** — FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. ⭐ 18100
+
+6. **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** — Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. ⭐ 15060
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-19</strong></summary>
 
 #### Papers

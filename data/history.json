@@ -1,37 +1,4 @@
 {
-  "2026-11-19": {
-    "papers": [
-      "https://arxiv.org/abs/2611.23751",
-      "https://arxiv.org/abs/2611.24654",
-      "https://arxiv.org/abs/2611.23386",
-      "https://arxiv.org/abs/2611.24789",
-      "https://arxiv.org/abs/2611.24651",
-      "https://arxiv.org/abs/2611.22673",
-      "https://arxiv.org/abs/2611.24669",
-      "https://arxiv.org/abs/2611.24941",
-      "https://arxiv.org/abs/2611.24362",
-      "https://arxiv.org/abs/2611.24869"
-    ],
-    "blogs": [
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "https://microsoft.ai/news/microsoft-ignite-2026/",
-      "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-      "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
-      "https://openai.com/index/advancing-chip-design-with-our-models/",
-      "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
-      "https://dev.to/xulingfeng/stratagems-36-they-finished-their-coffee-the-ai-still-has-no-answer-4igh",
-      "https://dev.to/codenewbie/the-codenewbie-podcast-is-back-for-season-28-2484"
-    ],
-    "repos": [
-      "https://github.com/n8n-io/n8n",
-      "https://github.com/punkpeye/awesome-mcp-servers",
-      "https://github.com/HKUDS/CLI-Anything",
-      "https://github.com/bojieli/ai-agent-book",
-      "https://github.com/appwrite/appwrite",
-      "https://github.com/openvinotoolkit/openvino"
-    ]
-  },
   "2026-11-20": {
     "papers": [
       "https://arxiv.org/abs/2611.26107",
@@ -835,6 +802,32 @@
       "https://github.com/0x4m4/hexstrike-ai",
       "https://github.com/fastrepl/anarlog",
       "https://github.com/Leonxlnx/cinetic"
+    ]
+  },
+  "2026-12-20": {
+    "papers": [
+      "http://arxiv.org/abs/2612.29450v1",
+      "http://arxiv.org/abs/2612.29447v1",
+      "http://arxiv.org/abs/2612.29444v1",
+      "http://arxiv.org/abs/2612.29437v1",
+      "http://arxiv.org/abs/2612.29435v1",
+      "http://arxiv.org/abs/2612.29429v1",
+      "http://arxiv.org/abs/2612.29424v1",
+      "http://arxiv.org/abs/2612.29421v1",
+      "http://arxiv.org/abs/2612.29416v1",
+      "http://arxiv.org/abs/2612.29415v1"
+    ],
+    "blogs": [
+      "https://compute.cheap/models/deepseek-v4-1-flash",
+      "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00"
+    ],
+    "repos": [
+      "https://github.com/openbq-org/OpenBB",
+      "https://github.com/p-e-w/heretic",
+      "https://github.com/ahujasid/mcp-for-blender",
+      "https://github.com/antirez/ds4",
+      "https://github.com/FlashML-org/FreeToken",
+      "https://github.com/seemoo-lab/openhaystack"
     ]
   }
 }
