@@ -10,6 +10,67 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-21</strong></summary>
+
+#### Papers
+
+1. **[ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059)**
+
+2. **[PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](https://arxiv.org/abs/2612.31262)**
+
+3. **[WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758)**
+
+4. **[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)**
+
+5. **[Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support](https://arxiv.org/abs/2612.30884)**
+
+6. **[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363)**
+
+7. **[SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models](https://arxiv.org/abs/2612.28220)**
+
+8. **[TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection](https://arxiv.org/abs/2612.27680)**
+
+9. **[Demystifying Thinking With Images](https://arxiv.org/abs/2612.12272)**
+
+10. **[Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](https://arxiv.org/abs/2612.29867)**
+
+
+#### Blog Posts
+
+1. **[Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)** by danclark.org
+
+2. **[Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)** by cnbc.com
+
+3. **[Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)** by openai.com
+
+4. **[OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)** by reuters.com
+
+5. **[I got tired of my AI chatbot either knowing too much or too little about my project](https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf)** by EffessDev
+
+6. **[ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly](https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9)** by Hanzla Baig
+
+
+#### Trending Repos
+
+1. **[ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)** — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. ⭐ 23532
+
+2. **[1jehuang/jcode](https://github.com/1jehuang/jcode)** — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows ⭐ 23215
+
+3. **[livekit/agents](https://github.com/livekit/agents)** — A framework for building realtime voice AI agents 🤖🎙️📹 ⭐ 15923
+
+4. **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a spec ⭐ 13134
+
+5. **[shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel)** — TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发 ⭐ 9246
+
+6. **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. ⭐ 6520
+
+7. **[mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe)** — Minimal CLI coding agent by Mistral ⭐ 5690
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-20</strong></summary>
 
 #### Papers

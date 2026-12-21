@@ -1,34 +1,4 @@
 {
-  "2026-11-20": {
-    "papers": [
-      "https://arxiv.org/abs/2611.26107",
-      "https://arxiv.org/abs/2611.26268",
-      "https://arxiv.org/abs/2611.25005",
-      "https://arxiv.org/abs/2611.26444",
-      "https://arxiv.org/abs/2611.00911",
-      "https://arxiv.org/abs/2611.25980",
-      "https://arxiv.org/abs/2611.20455",
-      "https://arxiv.org/abs/2611.26414",
-      "https://arxiv.org/abs/2611.26298",
-      "https://arxiv.org/abs/2611.26629"
-    ],
-    "blogs": [
-      "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-      "https://www.anthropic.com/research/claude-black-hole-physics",
-      "https://git-aarvin.github.io/mei/",
-      "https://thedataexchange.media/pete-warden-moonshine/",
-      "https://dev.to/peter/what-team-wide-ai-adoption-actually-takes-1gbh"
-    ],
-    "repos": [
-      "https://github.com/firecrawl/firecrawl",
-      "https://github.com/toeverything/AFFiNE",
-      "https://github.com/cathrynlavery/diagram-design",
-      "https://github.com/Imbad0202/academic-research-skills",
-      "https://github.com/agentscope-ai/agentscope",
-      "https://github.com/Tracer-Cloud/opensre",
-      "https://github.com/zhouxiaoka/autoclip"
-    ]
-  },
   "2026-11-21": {
     "papers": [
       "https://arxiv.org/abs/2611.26232",
@@ -828,6 +798,37 @@
       "https://github.com/antirez/ds4",
       "https://github.com/FlashML-org/FreeToken",
       "https://github.com/seemoo-lab/openhaystack"
+    ]
+  },
+  "2026-12-21": {
+    "papers": [
+      "https://arxiv.org/abs/2612.31059",
+      "https://arxiv.org/abs/2612.31262",
+      "https://arxiv.org/abs/2612.30758",
+      "https://arxiv.org/abs/2612.28879",
+      "https://arxiv.org/abs/2612.30884",
+      "https://arxiv.org/abs/2612.31363",
+      "https://arxiv.org/abs/2612.28220",
+      "https://arxiv.org/abs/2612.27680",
+      "https://arxiv.org/abs/2612.12272",
+      "https://arxiv.org/abs/2612.29867"
+    ],
+    "blogs": [
+      "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9"
+    ],
+    "repos": [
+      "https://github.com/ag-ui-protocol/ag-ui",
+      "https://github.com/1jehuang/jcode",
+      "https://github.com/livekit/agents",
+      "https://github.com/SnailSploit/Claude-Red",
+      "https://github.com/shy3130/tick-stock-panel",
+      "https://github.com/kalil0321/reverse-api-engineer",
+      "https://github.com/mistralai/mistral-vibe"
     ]
   }
 }
