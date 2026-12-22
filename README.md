@@ -10,6 +10,73 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-22</strong></summary>
+
+#### Papers
+
+1. **[Self-Managing Agent Teams Achieve Collective Intelligence](https://arxiv.org/abs/2612.34628)**
+
+2. **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)**
+
+3. **[SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342)**
+
+4. **[The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling](https://arxiv.org/abs/2612.32296)**
+
+5. **[CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071)**
+
+6. **[Ichnia: From General to Medical Deep Research](https://arxiv.org/abs/2612.34550)**
+
+7. **[Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation](https://arxiv.org/abs/2612.33569)**
+
+8. **[MiaodaBench: Benchmarking End-to-End Application Construction](https://arxiv.org/abs/2612.32326)**
+
+9. **[Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://arxiv.org/abs/2612.32252)**
+
+10. **[StateFlow: Modeling Out-of-Sight State Evolution of Video World Model](https://arxiv.org/abs/2612.31529)**
+
+
+#### Blog Posts
+
+1. **["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)** by claude.ai
+
+2. **[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** by anthropic.com
+
+3. **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** by commontraces.org
+
+4. **[OpenAI Voyager](https://openai.com/index/voyager/)** by openai.com
+
+5. **[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)** by simonwillison.net
+
+6. **[GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)** by openai.com
+
+7. **[4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)** by research.jfrog.com
+
+8. **[Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)** by comentr.com
+
+9. **[Good Rag: Typography details and meticulous typesetting](https://goodrag.design/)** by goodrag.design
+
+10. **[Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)** by cardiff.ac.uk
+
+
+#### Trending Repos
+
+1. **[affaan-m/ECC](https://github.com/affaan-m/ECC)** — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. ⭐ 326473
+
+2. **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-fr ⭐ 78387
+
+3. **[MengTo/Skills](https://github.com/MengTo/Skills)** — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. ⭐ 12715
+
+4. **[NVIDIA/garak](https://github.com/NVIDIA/garak)** — the LLM vulnerability scanner ⭐ 12137
+
+5. **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** — A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ⭐ 11817
+
+6. **[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)** — AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10. ⭐ 6833
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-21</strong></summary>
 
 #### Papers
