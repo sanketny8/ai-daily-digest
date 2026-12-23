@@ -10,6 +10,67 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-23</strong></summary>
+
+#### Papers
+
+1. **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345)**
+
+2. **[VOVR: Effective Vision-Only Video Restoration](https://arxiv.org/abs/2612.37737)**
+
+3. **[Scene-to-Scene Translation in 3D with Video Generative Priors](https://arxiv.org/abs/2612.36757)**
+
+4. **[VAgentX: Unifying Video Agent Capabilities and Evaluation](https://arxiv.org/abs/2612.37373)**
+
+5. **[Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels](https://arxiv.org/abs/2612.36354)**
+
+6. **[BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://arxiv.org/abs/2612.35410)**
+
+7. **[Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](https://arxiv.org/abs/2612.31265)**
+
+8. **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744)**
+
+9. **[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://arxiv.org/abs/2612.36899)**
+
+10. **[Mira-Action: Canonical Visual Action Maps for Robotic World Models](https://arxiv.org/abs/2612.36781)**
+
+
+#### Blog Posts
+
+1. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)** by mistral.ai
+
+2. **[Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)** by blog.google
+
+3. **[Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)** by mistral.ai
+
+4. **[You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/)** by gradiated.com
+
+5. **[An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)** by openai.com
+
+6. **[ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎](https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib)** by EffessDev
+
+
+#### Trending Repos
+
+1. **[twbs/bootstrap](https://github.com/twbs/bootstrap)** — The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. ⭐ 175489
+
+2. **[earendil-works/pi](https://github.com/earendil-works/pi)** — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI ⭐ 128696
+
+3. **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. ⭐ 86917
+
+4. **[usestrix/strix](https://github.com/usestrix/strix)** — Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. ⭐ 81785
+
+5. **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biolog ⭐ 61443
+
+6. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, ⭐ 60137
+
+7. **[NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)** — TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT  ⭐ 15345
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-22</strong></summary>
 
 #### Papers
