@@ -1,137 +1,149 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "papers": [
     {
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.31345",
-      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open ques"
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "url": "https://arxiv.org/abs/2612.39604",
+      "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geom"
     },
     {
-      "title": "VOVR: Effective Vision-Only Video Restoration",
-      "url": "https://arxiv.org/abs/2612.37737",
-      "summary": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visu"
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://arxiv.org/abs/2612.39200",
+      "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent respon"
     },
     {
-      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-      "url": "https://arxiv.org/abs/2612.36757",
-      "summary": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unifi"
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.38446",
+      "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reaso"
     },
     {
-      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
-      "url": "https://arxiv.org/abs/2612.37373",
-      "summary": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only"
+      "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+      "url": "https://arxiv.org/abs/2612.39286",
+      "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defo"
     },
     {
-      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
-      "url": "https://arxiv.org/abs/2612.36354",
-      "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences,"
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://arxiv.org/abs/2612.38570",
+      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as "
     },
     {
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "url": "https://arxiv.org/abs/2612.35410",
-      "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts"
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://arxiv.org/abs/2612.37079",
+      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrifici"
     },
     {
-      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-      "url": "https://arxiv.org/abs/2612.31265",
-      "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, a"
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "url": "https://arxiv.org/abs/2612.39633",
+      "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show tha"
     },
     {
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "url": "https://arxiv.org/abs/2612.37744",
-      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie"
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.39464",
+      "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict wh"
     },
     {
-      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "url": "https://arxiv.org/abs/2612.36899",
-      "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-devi"
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "url": "https://arxiv.org/abs/2612.38455",
+      "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply"
     },
     {
-      "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
-      "url": "https://arxiv.org/abs/2612.36781",
-      "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We i"
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "url": "https://arxiv.org/abs/2612.37438",
+      "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficien"
     }
   ],
   "blog_posts": [
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "author": "mistral.ai"
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "author": "adriankrebs.ch"
     },
     {
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "author": "blog.google"
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "author": "mistral.ai"
-    },
-    {
-      "title": "You probably want to train your own decision model",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "author": "gradiated.com"
-    },
-    {
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "author": "openai.com"
     },
     {
-      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
-      "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
-      "author": "EffessDev"
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "author": "devin.ai"
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "author": "metr.org"
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "author": "e2b.dev"
+    },
+    {
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "author": "doubleai.com"
+    },
+    {
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "author": "baseten.co"
     }
   ],
   "repos": [
     {
-      "name": "twbs/bootstrap",
-      "url": "https://github.com/twbs/bootstrap",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "stars": 175489,
-      "language": "JavaScript"
-    },
-    {
-      "name": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 128696,
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "stars": 215266,
       "language": "TypeScript"
     },
     {
-      "name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-      "stars": 86917,
+      "name": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "stars": 170186,
       "language": "Python"
     },
     {
-      "name": "usestrix/strix",
-      "url": "https://github.com/usestrix/strix",
-      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-      "stars": 81785,
+      "name": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "stars": 124584,
+      "language": "C++"
+    },
+    {
+      "name": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "description": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "stars": 59304,
+      "language": "TypeScript"
+    },
+    {
+      "name": "apache/airflow",
+      "url": "https://github.com/apache/airflow",
+      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "stars": 48060,
       "language": "Python"
     },
     {
-      "name": "K-Dense-AI/scientific-agent-skills",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biolog",
-      "stars": 61443,
+      "name": "streamlit/streamlit",
+      "url": "https://github.com/streamlit/streamlit",
+      "description": "Streamlit — The agent-native framework for data apps and dashboards.",
+      "stars": 46946,
       "language": "Python"
     },
     {
-      "name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
-      "stars": 60137,
-      "language": "Go"
+      "name": "deepspeedai/DeepSpeed",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+      "stars": 43504,
+      "language": "Python"
     },
     {
-      "name": "NVIDIA/TensorRT-LLM",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM",
-      "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT ",
-      "stars": 15345,
+      "name": "Lightning-AI/pytorch-lightning",
+      "url": "https://github.com/Lightning-AI/pytorch-lightning",
+      "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
+      "stars": 31563,
       "language": "Python"
     }
   ],

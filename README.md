@@ -10,6 +10,71 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-24</strong></summary>
+
+#### Papers
+
+1. **[Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs](https://arxiv.org/abs/2612.39604)**
+
+2. **[See2Work: Benchmarking Working Agents in Realistic Visual Workspaces](https://arxiv.org/abs/2612.39200)**
+
+3. **[JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://arxiv.org/abs/2612.38446)**
+
+4. **[Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset](https://arxiv.org/abs/2612.39286)**
+
+5. **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)**
+
+6. **[Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079)**
+
+7. **[The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633)**
+
+8. **[SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2612.39464)**
+
+9. **[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://arxiv.org/abs/2612.38455)**
+
+10. **[Roll-JEPA: Compressing the World Without Losing Control](https://arxiv.org/abs/2612.37438)**
+
+
+#### Blog Posts
+
+1. **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** by adriankrebs.ch
+
+2. **[A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)** by openai.com
+
+3. **[Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)** by devin.ai
+
+4. **[Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)** by metr.org
+
+5. **[Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)** by e2b.dev
+
+6. **[Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)** by doubleai.com
+
+7. **[Inference engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)** by baseten.co
+
+
+#### Trending Repos
+
+1. **[n8n-io/n8n](https://github.com/n8n-io/n8n)** — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. ⭐ 215266
+
+2. **[huggingface/transformers](https://github.com/huggingface/transformers)** — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ⭐ 170186
+
+3. **[electron/electron](https://github.com/electron/electron)** — Build cross-platform desktop apps with JavaScript, HTML, and CSS ⭐ 124584
+
+4. **[appwrite/appwrite](https://github.com/appwrite/appwrite)** — The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more ⭐ 59304
+
+5. **[apache/airflow](https://github.com/apache/airflow)** — Apache Airflow - A platform to programmatically author, schedule, and monitor workflows ⭐ 48060
+
+6. **[streamlit/streamlit](https://github.com/streamlit/streamlit)** — Streamlit — The agent-native framework for data apps and dashboards. ⭐ 46946
+
+7. **[deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed)** — DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. ⭐ 43504
+
+8. **[Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning)** — Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. ⭐ 31563
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-23</strong></summary>
 
 #### Papers

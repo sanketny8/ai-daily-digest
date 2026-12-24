@@ -1,29 +1,4 @@
 {
-  "2026-11-23": {
-    "papers": [
-      "https://arxiv.org/abs/2611.19247",
-      "https://arxiv.org/abs/2611.22495",
-      "https://arxiv.org/abs/2611.24025",
-      "https://arxiv.org/abs/2611.27915",
-      "https://arxiv.org/abs/2611.27973",
-      "https://arxiv.org/abs/2611.26613",
-      "https://arxiv.org/abs/2611.27963",
-      "https://arxiv.org/abs/2611.27193",
-      "https://arxiv.org/abs/2611.27211",
-      "https://arxiv.org/abs/2611.15449"
-    ],
-    "blogs": [
-      "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-      "https://openai.com/index/perplexity-and-intelligence/",
-      "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "https://github.com/gulivan/worker755",
-      "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
-      "https://github.com/mjwsolo/localcode",
-      "https://0rwx.com/",
-      "https://12gramsofcarbon.com/p/agentics-mushy-software"
-    ],
-    "repos": []
-  },
   "2026-11-24": {
     "papers": [
       "https://arxiv.org/abs/2611.12164",
@@ -846,6 +821,39 @@
       "https://github.com/K-Dense-AI/scientific-agent-skills",
       "https://github.com/alibaba/open-code-review",
       "https://github.com/NVIDIA/TensorRT-LLM"
+    ]
+  },
+  "2026-12-24": {
+    "papers": [
+      "https://arxiv.org/abs/2612.39604",
+      "https://arxiv.org/abs/2612.39200",
+      "https://arxiv.org/abs/2612.38446",
+      "https://arxiv.org/abs/2612.39286",
+      "https://arxiv.org/abs/2612.38570",
+      "https://arxiv.org/abs/2612.37079",
+      "https://arxiv.org/abs/2612.39633",
+      "https://arxiv.org/abs/2612.39464",
+      "https://arxiv.org/abs/2612.38455",
+      "https://arxiv.org/abs/2612.37438"
+    ],
+    "blogs": [
+      "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "https://devin.ai/blog/neon-vs-opus",
+      "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+    ],
+    "repos": [
+      "https://github.com/n8n-io/n8n",
+      "https://github.com/huggingface/transformers",
+      "https://github.com/electron/electron",
+      "https://github.com/appwrite/appwrite",
+      "https://github.com/apache/airflow",
+      "https://github.com/streamlit/streamlit",
+      "https://github.com/deepspeedai/DeepSpeed",
+      "https://github.com/Lightning-AI/pytorch-lightning"
     ]
   }
 }
