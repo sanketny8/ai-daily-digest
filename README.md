@@ -10,6 +10,67 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-25</strong></summary>
+
+#### Papers
+
+1. **[WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532)**
+
+2. **[SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency](https://arxiv.org/abs/2612.30876)**
+
+3. **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368)**
+
+4. **[DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173)**
+
+5. **[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332)**
+
+6. **[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://arxiv.org/abs/2612.40097)**
+
+7. **[Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?](https://arxiv.org/abs/2612.41441)**
+
+8. **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)**
+
+9. **[SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models](https://arxiv.org/abs/2612.33738)**
+
+10. **[PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443)**
+
+
+#### Blog Posts
+
+1. **[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)** by vectorwire.ai
+
+2. **[OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)** by github.com
+
+3. **[New Inkling Interaction Model](https://thinkingmachines.ai/news/inkling-interaction/)** by thinkingmachines.ai
+
+4. **[My account got suspended, because of my own tool 😢](https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7)** by EffessDev
+
+5. **[AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)** by gasche
+
+
+#### Trending Repos
+
+1. **[anthropics/skills](https://github.com/anthropics/skills)** — Public repository for Agent Skills ⭐ 212058
+
+2. **[stablyai/orca](https://github.com/stablyai/orca)** — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. ⭐ 211979
+
+3. **[f/prompts.chat](https://github.com/f/prompts.chat)** — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. ⭐ 181375
+
+4. **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — The best way to control Claude Code, Codex and more from any computer or phone ⭐ 111379
+
+5. **[docling-project/docling](https://github.com/docling-project/docling)** — Get your documents ready for gen AI ⭐ 72425
+
+6. **[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** — ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works wi ⭐ 21306
+
+7. **[confident-ai/deepeval](https://github.com/confident-ai/deepeval)** — The LLM Evaluation Framework ⭐ 20473
+
+8. **[Thysrael/Horizon](https://github.com/Thysrael/Horizon)** — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达 ⭐ 17292
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-24</strong></summary>
 
 #### Papers

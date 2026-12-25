@@ -1,27 +1,4 @@
 {
-  "2026-11-24": {
-    "papers": [
-      "https://arxiv.org/abs/2611.12164",
-      "https://arxiv.org/abs/2611.28489",
-      "https://arxiv.org/abs/2611.18639",
-      "https://arxiv.org/abs/2611.29619",
-      "https://arxiv.org/abs/2611.26745",
-      "https://arxiv.org/abs/2611.31053",
-      "https://arxiv.org/abs/2611.30898",
-      "https://arxiv.org/abs/2611.31126",
-      "https://arxiv.org/abs/2611.25419",
-      "https://arxiv.org/abs/2611.30011"
-    ],
-    "blogs": [
-      "https://z.ai/blog/glm-5.4",
-      "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-      "https://openai.com/index/introducing-shirudo/",
-      "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9",
-      "https://www.alicecaml.org/blog/alice-v0-6-0/",
-      "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/"
-    ],
-    "repos": []
-  },
   "2026-11-25": {
     "papers": [
       "https://arxiv.org/abs/2611.30963",
@@ -854,6 +831,37 @@
       "https://github.com/streamlit/streamlit",
       "https://github.com/deepspeedai/DeepSpeed",
       "https://github.com/Lightning-AI/pytorch-lightning"
+    ]
+  },
+  "2026-12-25": {
+    "papers": [
+      "https://arxiv.org/abs/2612.40532",
+      "https://arxiv.org/abs/2612.30876",
+      "https://arxiv.org/abs/2612.41368",
+      "https://arxiv.org/abs/2612.39173",
+      "https://arxiv.org/abs/2612.41332",
+      "https://arxiv.org/abs/2612.40097",
+      "https://arxiv.org/abs/2612.41441",
+      "https://arxiv.org/abs/2612.41454",
+      "https://arxiv.org/abs/2612.33738",
+      "https://arxiv.org/abs/2612.41443"
+    ],
+    "blogs": [
+      "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "https://github.com/openai/codex/issues/70477",
+      "https://thinkingmachines.ai/news/inkling-interaction/",
+      "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf"
+    ],
+    "repos": [
+      "https://github.com/anthropics/skills",
+      "https://github.com/stablyai/orca",
+      "https://github.com/f/prompts.chat",
+      "https://github.com/pingdotgg/t3code",
+      "https://github.com/docling-project/docling",
+      "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "https://github.com/confident-ai/deepeval",
+      "https://github.com/Thysrael/Horizon"
     ]
   }
 }
