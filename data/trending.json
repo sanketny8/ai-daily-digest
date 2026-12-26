@@ -1,139 +1,140 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "papers": [
     {
-      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-      "url": "https://arxiv.org/abs/2612.40532",
-      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images"
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divi"
     },
     {
-      "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
-      "url": "https://arxiv.org/abs/2612.30876",
-      "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. Howeve"
+      "title": "Knowledge Distillation as Conditional Generation",
+      "url": "https://arxiv.org/abs/2507.14503",
+      "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowl"
     },
     {
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "url": "https://arxiv.org/abs/2612.41368",
-      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex"
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "url": "https://arxiv.org/abs/2612.38130",
+      "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the opt"
     },
     {
-      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-      "url": "https://arxiv.org/abs/2612.39173",
-      "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and "
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte"
     },
     {
-      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-      "url": "https://arxiv.org/abs/2612.41332",
-      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of"
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "url": "https://arxiv.org/abs/2612.34295",
+      "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interro"
     },
     {
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "url": "https://arxiv.org/abs/2612.40097",
-      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a per"
+      "title": "Language Models as Observers of Their Own Bias",
+      "url": "https://arxiv.org/abs/2612.34280",
+      "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias befor"
     },
     {
-      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-      "url": "https://arxiv.org/abs/2612.41441",
-      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video m"
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "url": "https://arxiv.org/abs/2612.41229",
+      "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? "
     },
     {
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "url": "https://arxiv.org/abs/2612.41454",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled"
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "url": "https://arxiv.org/abs/2612.41084",
+      "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs)"
     },
     {
-      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.33738",
-      "summary": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not en"
+      "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+      "url": "https://arxiv.org/abs/2612.37025",
+      "summary": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a share"
     },
     {
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "url": "https://arxiv.org/abs/2612.41443",
-      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and f"
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "https://arxiv.org/abs/2612.35130",
+      "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce Met"
     }
   ],
   "blog_posts": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "author": "vectorwire.ai"
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "author": "twitter.com"
     },
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "author": "artificialanalysis.ai"
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
       "author": "github.com"
     },
     {
-      "title": "New Inkling Interaction Model",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "author": "thinkingmachines.ai"
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "author": "blog.remote-mcp.com"
     },
     {
-      "title": "My account got suspended, because of my own tool 😢",
-      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "author": "developers.googleblog.com"
+    },
+    {
+      "title": "Replying to a comment is much harder now 😖",
+      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
       "author": "EffessDev"
     },
     {
-      "title": "AI in programming languages theory: a position paper",
-      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-      "author": "gasche"
+      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "url": "https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e",
+      "author": "Shubhra Pokhariya"
+    },
+    {
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "author": "pl"
     }
   ],
   "repos": [
     {
-      "name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "stars": 212058,
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 78470,
+      "language": "Dart"
+    },
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin",
+      "stars": 30411,
       "language": "Python"
     },
     {
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 211979,
-      "language": "TypeScript"
-    },
-    {
-      "name": "f/prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 181375,
-      "language": "MDX"
-    },
-    {
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": 111379,
-      "language": "TypeScript"
-    },
-    {
-      "name": "docling-project/docling",
-      "url": "https://github.com/docling-project/docling",
-      "description": "Get your documents ready for gen AI",
-      "stars": 72425,
+      "name": "scipy/scipy",
+      "url": "https://github.com/scipy/scipy",
+      "description": "SciPy library main repository",
+      "stars": 15355,
       "language": "Python"
     },
     {
-      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
-      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-      "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works wi",
-      "stars": 21306,
+      "name": "TencentCloud/Octop",
+      "url": "https://github.com/TencentCloud/Octop",
+      "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+      "stars": 14033,
       "language": "Python"
     },
     {
-      "name": "confident-ai/deepeval",
-      "url": "https://github.com/confident-ai/deepeval",
-      "description": "The LLM Evaluation Framework",
-      "stars": 20473,
-      "language": "Python"
+      "name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "stars": 10321,
+      "language": "Rust"
     },
     {
-      "name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
-      "stars": 17292,
+      "name": "apple-aiml-research/ml-sharp",
+      "url": "https://github.com/apple-aiml-research/ml-sharp",
+      "description": "Sharp Monocular View Synthesis in Less Than a Second",
+      "stars": 9880,
       "language": "Python"
     }
   ],

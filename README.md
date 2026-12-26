@@ -10,6 +10,69 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-26</strong></summary>
+
+#### Papers
+
+1. **[PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models](https://arxiv.org/abs/2612.41052)**
+
+2. **[Knowledge Distillation as Conditional Generation](https://arxiv.org/abs/2507.14503)**
+
+3. **[Adaptive Gradient Descent Breaks the Silver Rate](https://arxiv.org/abs/2612.38130)**
+
+4. **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)**
+
+5. **[Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices](https://arxiv.org/abs/2612.34295)**
+
+6. **[Language Models as Observers of Their Own Bias](https://arxiv.org/abs/2612.34280)**
+
+7. **[Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites](https://arxiv.org/abs/2612.41229)**
+
+8. **[World2Code: Rethinking the Role of Video Diffusion in Code World Models](https://arxiv.org/abs/2612.41084)**
+
+9. **[R^2: Geometric Regressors Are Effective Point Cloud Registration Learners](https://arxiv.org/abs/2612.37025)**
+
+10. **[MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?](https://arxiv.org/abs/2612.35130)**
+
+
+#### Blog Posts
+
+1. **[Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)** by twitter.com
+
+2. **[Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)** by artificialanalysis.ai
+
+3. **[Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)** by github.com
+
+4. **[The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)** by blog.remote-mcp.com
+
+5. **[How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)** by developers.googleblog.com
+
+6. **[Replying to a comment is much harder now 😖](https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe)** by EffessDev
+
+7. **[Free Coffee for Anyone Who Doesn't Ask](https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e)** by Shubhra Pokhariya
+
+8. **[Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)** by pl
+
+
+#### Trending Repos
+
+1. **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 ⭐ 78470
+
+2. **[mlflow/mlflow](https://github.com/mlflow/mlflow)** — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin ⭐ 30411
+
+3. **[scipy/scipy](https://github.com/scipy/scipy)** — SciPy library main repository ⭐ 15355
+
+4. **[TencentCloud/Octop](https://github.com/TencentCloud/Octop)** — A smarter, self-hosted AI assistant — multi-user, multi-agent. ⭐ 14033
+
+5. **[pydantic/monty](https://github.com/pydantic/monty)** — A secure Python sandbox, written in Rust, for code written by AI. ⭐ 10321
+
+6. **[apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp)** — Sharp Monocular View Synthesis in Less Than a Second ⭐ 9880
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-25</strong></summary>
 
 #### Papers
