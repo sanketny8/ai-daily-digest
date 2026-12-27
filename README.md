@@ -10,6 +10,71 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-27</strong></summary>
+
+#### Papers
+
+1. **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)**
+
+2. **[WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)**
+
+3. **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)**
+
+4. **[Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)**
+
+5. **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)**
+
+6. **[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](http://arxiv.org/abs/2612.41435v1)**
+
+7. **[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1)**
+
+8. **[Auditing LLM-as-a-Judge Biases in Decision Models](http://arxiv.org/abs/2612.41429v1)**
+
+9. **[MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](http://arxiv.org/abs/2612.41428v1)**
+
+10. **[At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](http://arxiv.org/abs/2612.41423v1)**
+
+
+#### Blog Posts
+
+1. **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** by epoch.ai
+
+2. **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** by github.com
+
+3. **[New Model Decay](https://jeremycai.com/writing/new-model-decay)** by jeremycai.com
+
+4. **[Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/)** by w0nder1ng
+
+5. **[Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens](https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2)** by Pawan Singh Bhandari
+
+6. **[Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!](https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj)** by Mahmoud 🦀
+
+7. **[zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0](https://github.com/MuhammadSadiyev/zllm)** by github.com
+
+
+#### Trending Repos
+
+1. **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. ⭐ 86579
+
+2. **[meta/astryx](https://github.com/meta/astryx)** — An open source design system that's fully customizable and agent ready ⭐ 37934
+
+3. **[microsoft/graphrag](https://github.com/microsoft/graphrag)** — A modular graph-based Retrieval-Augmented Generation (RAG) system ⭐ 37516
+
+4. **[PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)** — 🚀 The fast, Pythonic way to build MCP servers and clients. ⭐ 29139
+
+5. **[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** — Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention rea ⭐ 11873
+
+6. **[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)** —  ⭐ 11101
+
+7. **[agegr/pi-web](https://github.com/agegr/pi-web)** — Web UI for the pi coding agent ⭐ 9392
+
+8. **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. ⭐ 8274
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-26</strong></summary>
 
 #### Papers

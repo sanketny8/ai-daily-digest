@@ -1,27 +1,4 @@
 {
-  "2026-11-26": {
-    "papers": [
-      "https://arxiv.org/abs/2611.34147",
-      "https://arxiv.org/abs/2611.32786",
-      "https://arxiv.org/abs/2611.33307",
-      "https://arxiv.org/abs/2611.34777",
-      "https://arxiv.org/abs/2611.34756",
-      "https://arxiv.org/abs/2611.34939",
-      "https://arxiv.org/abs/2611.33579",
-      "https://arxiv.org/abs/2611.31237",
-      "https://arxiv.org/abs/2611.34671",
-      "https://arxiv.org/abs/2611.30895"
-    ],
-    "blogs": [
-      "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
-      "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
-      "https://chszlab.github.io/AgenticAlgorithmEngineering/",
-      "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh"
-    ],
-    "repos": []
-  },
   "2026-11-27": {
     "papers": [
       "https://arxiv.org/abs/2611.31155",
@@ -868,6 +845,39 @@
       "https://github.com/TencentCloud/Octop",
       "https://github.com/pydantic/monty",
       "https://github.com/apple-aiml-research/ml-sharp"
+    ]
+  },
+  "2026-12-27": {
+    "papers": [
+      "http://arxiv.org/abs/2612.41455v1",
+      "http://arxiv.org/abs/2612.41454v1",
+      "http://arxiv.org/abs/2612.41450v1",
+      "http://arxiv.org/abs/2612.41447v1",
+      "http://arxiv.org/abs/2612.41437v1",
+      "http://arxiv.org/abs/2612.41435v1",
+      "http://arxiv.org/abs/2612.41432v1",
+      "http://arxiv.org/abs/2612.41429v1",
+      "http://arxiv.org/abs/2612.41428v1",
+      "http://arxiv.org/abs/2612.41423v1"
+    ],
+    "blogs": [
+      "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "https://github.com/CyberTofue/Superintelligence-1",
+      "https://jeremycai.com/writing/new-model-decay",
+      "https://johnlian.net/posts/wingdex/",
+      "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+      "https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj",
+      "https://github.com/MuhammadSadiyev/zllm"
+    ],
+    "repos": [
+      "https://github.com/opendatalab/MinerU",
+      "https://github.com/meta/astryx",
+      "https://github.com/microsoft/graphrag",
+      "https://github.com/PrefectHQ/fastmcp",
+      "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "https://github.com/anthropics/claude-code-action",
+      "https://github.com/agegr/pi-web",
+      "https://github.com/0x0funky/agent-sprite-forge"
     ]
   }
 }
