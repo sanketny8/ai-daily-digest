@@ -10,6 +10,65 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-28</strong></summary>
+
+#### Papers
+
+1. **[Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech](https://arxiv.org/abs/2612.27098)**
+
+2. **[NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334)**
+
+3. **[UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation](https://arxiv.org/abs/2612.37753)**
+
+4. **[Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts](https://arxiv.org/abs/2612.40423)**
+
+5. **[HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction](https://arxiv.org/abs/2612.40471)**
+
+6. **[Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610)**
+
+7. **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456)**
+
+8. **[Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://arxiv.org/abs/2612.34357)**
+
+9. **[TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models](https://arxiv.org/abs/2612.35525)**
+
+10. **[Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://arxiv.org/abs/2612.39241)**
+
+
+#### Blog Posts
+
+1. **[Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)** by twitter.com
+
+2. **[Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287)** by twitter.com
+
+3. **[Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)** by intel.com
+
+4. **[Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)** by github.com
+
+5. **[My AI Wrote a Tutorial. I Trashed It and Started Over.](https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48)** by EffessDev
+
+6. **[Over 400 comments fixed my AI audit record](https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7)** by Nnamdi Felix Ibe
+
+
+#### Trending Repos
+
+1. **[openai/whisper](https://github.com/openai/whisper)** — Robust Speech Recognition via Large-Scale Weak Supervision ⭐ 116558
+
+2. **[microsoft/agent-lightning](https://github.com/microsoft/agent-lightning)** — The absolute trainer to light up AI agents. ⭐ 19359
+
+3. **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your  ⭐ 8385
+
+4. **[yetone/alma](https://github.com/yetone/alma)** — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android ⭐ 7374
+
+5. **[future-agi/future-agi](https://github.com/future-agi/future-agi)** — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. ⭐ 7123
+
+6. **[DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)** — Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. ⭐ 3660
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-27</strong></summary>
 
 #### Papers

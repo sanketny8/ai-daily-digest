@@ -1,26 +1,4 @@
 {
-  "2026-11-27": {
-    "papers": [
-      "https://arxiv.org/abs/2611.31155",
-      "https://arxiv.org/abs/2611.31491",
-      "https://arxiv.org/abs/2611.28849",
-      "https://arxiv.org/abs/2611.31619",
-      "https://arxiv.org/abs/2611.34782",
-      "https://arxiv.org/abs/2611.30483",
-      "https://arxiv.org/abs/2611.32238",
-      "https://arxiv.org/abs/2611.34719",
-      "https://arxiv.org/abs/2611.34232",
-      "https://arxiv.org/abs/2611.34852"
-    ],
-    "blogs": [
-      "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-      "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-      "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-      "https://dev.to/kenielzep97/i-got-two-ai-agents-talking-then-i-found-out-they-werent-hearing-each-other-1fn6"
-    ],
-    "repos": []
-  },
   "2026-11-28": {
     "papers": [
       "https://arxiv.org/abs/2611.33885",
@@ -878,6 +856,36 @@
       "https://github.com/anthropics/claude-code-action",
       "https://github.com/agegr/pi-web",
       "https://github.com/0x0funky/agent-sprite-forge"
+    ]
+  },
+  "2026-12-28": {
+    "papers": [
+      "https://arxiv.org/abs/2612.27098",
+      "https://arxiv.org/abs/2612.41334",
+      "https://arxiv.org/abs/2612.37753",
+      "https://arxiv.org/abs/2612.40423",
+      "https://arxiv.org/abs/2612.40471",
+      "https://arxiv.org/abs/2612.37610",
+      "https://arxiv.org/abs/2612.41456",
+      "https://arxiv.org/abs/2612.34357",
+      "https://arxiv.org/abs/2612.35525",
+      "https://arxiv.org/abs/2612.39241"
+    ],
+    "blogs": [
+      "https://twitter.com/addyosmani/status/2137276318526148657",
+      "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+      "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7"
+    ],
+    "repos": [
+      "https://github.com/openai/whisper",
+      "https://github.com/microsoft/agent-lightning",
+      "https://github.com/sergebulaev/linkedin-skills",
+      "https://github.com/yetone/alma",
+      "https://github.com/future-agi/future-agi",
+      "https://github.com/DenisSergeevitch/ex-ussr-kinship-research"
     ]
   }
 }
