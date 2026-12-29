@@ -10,6 +10,59 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-29</strong></summary>
+
+#### Papers
+
+1. **[FileMem: Remembering Personal Files at the Right Level of Detail](https://arxiv.org/abs/2612.42665)**
+
+2. **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721)**
+
+3. **[ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models](https://arxiv.org/abs/2612.44397)**
+
+4. **[Real-Time Computer Use Agents with Asymmetric Self-Play](https://arxiv.org/abs/2612.41976)**
+
+5. **[TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose](https://arxiv.org/abs/2612.44071)**
+
+6. **[Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance](https://arxiv.org/abs/2612.42483)**
+
+7. **[Improving Generalist Policies via Contrastive Flow at Test-Time](https://arxiv.org/abs/2612.27445)**
+
+8. **[Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers](https://arxiv.org/abs/2612.38874)**
+
+9. **[Code2World2Action: Code-Guided World Action Models](https://arxiv.org/abs/2612.42338)**
+
+10. **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](https://arxiv.org/abs/2612.41890)**
+
+
+#### Blog Posts
+
+1. **[SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)** by somebodygpt.com
+
+2. **[Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)** by emeraldbook.org
+
+3. **[Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)** by bleepingcomputer.com
+
+4. **[OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist)** by github.com
+
+5. **[DEV Gave Me a One Year Badge. I Made Some for You.](https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7)** by Earl Grey
+
+
+#### Trending Repos
+
+1. **[SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)** — Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC. ⭐ 48920
+
+2. **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** — Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端 ⭐ 4474
+
+3. **[lusor-ai/lusor](https://github.com/lusor-ai/lusor)** — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. ⭐ 2917
+
+4. **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP). ⭐ 1929
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-28</strong></summary>
 
 #### Papers

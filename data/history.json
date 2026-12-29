@@ -1,29 +1,4 @@
 {
-  "2026-11-28": {
-    "papers": [
-      "https://arxiv.org/abs/2611.33885",
-      "https://arxiv.org/abs/2611.30025",
-      "https://arxiv.org/abs/2611.30723",
-      "https://arxiv.org/abs/2611.27112",
-      "https://arxiv.org/abs/2611.30494",
-      "https://arxiv.org/abs/2611.31516",
-      "http://arxiv.org/abs/2611.34942v1",
-      "http://arxiv.org/abs/2611.34938v1",
-      "http://arxiv.org/abs/2611.34935v1",
-      "http://arxiv.org/abs/2611.34934v1"
-    ],
-    "blogs": [
-      "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "https://sessiongraph.ai/",
-      "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
-      "https://blainehansen.me/post/mainstream-verifiable-language/",
-      "https://progrium.github.io/9ux/",
-      "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7"
-    ],
-    "repos": []
-  },
   "2026-11-29": {
     "papers": [
       "http://arxiv.org/abs/2611.34930v1",
@@ -886,6 +861,33 @@
       "https://github.com/yetone/alma",
       "https://github.com/future-agi/future-agi",
       "https://github.com/DenisSergeevitch/ex-ussr-kinship-research"
+    ]
+  },
+  "2026-12-29": {
+    "papers": [
+      "https://arxiv.org/abs/2612.42665",
+      "https://arxiv.org/abs/2612.44721",
+      "https://arxiv.org/abs/2612.44397",
+      "https://arxiv.org/abs/2612.41976",
+      "https://arxiv.org/abs/2612.44071",
+      "https://arxiv.org/abs/2612.42483",
+      "https://arxiv.org/abs/2612.27445",
+      "https://arxiv.org/abs/2612.38874",
+      "https://arxiv.org/abs/2612.42338",
+      "https://arxiv.org/abs/2612.41890"
+    ],
+    "blogs": [
+      "https://somebodygpt.com/",
+      "https://emeraldbook.org/news/dec-2526-2/",
+      "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7"
+    ],
+    "repos": [
+      "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "https://github.com/thisnick/agent-wechat",
+      "https://github.com/lusor-ai/lusor",
+      "https://github.com/yushui2022/Moltskin-Browser"
     ]
   }
 }
