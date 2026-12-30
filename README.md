@@ -10,6 +10,65 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-30</strong></summary>
+
+#### Papers
+
+1. **[Discovering Efficient Formulas from Code World Models](https://arxiv.org/abs/2612.47064)**
+
+2. **[ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection](https://arxiv.org/abs/2612.47029)**
+
+3. **[PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation](https://arxiv.org/abs/2612.46997)**
+
+4. **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147)**
+
+5. **[MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943)**
+
+6. **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308)**
+
+7. **[SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search](https://arxiv.org/abs/2612.44936)**
+
+8. **[When Agents Can Rewrite Model Weights](https://arxiv.org/abs/2612.44245)**
+
+9. **[Human-Centered Reinforcement Learning](https://arxiv.org/abs/2612.43363)**
+
+10. **[LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers](https://arxiv.org/abs/2612.46746)**
+
+
+#### Blog Posts
+
+1. **[Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil)** by osano.ai
+
+2. **[Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)** by theverge.com
+
+3. **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** by github.com
+
+4. **[Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)** by media.ccc.de
+
+5. **[Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)** by kantiai.com
+
+6. **[What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)** by reddit.com
+
+7. **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)** by github.com
+
+
+#### Trending Repos
+
+1. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. ⭐ 133345
+
+2. **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. ⭐ 96900
+
+3. **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta ⭐ 87601
+
+4. **[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)** — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows ⭐ 82489
+
+5. **[google/langextract](https://github.com/google/langextract)** — A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization. ⭐ 40124
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-29</strong></summary>
 
 #### Papers

@@ -1,24 +1,4 @@
 {
-  "2026-11-29": {
-    "papers": [
-      "http://arxiv.org/abs/2611.34930v1",
-      "http://arxiv.org/abs/2611.34928v1",
-      "http://arxiv.org/abs/2611.34923v1",
-      "http://arxiv.org/abs/2611.34920v1",
-      "http://arxiv.org/abs/2611.34899v1",
-      "http://arxiv.org/abs/2611.34894v1"
-    ],
-    "blogs": [
-      "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "https://trynito.ai/blog/encrypted-inference-tees",
-      "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-      "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl"
-    ],
-    "repos": [
-      "https://github.com/obra/superpowers"
-    ]
-  },
   "2026-11-30": {
     "papers": [
       "https://arxiv.org/abs/2611.34430",
@@ -888,6 +868,36 @@
       "https://github.com/thisnick/agent-wechat",
       "https://github.com/lusor-ai/lusor",
       "https://github.com/yushui2022/Moltskin-Browser"
+    ]
+  },
+  "2026-12-30": {
+    "papers": [
+      "https://arxiv.org/abs/2612.47064",
+      "https://arxiv.org/abs/2612.47029",
+      "https://arxiv.org/abs/2612.46997",
+      "https://arxiv.org/abs/2612.47147",
+      "https://arxiv.org/abs/2612.45943",
+      "https://arxiv.org/abs/2612.46308",
+      "https://arxiv.org/abs/2612.44936",
+      "https://arxiv.org/abs/2612.44245",
+      "https://arxiv.org/abs/2612.43363",
+      "https://arxiv.org/abs/2612.46746"
+    ],
+    "blogs": [
+      "https://osano.ai/words/anthropic-is-evil",
+      "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "https://github.com/simeronAI/marlin",
+      "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "https://kantiai.com/",
+      "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "https://github.com/colombo-77/trapman"
+    ],
+    "repos": [
+      "https://github.com/pbakaus/impeccable",
+      "https://github.com/infiniflow/ragflow",
+      "https://github.com/bytedance/deer-flow",
+      "https://github.com/ComposioHQ/awesome-claude-skills",
+      "https://github.com/google/langextract"
     ]
   }
 }
