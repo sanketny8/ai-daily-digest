@@ -1,27 +1,4 @@
 {
-  "2026-11-30": {
-    "papers": [
-      "https://arxiv.org/abs/2611.34430",
-      "https://arxiv.org/abs/2611.37946",
-      "https://arxiv.org/abs/2611.33560",
-      "https://arxiv.org/abs/2611.37561",
-      "https://arxiv.org/abs/2611.34646",
-      "https://arxiv.org/abs/2611.36565",
-      "https://arxiv.org/abs/2611.32445",
-      "https://arxiv.org/abs/2611.36480",
-      "https://arxiv.org/abs/2611.36099",
-      "https://arxiv.org/abs/2611.03850"
-    ],
-    "blogs": [
-      "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "https://arxiv.org/abs/2611.33896",
-      "https://twitter.com/sundarpichai/status/2127253022636130380",
-      "https://arxiv.org/abs/2607.02512",
-      "https://medium.com/@blue___gene/thinking-in-the-overlap-7ddc5745c299"
-    ],
-    "repos": []
-  },
   "2026-12-01": {
     "papers": [
       "https://arxiv.org/abs/2611.41862",
@@ -898,6 +875,35 @@
       "https://github.com/bytedance/deer-flow",
       "https://github.com/ComposioHQ/awesome-claude-skills",
       "https://github.com/google/langextract"
+    ]
+  },
+  "2026-12-31": {
+    "papers": [
+      "https://arxiv.org/abs/2612.48479",
+      "https://arxiv.org/abs/2612.48633",
+      "https://arxiv.org/abs/2612.48898",
+      "https://arxiv.org/abs/2612.46857",
+      "https://arxiv.org/abs/2612.48821",
+      "https://arxiv.org/abs/2612.48799",
+      "https://arxiv.org/abs/2612.47164",
+      "https://arxiv.org/abs/2612.47616",
+      "https://arxiv.org/abs/2612.46912",
+      "https://arxiv.org/abs/2612.48731"
+    ],
+    "blogs": [
+      "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "https://www.hallattorneys.com/dockets/anthropic",
+      "https://arxiv.org/abs/2612.40127",
+      "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "https://dev.to/reptclip/this-organization-is-waiting-for-the-devto-team-to-fix-an-issue-5g2e"
+    ],
+    "repos": [
+      "https://github.com/obra/superpowers",
+      "https://github.com/firecrawl/firecrawl",
+      "https://github.com/coreyhaines31/marketingskills",
+      "https://github.com/togg53192-cmd/jailbreaks",
+      "https://github.com/NVIDIA/SkillSpector"
     ]
   }
 }

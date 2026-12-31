@@ -1,128 +1,123 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "papers": [
     {
-      "title": "Discovering Efficient Formulas from Code World Models",
-      "url": "https://arxiv.org/abs/2612.47064",
-      "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (G"
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://arxiv.org/abs/2612.48479",
+      "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth"
     },
     {
-      "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
-      "url": "https://arxiv.org/abs/2612.47029",
-      "summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfittin"
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "url": "https://arxiv.org/abs/2612.48633",
+      "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models"
     },
     {
-      "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
-      "url": "https://arxiv.org/abs/2612.46997",
-      "summary": "Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360^"
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://arxiv.org/abs/2612.48898",
+      "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from eit"
     },
     {
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://arxiv.org/abs/2612.47147",
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but"
+      "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+      "url": "https://arxiv.org/abs/2612.46857",
+      "summary": "AI-generated images can exhibit faint, non-periodic luminance blotches across large flat skies. Replacing the sky through a hard mask can leave adjacent sky pixels under different processing rules, cr"
     },
     {
-      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.45943",
-      "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory arch"
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2612.48821",
+      "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that lea"
     },
     {
-      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-      "url": "https://arxiv.org/abs/2612.46308",
-      "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privil"
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "url": "https://arxiv.org/abs/2612.48799",
+      "summary": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data"
     },
     {
-      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
-      "url": "https://arxiv.org/abs/2612.44936",
-      "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-searc"
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast"
     },
     {
-      "title": "When Agents Can Rewrite Model Weights",
-      "url": "https://arxiv.org/abs/2612.44245",
-      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for m"
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "url": "https://arxiv.org/abs/2612.47616",
+      "summary": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. S"
     },
     {
-      "title": "Human-Centered Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.43363",
-      "summary": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement "
+      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+      "url": "https://arxiv.org/abs/2612.46912",
+      "summary": "Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often"
     },
     {
-      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-      "url": "https://arxiv.org/abs/2612.46746",
-      "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire prece"
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "url": "https://arxiv.org/abs/2612.48731",
+      "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former"
     }
   ],
   "blog_posts": [
     {
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "author": "osano.ai"
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "author": "nytimes.com"
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "author": "theverge.com"
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "author": "nytimes.com"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "author": "github.com"
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "author": "hallattorneys.com"
     },
     {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "author": "media.ccc.de"
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "author": "arxiv.org"
     },
     {
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
-      "author": "kantiai.com"
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "author": "nyaomaru"
     },
     {
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "author": "reddit.com"
-    },
-    {
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "author": "github.com"
+      "title": "This organization is waiting for the DEV.to team to fix an issue. 🥺🙏",
+      "url": "https://dev.to/reptclip/this-organization-is-waiting-for-the-devto-team-to-fix-an-issue-5g2e",
+      "author": "EffessDev"
     }
   ],
   "repos": [
     {
-      "name": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars": 133345,
-      "language": "Rust"
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "stars": 346343,
+      "language": "Shell"
     },
     {
-      "name": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 96900,
-      "language": "Go"
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 226741,
+      "language": "TypeScript"
     },
     {
-      "name": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta",
-      "stars": 87601,
-      "language": "Python"
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "stars": 70199,
+      "language": "JavaScript"
     },
     {
-      "name": "ComposioHQ/awesome-claude-skills",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "stars": 82489,
-      "language": "Python"
+      "name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "stars": 33409,
+      "language": ""
     },
     {
-      "name": "google/langextract",
-      "url": "https://github.com/google/langextract",
-      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
-      "stars": 40124,
+      "name": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo",
+      "stars": 31298,
       "language": "Python"
     }
   ],

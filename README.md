@@ -10,6 +10,63 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2026-12-31</strong></summary>
+
+#### Papers
+
+1. **[R-DiT: Recursive Diffusion Transformers](https://arxiv.org/abs/2612.48479)**
+
+2. **[Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](https://arxiv.org/abs/2612.48633)**
+
+3. **[PAMPA: Photos And Multilingual Polygon Annotations](https://arxiv.org/abs/2612.48898)**
+
+4. **[Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images](https://arxiv.org/abs/2612.46857)**
+
+5. **[SkyCUA: Towards Real-Time Computer-Use Agents](https://arxiv.org/abs/2612.48821)**
+
+6. **[CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation](https://arxiv.org/abs/2612.48799)**
+
+7. **[WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164)**
+
+8. **[Learning Motion Correspondence for Generative Line-Art Inbetweening](https://arxiv.org/abs/2612.47616)**
+
+9. **[StreamingR2V: Towards Long and Interactive Reference-to-Video Generation](https://arxiv.org/abs/2612.46912)**
+
+10. **[VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731)**
+
+
+#### Blog Posts
+
+1. **[SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)** by nytimes.com
+
+2. **[A rare portrait of the newsroom on the night the Titanic sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html)** by nytimes.com
+
+3. **[Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic)** by hallattorneys.com
+
+4. **[When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127)** by arxiv.org
+
+5. **[changelog-bot v1.0.0 Is Here!! 🎉🤖](https://dev.to/necoz/changelog-bot-v100-is-here-1gcl)** by nyaomaru
+
+6. **[This organization is waiting for the DEV.to team to fix an issue. 🥺🙏](https://dev.to/reptclip/this-organization-is-waiting-for-the-devto-team-to-fix-an-issue-5g2e)** by EffessDev
+
+
+#### Trending Repos
+
+1. **[obra/superpowers](https://github.com/obra/superpowers)** — An agentic skills framework &amp; software development methodology that works. ⭐ 346343
+
+2. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. ⭐ 226741
+
+3. **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. ⭐ 70199
+
+4. **[togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks)** — LIST OF ALL MY JAILBREAKS ⭐ 33409
+
+5. **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo ⭐ 31298
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-30</strong></summary>
 
 #### Papers
