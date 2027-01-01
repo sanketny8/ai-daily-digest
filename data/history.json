@@ -1,31 +1,4 @@
 {
-  "2026-12-01": {
-    "papers": [
-      "https://arxiv.org/abs/2611.41862",
-      "https://arxiv.org/abs/2611.03617",
-      "https://arxiv.org/abs/2611.41771",
-      "https://arxiv.org/abs/2611.38050",
-      "https://arxiv.org/abs/2611.40949",
-      "https://arxiv.org/abs/2611.35534",
-      "https://arxiv.org/abs/2609.25498",
-      "https://arxiv.org/abs/2609.30115",
-      "https://arxiv.org/abs/2611.39477",
-      "https://arxiv.org/abs/2611.41292"
-    ],
-    "blogs": [
-      "https://github.com/QuixiAI/nvdriver",
-      "https://www.crowdgpt.net/",
-      "https://weights-as-code.pages.dev/",
-      "https://www.hetzner.com/ai/inference-api/",
-      "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "https://blog.cloudflare.com/open-clairic/",
-      "https://bel.belfortlabs.com/",
-      "https://draftmux.raine.dev/",
-      "https://flaviocopes.com/google-ai-account-bans/"
-    ],
-    "repos": []
-  },
   "2026-12-02": {
     "papers": [
       "https://arxiv.org/abs/2611.38485",
@@ -904,6 +877,34 @@
       "https://github.com/coreyhaines31/marketingskills",
       "https://github.com/togg53192-cmd/jailbreaks",
       "https://github.com/NVIDIA/SkillSpector"
+    ]
+  },
+  "2027-01-01": {
+    "papers": [
+      "https://arxiv.org/abs/2612.51192",
+      "https://arxiv.org/abs/2612.47935",
+      "https://arxiv.org/abs/2612.49296",
+      "https://arxiv.org/abs/2612.44359",
+      "https://arxiv.org/abs/2612.43762",
+      "https://arxiv.org/abs/2612.48314",
+      "https://arxiv.org/abs/2612.45789",
+      "https://arxiv.org/abs/2612.48191",
+      "https://arxiv.org/abs/2612.36047",
+      "https://arxiv.org/abs/2612.33914"
+    ],
+    "blogs": [
+      "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "https://river.ai/river-1-base",
+      "https://github.com/openai/codex/issues/71902",
+      "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5",
+      "https://artificialanalysis.ai/models/grok-5"
+    ],
+    "repos": [
+      "https://github.com/headroomlabs-ai/headroom",
+      "https://github.com/soxoj/maigret",
+      "https://github.com/huggingface/speech-to-speech",
+      "https://github.com/MakazhanAlpamys/Soup"
     ]
   }
 }

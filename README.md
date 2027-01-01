@@ -10,6 +10,61 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2027-01-01</strong></summary>
+
+#### Papers
+
+1. **[DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192)**
+
+2. **[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935)**
+
+3. **[Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation](https://arxiv.org/abs/2612.49296)**
+
+4. **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)**
+
+5. **[In Search of Lost Consistency in Dataset Distillation](https://arxiv.org/abs/2612.43762)**
+
+6. **[Compiling Omni-Modality via Unified Programmatic Representation](https://arxiv.org/abs/2612.48314)**
+
+7. **[Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents](https://arxiv.org/abs/2612.45789)**
+
+8. **[Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery](https://arxiv.org/abs/2612.48191)**
+
+9. **[pyKMC: A modular framework for adaptive kinetic Monte Carlo](https://arxiv.org/abs/2612.36047)**
+
+10. **[A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration](https://arxiv.org/abs/2612.33914)**
+
+
+#### Blog Posts
+
+1. **[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)** by mooth.ai
+
+2. **[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)** by river.ai
+
+3. **[Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)** by github.com
+
+4. **[I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather](https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp)** by amananandrai
+
+5. **[Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0](https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5)** by QuantumTechCoder
+
+6. **[Grok 5 Scores 60 on Artificial Analysis](https://artificialanalysis.ai/models/grok-5)** by artificialanalysis.ai
+
+
+#### Trending Repos
+
+1. **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** — Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. ⭐ 82880
+
+2. **[soxoj/maigret](https://github.com/soxoj/maigret)** — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites ⭐ 43177
+
+3. **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** — Build voice agents with open-source models ⭐ 14413
+
+4. **[MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup)** — Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU. ⭐ 11504
+
+
+
+</details>
+
+<details>
 <summary><strong>2026-12-31</strong></summary>
 
 #### Papers
