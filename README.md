@@ -10,6 +10,63 @@ Today's digest is expanded. Previous days are collapsed — click to expand.
 <!-- DIGEST-ENTRIES -->
 
 <details open>
+<summary><strong>2027-01-02</strong></summary>
+
+#### Papers
+
+1. **[Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations](https://arxiv.org/abs/2612.36489)**
+
+2. **[MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://arxiv.org/abs/2612.49288)**
+
+3. **[ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting](https://arxiv.org/abs/2612.41929)**
+
+4. **[Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs](https://arxiv.org/abs/2612.48018)**
+
+5. **[ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://arxiv.org/abs/2612.49973)**
+
+6. **[MetaEnv: Learning to Build an Agent-Native World](https://arxiv.org/abs/2612.39189)**
+
+7. **[ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction](https://arxiv.org/abs/2612.48539)**
+
+8. **[ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](https://arxiv.org/abs/2612.51060)**
+
+9. **[PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning](https://arxiv.org/abs/2612.49350)**
+
+10. **[Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter](https://arxiv.org/abs/2612.49429)**
+
+
+#### Blog Posts
+
+1. **[Agents Don’t Hallucinate](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)** by mitsuhiko
+
+2. **[Ink & Diff: Your AI Moved the Code. Your Map Didn't.](https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f)** by CatNight A
+
+3. **[Gemini 4 Neon is in a sustained nerf](https://www.nerfcheck.com)** by nerfcheck.com
+
+4. **[Anthropic shared chat titles and location data with Sift for 18 months](https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/)** by engadget.com
+
+5. **[Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories](https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl)** by amananandrai
+
+6. **[FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI)** by vu3rdd
+
+7. **[If You Give a Module a Subtype](https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html)** by jez
+
+
+#### Trending Repos
+
+1. **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** — The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents. ⭐ 56977
+
+2. **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** — Open-source personal AI assistant &amp; Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one ⭐ 48687
+
+3. **[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)** — DSPy: The framework for programming—not prompting—language models ⭐ 40181
+
+4. **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows ⭐ 9240
+
+
+
+</details>
+
+<details>
 <summary><strong>2027-01-01</strong></summary>
 
 #### Papers

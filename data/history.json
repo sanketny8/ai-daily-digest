@@ -1,28 +1,4 @@
 {
-  "2026-12-02": {
-    "papers": [
-      "https://arxiv.org/abs/2611.38485",
-      "https://arxiv.org/abs/2611.36290",
-      "https://arxiv.org/abs/2611.31621",
-      "https://arxiv.org/abs/2612.01086",
-      "https://arxiv.org/abs/2611.38546",
-      "https://arxiv.org/abs/2612.00485",
-      "https://arxiv.org/abs/2611.40556",
-      "https://arxiv.org/abs/2612.00565",
-      "https://arxiv.org/abs/2612.01514",
-      "https://arxiv.org/abs/2611.36109"
-    ],
-    "blogs": [
-      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-      "https://subq.ai/",
-      "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-      "https://dev.to/debashish_ghosal/what-managing-humans-taught-me-about-managing-agents-33m3"
-    ],
-    "repos": []
-  },
   "2026-12-04": {
     "papers": [
       "https://arxiv.org/abs/2612.03034",
@@ -905,6 +881,35 @@
       "https://github.com/soxoj/maigret",
       "https://github.com/huggingface/speech-to-speech",
       "https://github.com/MakazhanAlpamys/Soup"
+    ]
+  },
+  "2027-01-02": {
+    "papers": [
+      "https://arxiv.org/abs/2612.36489",
+      "https://arxiv.org/abs/2612.49288",
+      "https://arxiv.org/abs/2612.41929",
+      "https://arxiv.org/abs/2612.48018",
+      "https://arxiv.org/abs/2612.49973",
+      "https://arxiv.org/abs/2612.39189",
+      "https://arxiv.org/abs/2612.48539",
+      "https://arxiv.org/abs/2612.51060",
+      "https://arxiv.org/abs/2612.49350",
+      "https://arxiv.org/abs/2612.49429"
+    ],
+    "blogs": [
+      "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "https://www.nerfcheck.com",
+      "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl",
+      "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html"
+    ],
+    "repos": [
+      "https://github.com/DavidHDev/react-bits",
+      "https://github.com/zhayujie/CowAgent",
+      "https://github.com/stanfordnlp/dspy",
+      "https://github.com/hatchet-dev/hatchet"
     ]
   }
 }
